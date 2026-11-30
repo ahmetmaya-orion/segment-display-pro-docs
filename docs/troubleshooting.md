@@ -22,7 +22,7 @@ In About, these cases appear as **Doesn’t match add-on version** next to Asset
 
 Reconnecting a library restores displays using settings and animation still present. **Restore Node Tree** assigns the tree to an existing supported modifier; it cannot restore settings or animation already deleted by removing the assignment in the Geometry Nodes panel. Removing the asset through **Outliner > Blender File** can leave recoverable settings, but is not a recommended repair method.
 
-**Recreate Missing Modifier (Defaults)** is opt-in and adds a new modifier at the end of the stack. It does not restore deleted settings, animation or the original stack position. In v1.0.1, the deleted-settings warning is not yet shown under Restore Node Tree; its absence does not guarantee recovery. See the [full walkthrough](prefs_and_settings.md#review-recover).
+**Recreate Missing Modifier (Defaults)** is opt-in and adds a new modifier at the end of the stack. It does not restore deleted settings, animation or the original stack position. Pro v1.0.2 shows the deleted-settings warning in **Restore Node Tree** and **Needs Review**. The v1.0.1 Restore Node Tree dialog does not show that warning, but the same recovery limit applies. See the [full walkthrough](prefs_and_settings.md#review-recover).
 
 ### Blender temporarily stops responding
 
@@ -35,7 +35,7 @@ Blender may pause while recovery relocates and reloads an asset library pointing
 
     **Why this matters for support:** OrionNovember.Studio cannot provide support for modified asset files. Opening and re-saving the shipped asset changes its digital fingerprint, even if you make no visible changes. If the asset has been modified, reinstall the complete add-on from the original ZIP before requesting support.
 
-**Lite users:** Lite recovery differs and is not covered in this Pro manual.
+**Lite users: Keep the Geometry Nodes modifier named `Segment Display` for reliable recovery.** In v1.0.2, the N-panel can control a healthy renamed modifier while its assigned asset tree is identifiable. If the assignment goes missing and the stored modifier name no longer matches, **Re-link Asset** will not guess which empty modifier to restore. Lite has no modifier picker and cannot restore deleted settings or animation. See the [edition comparison](edition_features.md#asset-recovery).
 
 ---
 
@@ -56,7 +56,7 @@ The object settings will only appear if a Segment Display object is active or se
 ![SegDisp Object Properties](assets/images/object_settings/v1.0.0/segdisp_object_properties_v1.png){ align=right width="350" }
 
 
-Local Pro objects can contain `segdisp_type`, `segdisp_schema`, `segdisp_edition` and `segdisp_modifier`. These are recognition/recovery metadata, not display inputs or the asset file's fingerprint. **Do not change/delete them or manually rename/delete the display modifier.**
+Local Pro objects can contain `segdisp_type`, `segdisp_schema`, `segdisp_edition` and `segdisp_modifier`. These are recognition/recovery metadata, not display inputs or the asset file's fingerprint. **Do not change or delete these properties, or rename or delete a modifier as a repair step.** In Pro v1.0.2, the N-panel recognizes healthy, identifiable displays without requiring the modifier name `Segment Display`.
 
 **Where to review these IDs:** Select the SegDisp Pro object in the 3D Viewport, press **N** to open the sidebar, then open **Item > Properties** to inspect its `segdisp_*` custom properties. Review them without changing or deleting their values.
 
@@ -93,7 +93,7 @@ When the add-on is locked, a red message appears at the top of the N-panel and i
 | Message | What it means | What to do |
 | ------- | ------------- | ---------- |
 | Offline period expired | The license couldn't be checked online for 14 days. | Go online, make sure "Allow Online Access" is enabled, and click **Verify now**. The add-on also unlocks on its own within about 2 minutes, or after a Blender restart. |
-| System clock was moved back | Your computer's clock is earlier than the last license check or the last time the add-on was used. | Correct your system date and time, go online, then click **Verify now**. |
+| System clock was moved back | Your computer's clock is earlier than the last license check or the last time the add-on was used. | Correct your system date and time, go online, make sure "Allow Online Access" is enabled, then click **Verify now**. |
 | License not verified online | The license couldn't be confirmed online. | Go online, make sure "Allow Online Access" is enabled, and click **Verify now**. |
 | Activation belongs to another computer (Status line) | The activation was copied from a different computer. | Activate with your license key on this computer. Each computer needs its own activation. |
 
@@ -104,7 +104,7 @@ After you click **Verify now**, the add-on checks your license online and shows 
 | Popup | What it means |
 | ----- | ------------- |
 | License Verified | Your license was confirmed online. The add-on is active again and the 14-day offline period starts over. |
-| No Internet Connection | The license server couldn't be reached. Check your internet connection and make sure "Allow Online Access" is enabled in Preferences > System > Network, then try again. |
+| No Internet Connection | The license server couldn't be reached. Check your internet connection and make sure "Allow Online Access" is enabled in Blender under Preferences > System > Network, then try again. |
 | Verification Failed | The server rejected the activation (for example, the device was removed from your Lemon Squeezy order dashboard) or didn't answer in time. Try again, or activate again with your license key. |
 
 ---
@@ -127,7 +127,7 @@ Complex input splits the current number into five three-digit input groups, each
 
 ## Time FPS
 
-The auto time animations (Clock, Timer), including **Clock Start Frame** and **Timer Start Frame**, only work correctly with whole-number frame rates (e.g. 24, 25, 30, 60). Decimal frame rates such as 23.98 or 29.97 will produce slightly inaccurate timing results due to mathematical limitations in how Blender calculates frame-to-time conversions.
+The auto time animations (Clock, Timer), including **Clock Start Frame** and **Timer Start Frame**, only work correctly with whole-number frame rates (e.g., 24, 25, 30, 60). Decimal frame rates such as 23.98 or 29.97 will produce slightly inaccurate timing results due to mathematical limitations in how Blender calculates frame-to-time conversions.
 
 Make sure the Addon Frame Rate dropdown in the add-on's N-panel settings matches your project's scene frame rate for accurate time synchronization. For more information, see the [Settings Page](prefs_and_settings.md#time-synchronization).
 

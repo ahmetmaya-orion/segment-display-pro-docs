@@ -51,7 +51,7 @@ Your displays use a linked asset file supplied with the add-on. **Review & Recov
 
 **Available** means the installed asset file can be found, not that every display in your project is connected correctly. A separate message can report displays needing re-linking or toggle inputs needing repair. The asset name and **Asset Version** identify the installed asset.
 
-**Lite users:** Lite uses a different, simplified Re-link operation. Its recovery procedure is not covered in this Pro manual. Pro recovery does not convert Lite objects into Pro objects.
+**Lite users:** For reliable **Re-link Asset** recovery, keep the Geometry Nodes modifier named `Segment Display`. Lite v1.0.2 can control a renamed modifier while its assigned asset tree is identifiable, but it does not offer a picker for ambiguous empty modifiers. See [Troubleshooting](troubleshooting.md#the-asset-file). Pro recovery does not convert Lite objects into Pro objects.
 
 #### Before you recover
 
@@ -61,7 +61,7 @@ If Asset Status reports **Not Available**, follow [the missing-asset steps](#ass
 
 #### Restore Node Tree
 
-This section restores the asset-tree assignment on an existing, identified modifier. Review the listed object, scene and modifier before leaving it selected.
+This section restores the asset-tree assignment on an existing, identified modifier. Review the listed object, scene and modifier before leaving it selected. In v1.0.2, Pro rechecks the selected empty modifier before assigning the node tree. N-panel controls can work again after supported recovery to a differently named modifier.
 
 
 ![Restore Node Tree | Empty Modifier](assets/images/preferences/v1.0.1/r&r_restore_node_tree_empty_modifier.png)
@@ -70,7 +70,7 @@ This section restores the asset-tree assignment on an existing, identified modif
 !!! warning "Deleted settings and animation are not restored"
     Assigning the tree again cannot restore input settings or animation already deleted when you removed the node tree from the Geometry Nodes panel. By contrast, removing the asset through **Outliner > Blender File** can leave settings that recovery can retain. Recovery depends on the data still present; do not deliberately delete the asset as a repair step.
 
-    **In v1.0.1**, Restore Node Tree does not display the deleted-settings warning in the dialog. Its absence is not a promise that deleted data can be recovered.
+    **In v1.0.2**, Restore Node Tree and Needs Review warn about this limit in the dialog. The v1.0.1 Restore Node Tree dialog does not show that warning.
 
 #### Recreate Missing Modifier (Defaults)
 
@@ -94,7 +94,7 @@ These entries are unchecked by default because recovery cannot confidently choos
 
 The object's `segdisp_*` properties can identify it as a Pro display without identifying which empty modifier belongs to it. Recovery also checks the remembered modifier name in `segdisp_modifier`. If that name no longer matches, or the target is ambiguous, a generic name such as **GeometryNodes** or **GeometryNodes.001** is not enough to choose safely. A generic name does not always require review: an exact remembered match can still identify the correct modifier.
 
-**Do not rename or delete the SegDisp modifier or change its recognition properties manually.** If you cannot identify the correct modifier, leave the entry unchecked. A name-based candidate is not proof that an object belongs to SegDisp.
+**Do not delete the modifier or change its recognition properties as a repair step.** A healthy renamed Pro modifier can still work in the N-panel in v1.0.2, but that does not identify an empty recovery target. If you cannot identify the correct modifier, leave the entry unchecked.
 
 #### Reconnect Asset Library
 
@@ -124,7 +124,7 @@ Only sections relevant to your project appear. Recovery can be unavailable if th
 #### Backup, recover and save
 
 1. Review the selected actions. Leave uncertain entries unchecked.
-2. Keep **Save a backup copy to your current project location first** enabled when possible. A backup requires a project already saved to disk; an unsaved project shows **File not saved yet, no backup copy possible**. Save it first if you want a backup.
+2. Keep **Save a backup copy to your current project location first** enabled when possible. In v1.0.2, the checkbox is labeled **(Optional)** and is still checked by default when a backup is available. A backup requires a project already saved to disk; an unsaved project shows **File not saved yet, no backup copy possible**. Save it first if you want a backup.
 3. Click **Recover**. If a requested backup fails, recovery cancels without making changes.
 4. Read the result, including skipped/failed repairs or settings that could not be restored. Inspect the displays, settings and animation.
 5. **Save your project** to retain successful repairs. Creating a backup does not save the repaired project automatically.
