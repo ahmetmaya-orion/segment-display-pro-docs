@@ -23,7 +23,7 @@
       
       
       <link rel="icon" href="../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.1">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
       
@@ -1263,7 +1263,7 @@
 </details>
 <details class="question">
 <summary>How many devices can I activate my license on?</summary>
-<p>Each Segment Display Pro license key includes 3 activations (Segment Display Lite includes 1). Every time you activate the add-on on a new device, it counts toward your limit. If you need to move your license to a different machine, make sure to deactivate it on the old device first.</p>
+<p>Each Segment Display Pro license key includes 3 activations (Segment Display Lite includes 1). Every time you activate the add-on on a new device, it counts toward your limit. If you need to move your license to a different machine, make sure to deactivate it on the old machine first.</p>
 <div class="admonition warning">
 <p class="admonition-title">Important</p>
 <p>Uninstalling the add-on without deactivating does not free up the activation slot. If you accidentally uninstall without deactivating, you can free up the slot yourself from your <a href="https://app.lemonsqueezy.com/my-orders" target="_blank" rel="noopener">Lemon Squeezy order dashboard</a>.</p>
@@ -1290,11 +1290,16 @@
 </details>
 <details class="question">
 <summary>What are the segdisp_* custom properties on my Pro object?</summary>
-<p>They are recognition/recovery metadata, not display controls. Leave <code>segdisp_type</code>, <code>segdisp_schema</code>, <code>segdisp_edition</code> and <code>segdisp_modifier</code> intact, and do not manually rename/delete the SegDisp modifier. An object's identity does not always identify its correct empty modifier; ambiguous targets require <strong>Needs Review</strong>. See <a href="../troubleshooting/#pro-recognition-properties-and-modifiers">recognition properties</a>.</p>
+<p>They are recognition/recovery metadata, not display controls. Leave <code>segdisp_type</code>, <code>segdisp_schema</code>, <code>segdisp_edition</code> and <code>segdisp_modifier</code> intact. In Pro v1.0.2, a healthy, identifiable display can still be controlled after its modifier is renamed. That does not guarantee recovery if its node-tree assignment goes missing. Use <strong>Needs Review</strong> only when you can identify the correct empty modifier. See <a href="../troubleshooting/#pro-recognition-properties-and-modifiers">recognition properties</a>.</p>
+</details>
+<details class="question">
+<summary>Can I rename the modifier in SegDisp Lite?</summary>
+<p><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m21.41 11.58-9-9A2 2 0 0 0 11 2H4a2 2 0 0 0-2 2v7a2 2 0 0 0 .59 1.42l9 9A2 2 0 0 0 13 22a2 2 0 0 0 1.41-.59l7-7A2 2 0 0 0 22 13a2 2 0 0 0-.59-1.42M13 20l-9-9V4h7l9 9M6.5 5A1.5 1.5 0 1 1 5 6.5 1.5 1.5 0 0 1 6.5 5"/></svg></span> <strong>Lite v1.0.2 and later</strong></p>
+<p>The N-panel can still control a renamed modifier while its assigned asset tree is identifiable. For reliable <strong>Re-link Asset</strong> recovery, keep the modifier named <code>Segment Display</code>. If the node-tree assignment goes missing and Lite cannot identify the empty modifier, it skips it rather than asking you to choose. See <a href="../troubleshooting/#the-asset-file">Troubleshooting</a>.</p>
 </details>
 <details class="question">
 <summary>Why are segment value results not shown in solid shading mode when the display base is toggled?</summary>
-<p>The LED part of the segment display object is a solid mesh aligned over the display base and visible via an emission material, which is not noticeable in solid mode. If you want to see the value results, you may have to switch to the material or rendered view. However, if you are working in a busy scene and don't want to lose viewport performance, you can toggle the "Solid Viewport Preview" button in the "Viewport &amp; Overlays" add-on panel to see the results in solid view. See <a href="../viewport_overlays/">Viewport &amp; Overlays</a> for details.</p>
+<p>The LED part of the segment display object is a solid mesh aligned over the display base and visible via an emission material, which is not noticeable in solid mode. If you want to see the value results, you may have to switch to the material or rendered view. However, if you are working in a busy scene and want to keep viewport performance, you can toggle the "Solid Viewport Preview" button in the "Viewport &amp; Overlays" add-on panel to see the results in solid view. See <a href="../viewport_overlays/">Viewport &amp; Overlays</a> for details.</p>
 <div class="admonition info">
 <p class="admonition-title">Info</p>
 <p>The Solid Viewport Preview sets the viewport object color to "Attribute (Vertex)", which affects the entire scene.</p>
@@ -1306,14 +1311,14 @@
 <p>That's why the Numbers category offers two input options:</p>
 <ul>
 <li><strong>Simple:</strong> A single input field for everyday values, with up to 8 display digits and a maximum input value of <strong>10,000,000</strong>.</li>
-<li><strong>Complex:</strong> Builds the current number from five three-digit input groups, each accepting <strong>0-999</strong>, for up to <strong>15 display digits</strong>. These are not fixed decimal or place-value separator groups. Display Length determines which groups remain active, while Decimals and Decimal Length determine decimal formatting. The rightmost group [1] remains active for whole numbers when Decimals is off.</li>
+<li><strong>Complex:</strong> Builds the current number from five three-digit input groups, each accepting <strong>0-999</strong>, for up to <strong>15 display digits</strong>. These are not fixed decimal or place-value separator groups. Display Length controls which groups are active, and Decimal Length controls decimal formatting. The rightmost group [1] remains active for whole numbers when Decimals is off.</li>
 </ul>
 <p>See the <a href="../troubleshooting/#numbers">Troubleshooting</a> page for details.</p>
 </details>
 <h2 id="animation-rendering">Animation &amp; Rendering<a class="headerlink" href="#animation-rendering" title="Permanent link">&para;</a></h2>
 <details class="question">
 <summary>Can I animate the display values?</summary>
-<p>Yes. Most N-panel inputs can be keyframed like any other Blender property: hover over a value and press I. The Time category also includes built-in auto animations (Clock and Timer), so you don't have to keyframe anything for clocks and countdowns. Since Blender can't animate text inputs, the Alphanumeric category uses a built-in multi-input preset system to switch between words over time. See the <a href="../in_cat_alphanum/">Alphanumeric</a> page for more details.</p>
+<p>Yes. Most N-panel inputs can be keyframed like any other Blender property: hover over a value and press I. The Time category also includes built-in auto animations (Clock and Timer), so you don't have to keyframe anything for clocks and countdowns. Since Blender can't animate text inputs, the Alphanumeric category uses a built-in multi-input preset system to switch between words over time. See the <a href="../in_cat_alphanum/">Alphanumeric</a> page for details.</p>
 </details>
 <details class="question">
 <summary>Does it render in both Cycles and EEVEE?</summary>

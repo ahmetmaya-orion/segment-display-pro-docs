@@ -25,7 +25,7 @@
       
       
       <link rel="icon" href="../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.1">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
       
@@ -1701,17 +1701,17 @@ Deactivate: Removes the license activation from the current device, freeing up a
 <figcaption></figcaption>
 </figure>
 <p><strong>Available</strong> means the installed asset file can be found, not that every display in your project is connected correctly. A separate message can report displays needing re-linking or toggle inputs needing repair. The asset name and <strong>Asset Version</strong> identify the installed asset.</p>
-<p><strong>Lite users:</strong> Lite uses a different, simplified Re-link operation. Its recovery procedure is not covered in this Pro manual. Pro recovery does not convert Lite objects into Pro objects.</p>
+<p><strong>Lite users:</strong> For reliable <strong>Re-link Asset</strong> recovery, keep the Geometry Nodes modifier named <code>Segment Display</code>. Lite v1.0.2 can control a renamed modifier while its assigned asset tree is identifiable, but it does not offer a picker for ambiguous empty modifiers. See <a href="../troubleshooting/#the-asset-file">Troubleshooting</a>. Pro recovery does not convert Lite objects into Pro objects.</p>
 <h4 id="before-you-recover">Before you recover<a class="headerlink" href="#before-you-recover" title="Permanent link">&para;</a></h4>
 <p>Save a copy of your project. If displays appear as planes after an update or reinstall, <strong>restart Blender and reopen the project first</strong>. Reinstalling the complete matching add-on and restarting usually restored displays automatically in testing. If the displays, settings and animation are correct, no manual recovery is needed.</p>
 <p>If Asset Status reports <strong>Not Available</strong>, follow <a href="#asset-not-available">the missing-asset steps</a> before attempting recovery. Do not delete modifiers, remove node-tree assignments or edit recognition properties to repair a missing asset connection.</p>
 <h4 id="restore-node-tree">Restore Node Tree<a class="headerlink" href="#restore-node-tree" title="Permanent link">&para;</a></h4>
-<p>This section restores the asset-tree assignment on an existing, identified modifier. Review the listed object, scene and modifier before leaving it selected.</p>
+<p>This section restores the asset-tree assignment on an existing, identified modifier. Review the listed object, scene and modifier before leaving it selected. In v1.0.2, Pro rechecks the selected empty modifier before assigning the node tree. N-panel controls can work again after supported recovery to a differently named modifier.</p>
 <p><img alt="Restore Node Tree | Empty Modifier" src="../assets/images/preferences/v1.0.1/r%26r_restore_node_tree_empty_modifier.png" /></p>
 <div class="admonition warning">
 <p class="admonition-title">Deleted settings and animation are not restored</p>
 <p>Assigning the tree again cannot restore input settings or animation already deleted when you removed the node tree from the Geometry Nodes panel. By contrast, removing the asset through <strong>Outliner &gt; Blender File</strong> can leave settings that recovery can retain. Recovery depends on the data still present; do not deliberately delete the asset as a repair step.</p>
-<p><strong>In v1.0.1</strong>, Restore Node Tree does not display the deleted-settings warning in the dialog. Its absence is not a promise that deleted data can be recovered.</p>
+<p><strong>In v1.0.2</strong>, Restore Node Tree and Needs Review warn about this limit in the dialog. The v1.0.1 Restore Node Tree dialog does not show that warning.</p>
 </div>
 <h4 id="recreate-missing-modifier-defaults">Recreate Missing Modifier (Defaults)<a class="headerlink" href="#recreate-missing-modifier-defaults" title="Permanent link">&para;</a></h4>
 <p>If a recognized, supported Pro object has no Geometry Nodes modifier, recovery can offer to create one. <strong>This option is unchecked by default.</strong> Select it only when you want a replacement using defaults.</p>
@@ -1722,7 +1722,7 @@ Deactivate: Removes the license activation from the current device, freeing up a
 <p><img alt="Review &amp; Recover | Needs Review with the GeometryNodes" src="../assets/images/preferences/v1.0.1/r%26r_needs_review_restore_geonodes_tree.png" /></p>
 <p><em>segdisp_pro.002 selected here after review.</em></p>
 <p>The object's <code>segdisp_*</code> properties can identify it as a Pro display without identifying which empty modifier belongs to it. Recovery also checks the remembered modifier name in <code>segdisp_modifier</code>. If that name no longer matches, or the target is ambiguous, a generic name such as <strong>GeometryNodes</strong> or <strong>GeometryNodes.001</strong> is not enough to choose safely. A generic name does not always require review: an exact remembered match can still identify the correct modifier.</p>
-<p><strong>Do not rename or delete the SegDisp modifier or change its recognition properties manually.</strong> If you cannot identify the correct modifier, leave the entry unchecked. A name-based candidate is not proof that an object belongs to SegDisp.</p>
+<p><strong>Do not delete the modifier or change its recognition properties as a repair step.</strong> A healthy renamed Pro modifier can still work in the N-panel in v1.0.2, but that does not identify an empty recovery target. If you cannot identify the correct modifier, leave the entry unchecked.</p>
 <h4 id="reconnect-asset-library">Reconnect Asset Library<a class="headerlink" href="#reconnect-asset-library" title="Permanent link">&para;</a></h4>
 <p>Use this section when a supported project library link is broken or points to an asset outside the current installation. Check the stored path, installed target and affected displays, then review <strong>Reconnect this library</strong>.</p>
 <!-- ![Review & Recover | Reconnect Asset Library](assets/images/preferences/v1.0.1/r&r_reconnect_asset_library.png) -->
@@ -1743,7 +1743,7 @@ Deactivate: Removes the license activation from the current device, freeing up a
 <h4 id="backup-recover-and-save">Backup, recover and save<a class="headerlink" href="#backup-recover-and-save" title="Permanent link">&para;</a></h4>
 <ol>
 <li>Review the selected actions. Leave uncertain entries unchecked.</li>
-<li>Keep <strong>Save a backup copy to your current project location first</strong> enabled when possible. A backup requires a project already saved to disk; an unsaved project shows <strong>File not saved yet, no backup copy possible</strong>. Save it first if you want a backup.</li>
+<li>Keep <strong>Save a backup copy to your current project location first</strong> enabled when possible. In v1.0.2, the checkbox is labeled <strong>(Optional)</strong> and is still checked by default when a backup is available. A backup requires a project already saved to disk; an unsaved project shows <strong>File not saved yet, no backup copy possible</strong>. Save it first if you want a backup.</li>
 <li>Click <strong>Recover</strong>. If a requested backup fails, recovery cancels without making changes.</li>
 <li>Read the result, including skipped/failed repairs or settings that could not be restored. Inspect the displays, settings and animation.</li>
 <li><strong>Save your project</strong> to retain successful repairs. Creating a backup does not save the repaired project automatically.</li>

@@ -25,7 +25,7 @@
       
       
       <link rel="icon" href="../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.1">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
       
@@ -1390,7 +1390,7 @@
 <p>In About, these cases appear as <strong>Doesn’t match add-on version</strong> next to Assets Version, or <strong>Restart Blender to finish updating to…</strong> after installing an update while Blender is running. See <a href="../prefs_and_settings/#add-on-credits">Add-on Credits</a>.</p>
 <h3 id="recovery-limits-and-lost-settings">Recovery limits and lost settings<a class="headerlink" href="#recovery-limits-and-lost-settings" title="Permanent link">&para;</a></h3>
 <p>Reconnecting a library restores displays using settings and animation still present. <strong>Restore Node Tree</strong> assigns the tree to an existing supported modifier; it cannot restore settings or animation already deleted by removing the assignment in the Geometry Nodes panel. Removing the asset through <strong>Outliner &gt; Blender File</strong> can leave recoverable settings, but is not a recommended repair method.</p>
-<p><strong>Recreate Missing Modifier (Defaults)</strong> is opt-in and adds a new modifier at the end of the stack. It does not restore deleted settings, animation or the original stack position. In v1.0.1, the deleted-settings warning is not yet shown under Restore Node Tree; its absence does not guarantee recovery. See the <a href="../prefs_and_settings/#review-recover">full walkthrough</a>.</p>
+<p><strong>Recreate Missing Modifier (Defaults)</strong> is opt-in and adds a new modifier at the end of the stack. It does not restore deleted settings, animation or the original stack position. Pro v1.0.2 shows the deleted-settings warning in <strong>Restore Node Tree</strong> and <strong>Needs Review</strong>. The v1.0.1 Restore Node Tree dialog does not show that warning, but the same recovery limit applies. See the <a href="../prefs_and_settings/#review-recover">full walkthrough</a>.</p>
 <h3 id="blender-temporarily-stops-responding">Blender temporarily stops responding<a class="headerlink" href="#blender-temporarily-stops-responding" title="Permanent link">&para;</a></h3>
 <p>Blender may pause while recovery relocates and reloads an asset library pointing outside the current installation. Allow it to finish; a temporary not-responding message does not necessarily mean a crash. Duration varies. This operation involves Blender's library handling, not solely add-on processing; its precise bottleneck and whether pauses are limited to relocation have not been established.</p>
 <h3 id="asset-safety">Asset safety<a class="headerlink" href="#asset-safety" title="Permanent link">&para;</a></h3>
@@ -1399,7 +1399,7 @@
 <p>Do not open, modify, re-save, rename or move the shipped .blend asset. Re-saving changes its byte-level fingerprint even if it looks unchanged. Reinstall the original complete ZIP if the file was altered. This is asset-safety guidance, not a claim that installed files are read-only or that an in-add-on runtime hash check protects them.</p>
 <p><strong>Why this matters for support:</strong> OrionNovember.Studio cannot provide support for modified asset files. Opening and re-saving the shipped asset changes its digital fingerprint, even if you make no visible changes. If the asset has been modified, reinstall the complete add-on from the original ZIP before requesting support.</p>
 </div>
-<p><strong>Lite users:</strong> Lite recovery differs and is not covered in this Pro manual.</p>
+<p><strong>Lite users: Keep the Geometry Nodes modifier named <code>Segment Display</code> for reliable recovery.</strong> In v1.0.2, the N-panel can control a healthy renamed modifier while its assigned asset tree is identifiable. If the assignment goes missing and the stored modifier name no longer matches, <strong>Re-link Asset</strong> will not guess which empty modifier to restore. Lite has no modifier picker and cannot restore deleted settings or animation. See the <a href="../edition_features/#asset-recovery">edition comparison</a>.</p>
 <hr />
 <h2 id="the-segment-display-object">The Segment Display Object<a class="headerlink" href="#the-segment-display-object" title="Permanent link">&para;</a></h2>
 <p>The "Add Segment Display" button in the N-panel interface only appears when you click on an empty space in the 3D scene. The object is always added at the current 3D cursor location.</p>
@@ -1411,7 +1411,7 @@
 </div>
 <h3 id="pro-recognition-properties-and-modifiers">Pro recognition properties and modifiers<a class="headerlink" href="#pro-recognition-properties-and-modifiers" title="Permanent link">&para;</a></h3>
 <p><img align="right" alt="SegDisp Object Properties" src="../assets/images/object_settings/v1.0.0/segdisp_object_properties_v1.png" width="350" /></p>
-<p>Local Pro objects can contain <code>segdisp_type</code>, <code>segdisp_schema</code>, <code>segdisp_edition</code> and <code>segdisp_modifier</code>. These are recognition/recovery metadata, not display inputs or the asset file's fingerprint. <strong>Do not change/delete them or manually rename/delete the display modifier.</strong></p>
+<p>Local Pro objects can contain <code>segdisp_type</code>, <code>segdisp_schema</code>, <code>segdisp_edition</code> and <code>segdisp_modifier</code>. These are recognition/recovery metadata, not display inputs or the asset file's fingerprint. <strong>Do not change or delete these properties, or rename or delete a modifier as a repair step.</strong> In Pro v1.0.2, the N-panel recognizes healthy, identifiable displays without requiring the modifier name <code>Segment Display</code>.</p>
 <p><strong>Where to review these IDs:</strong> Select the SegDisp Pro object in the 3D Viewport, press <strong>N</strong> to open the sidebar, then open <strong>Item &gt; Properties</strong> to inspect its <code>segdisp_*</code> custom properties. Review them without changing or deleting their values.</p>
 <p><strong>Why these IDs matter:</strong> Review &amp; Recover uses these properties to recognize a SegDisp Pro object and help determine which repairs are safe, especially when its asset-tree assignment or modifier is missing. <code>segdisp_type</code> and <code>segdisp_edition</code> identify the object as a Pro display, <code>segdisp_schema</code> records the recognition-data format, and <code>segdisp_modifier</code> remembers the display modifier's name. Changing or deleting them can prevent confident identification, send an object to <strong>Needs Review</strong>, or make supported recovery unavailable. They do not store a backup of your input settings or animation, so keeping them intact does not restore data that has already been deleted.</p>
 <p>An object can be recognized while its empty modifier remains ambiguous. Names such as <strong>GeometryNodes</strong> are not proof of a SegDisp modifier. If the remembered modifier name no longer matches, select the correct target only if you recognize it in <strong>Needs Review</strong>; otherwise leave it unchecked. An exact remembered match can still identify a generically named modifier. See <a href="../prefs_and_settings/#needs-review">Needs Review</a>.</p>
@@ -1451,7 +1451,7 @@ valid key is required to unlock the full feature set. See the <a href="../instal
 <tr>
 <td>System clock was moved back</td>
 <td>Your computer's clock is earlier than the last license check or the last time the add-on was used.</td>
-<td>Correct your system date and time, go online, then click <strong>Verify now</strong>.</td>
+<td>Correct your system date and time, go online, make sure "Allow Online Access" is enabled, then click <strong>Verify now</strong>.</td>
 </tr>
 <tr>
 <td>License not verified online</td>
@@ -1481,7 +1481,7 @@ valid key is required to unlock the full feature set. See the <a href="../instal
 </tr>
 <tr>
 <td>No Internet Connection</td>
-<td>The license server couldn't be reached. Check your internet connection and make sure "Allow Online Access" is enabled in Preferences &gt; System &gt; Network, then try again.</td>
+<td>The license server couldn't be reached. Check your internet connection and make sure "Allow Online Access" is enabled in Blender under Preferences &gt; System &gt; Network, then try again.</td>
 </tr>
 <tr>
 <td>Verification Failed</td>
@@ -1499,7 +1499,7 @@ valid key is required to unlock the full feature set. See the <a href="../instal
 <p><strong>Bypassing Blender's Limits:</strong> Because Blender does not natively support the animation of string (text) inputs, the add-on includes a built-in multi-input preset system. See the <a href="../in_cat_alphanum/">Alphanumeric Input Page</a> for details.</p>
 <hr />
 <h2 id="time-fps">Time FPS<a class="headerlink" href="#time-fps" title="Permanent link">&para;</a></h2>
-<p>The auto time animations (Clock, Timer), including <strong>Clock Start Frame</strong> and <strong>Timer Start Frame</strong>, only work correctly with whole-number frame rates (e.g. 24, 25, 30, 60). Decimal frame rates such as 23.98 or 29.97 will produce slightly inaccurate timing results due to mathematical limitations in how Blender calculates frame-to-time conversions.</p>
+<p>The auto time animations (Clock, Timer), including <strong>Clock Start Frame</strong> and <strong>Timer Start Frame</strong>, only work correctly with whole-number frame rates (e.g., 24, 25, 30, 60). Decimal frame rates such as 23.98 or 29.97 will produce slightly inaccurate timing results due to mathematical limitations in how Blender calculates frame-to-time conversions.</p>
 <p>Make sure the Addon Frame Rate dropdown in the add-on's N-panel settings matches your project's scene frame rate for accurate time synchronization. For more information, see the <a href="../prefs_and_settings/#time-synchronization">Settings Page</a>.</p>
 <hr />
 <h2 id="viewport-solid-color-preview">Viewport | Solid Color Preview<a class="headerlink" href="#viewport-solid-color-preview" title="Permanent link">&para;</a></h2>
