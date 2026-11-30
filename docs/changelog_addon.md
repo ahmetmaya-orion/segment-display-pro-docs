@@ -1,6 +1,26 @@
 
 All notable changes to Segment Display Pro are listed here, newest first.
 
+## v1.0.2 (Hotfix)
+
+**Released:** 2026/11/17 &nbsp;·&nbsp; **Requires:** Blender 5.1 (minimum 5.1.1)
+
+### Fixed
+
+- **Renamed modifiers:** N-panel controls recognize healthy, identifiable Pro displays regardless of modifier name. Controls also work after supported recovery to a differently named modifier.
+- **Updating from v1.0.1:** Fixed an import error that could occur if the add-on was disabled and re-enabled after updating without restarting Blender.
+
+### Improved
+
+- Automatic recognition skips ambiguous older displays and preserves existing recognition records. Pro rechecks selected empty modifiers before restoring their node trees.
+- **Restore Node Tree** and **Needs Review** explain that retained settings can be preserved, but deleted settings and animation cannot be restored. The backup checkbox is now labeled **(Optional)** and is still checked by default when available. See [Review & Recover](prefs_and_settings.md#review-recover).
+
+### Update notes
+
+Install the complete matching ZIP over the existing add-on, then **restart Blender**. Keep a project backup before recovery; inspect the result before saving. Leave the `segdisp_*` recognition properties intact. License seat limits and the 14-day offline policy are unchanged. See [Updating the Add-on](installation.md#updating-the-add-on).
+
+**Lite:** Healthy renamed modifiers can still be controlled while the assigned asset tree is identifiable. Keep the modifier named `Segment Display` for reliable **Re-link Asset** recovery; Lite has no picker for ambiguous targets. See [Troubleshooting](troubleshooting.md#the-asset-file).
+
 ## v1.0.1
 
 **Released:** 2026/11/08 &nbsp;·&nbsp; **Requires:** Blender 5.1 (Minimum 5.1.1) &nbsp;·&nbsp; **Tested and recommended:** Blender 5.1.2
