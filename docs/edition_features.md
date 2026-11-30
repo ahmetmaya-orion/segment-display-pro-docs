@@ -57,7 +57,7 @@ A side-by-side look at what ships in **Segment Display Pro** and **Segment Displ
 | --------------- | ---- | --- |
 | Recovery tool | Simple **Re-link Asset** button | **Review & Recover** panel that previews every fix |
 | Reconnect the asset file | Re-links the whole project in one go | You pick which library to reconnect, across all scenes |
-| Reconnect a display's missing node setup | Basic: only displays it can recognize | **Restore Node Tree**; asks you to confirm when it isn't sure which modifier to fix |
+| Reconnect a display's missing node setup | Limited **Re-link Asset** recovery. Keep the modifier named `Segment Display`; there is no picker for uncertain targets. | **Restore Node Tree**; use **Needs Review** to select an identifiable empty modifier in supported cases. |
 | Rebuild a deleted SegDisp modifier | No | Optional, only for SegDisp objects, rebuilt with default settings |
 | Back up your project before recovery | No (Lite has no recovery dialog) | Yes; if the backup fails, recovery stops and nothing changes |
 | Fix on/off switches that turned into number fields | No | Yes, and it keeps your on/off choices |

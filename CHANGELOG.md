@@ -2,6 +2,13 @@
 
 Notable changes to the SegDisp Pro user manual. This history covers documentation, screenshots and instructions, not changes to the add-on code. Entries are grouped into patch and minor documentation updates; routine editorial corrections are not logged separately.
 
+## v1.0.2
+
+Updated the manual for the SegDisp v1.0.2 hotfix.
+
+- Updated Pro recovery guidance for renamed modifiers, safer target checks, deleted-data warnings and the optional backup checkbox.
+- Clarified in Troubleshooting, the FAQ and the edition comparison that healthy renamed modifiers can still work in the N-panel, but Lite users should keep the default modifier name for reliable recovery.
+
 ## v1.0.1
 
 Updated documentation for the SegDisp v1.0.1 release.

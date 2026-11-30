@@ -65,7 +65,7 @@ Quick answers to the most common questions about Segment Display Pro and Segment
 
 ??? question "How many devices can I activate my license on?"
 
-    Each Segment Display Pro license key includes 3 activations (Segment Display Lite includes 1). Every time you activate the add-on on a new device, it counts toward your limit. If you need to move your license to a different machine, make sure to deactivate it on the old device first.
+    Each Segment Display Pro license key includes 3 activations (Segment Display Lite includes 1). Every time you activate the add-on on a new device, it counts toward your limit. If you need to move your license to a different machine, make sure to deactivate it on the old machine first.
 
     !!! warning "Important"
         Uninstalling the add-on without deactivating does not free up the activation slot. If you accidentally uninstall without deactivating, you can free up the slot yourself from your <a href="https://app.lemonsqueezy.com/my-orders" target="_blank" rel="noopener">Lemon Squeezy order dashboard</a>.
@@ -93,11 +93,17 @@ Quick answers to the most common questions about Segment Display Pro and Segment
 
 ??? question "What are the segdisp_* custom properties on my Pro object?"
 
-    They are recognition/recovery metadata, not display controls. Leave `segdisp_type`, `segdisp_schema`, `segdisp_edition` and `segdisp_modifier` intact, and do not manually rename/delete the SegDisp modifier. An object's identity does not always identify its correct empty modifier; ambiguous targets require **Needs Review**. See [recognition properties](troubleshooting.md#pro-recognition-properties-and-modifiers).
+    They are recognition/recovery metadata, not display controls. Leave `segdisp_type`, `segdisp_schema`, `segdisp_edition` and `segdisp_modifier` intact. In Pro v1.0.2, a healthy, identifiable display can still be controlled after its modifier is renamed. That does not guarantee recovery if its node-tree assignment goes missing. Use **Needs Review** only when you can identify the correct empty modifier. See [recognition properties](troubleshooting.md#pro-recognition-properties-and-modifiers).
+
+??? question "Can I rename the modifier in SegDisp Lite?"
+
+    :material-tag-outline: **Lite v1.0.2 and later**
+
+    The N-panel can still control a renamed modifier while its assigned asset tree is identifiable. For reliable **Re-link Asset** recovery, keep the modifier named `Segment Display`. If the node-tree assignment goes missing and Lite cannot identify the empty modifier, it skips it rather than asking you to choose. See [Troubleshooting](troubleshooting.md#the-asset-file).
 
 ??? question "Why are segment value results not shown in solid shading mode when the display base is toggled?"
 
-    The LED part of the segment display object is a solid mesh aligned over the display base and visible via an emission material, which is not noticeable in solid mode. If you want to see the value results, you may have to switch to the material or rendered view. However, if you are working in a busy scene and don't want to lose viewport performance, you can toggle the "Solid Viewport Preview" button in the "Viewport & Overlays" add-on panel to see the results in solid view. See [Viewport & Overlays](viewport_overlays.md) for details.
+    The LED part of the segment display object is a solid mesh aligned over the display base and visible via an emission material, which is not noticeable in solid mode. If you want to see the value results, you may have to switch to the material or rendered view. However, if you are working in a busy scene and want to keep viewport performance, you can toggle the "Solid Viewport Preview" button in the "Viewport & Overlays" add-on panel to see the results in solid view. See [Viewport & Overlays](viewport_overlays.md) for details.
 
     !!! info
         The Solid Viewport Preview sets the viewport object color to "Attribute (Vertex)", which affects the entire scene.
@@ -109,7 +115,7 @@ Quick answers to the most common questions about Segment Display Pro and Segment
     That's why the Numbers category offers two input options:
 
     - **Simple:** A single input field for everyday values, with up to 8 display digits and a maximum input value of **10,000,000**.
-    - **Complex:** Builds the current number from five three-digit input groups, each accepting **0-999**, for up to **15 display digits**. These are not fixed decimal or place-value separator groups. Display Length determines which groups remain active, while Decimals and Decimal Length determine decimal formatting. The rightmost group [1] remains active for whole numbers when Decimals is off.
+    - **Complex:** Builds the current number from five three-digit input groups, each accepting **0-999**, for up to **15 display digits**. These are not fixed decimal or place-value separator groups. Display Length controls which groups are active, and Decimal Length controls decimal formatting. The rightmost group [1] remains active for whole numbers when Decimals is off.
 
     See the [Troubleshooting](troubleshooting.md#numbers) page for details.
 
@@ -117,7 +123,7 @@ Quick answers to the most common questions about Segment Display Pro and Segment
 
 ??? question "Can I animate the display values?"
 
-    Yes. Most N-panel inputs can be keyframed like any other Blender property: hover over a value and press I. The Time category also includes built-in auto animations (Clock and Timer), so you don't have to keyframe anything for clocks and countdowns. Since Blender can't animate text inputs, the Alphanumeric category uses a built-in multi-input preset system to switch between words over time. See the [Alphanumeric](in_cat_alphanum.md) page for more details.
+    Yes. Most N-panel inputs can be keyframed like any other Blender property: hover over a value and press I. The Time category also includes built-in auto animations (Clock and Timer), so you don't have to keyframe anything for clocks and countdowns. Since Blender can't animate text inputs, the Alphanumeric category uses a built-in multi-input preset system to switch between words over time. See the [Alphanumeric](in_cat_alphanum.md) page for details.
 
 ??? question "Does it render in both Cycles and EEVEE?"
 
