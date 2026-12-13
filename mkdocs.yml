@@ -77,7 +77,7 @@ nav:
   - Getting Started:
     - Introduction: introduction.md
     - Installation & Activation: installation.md
-    - Preferences & Settings: prefs_and_settings.md
+    - Preferences: prefs_and_settings.md
   - User Guide:
     - Input Categories:
         - Numbers: in_cat_numbers.md
@@ -86,7 +86,7 @@ nav:
     - Separators: separators.md
     - Display Options: display.md
     - Viewport & Overlays: viewport_overlays.md
-    - Preferences & Settings: prefs_and_settings.md
+    - Object Settings: object_settings.md
   - Reference:
     - Edition Features Table: edition_features.md
     - Changelog (Add-on): changelog_addon.md

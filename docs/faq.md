@@ -131,7 +131,7 @@ Quick answers to the most common questions about Segment Display Pro and Segment
 
 ??? question "Why is my timer drifting at 29.97 fps?"
 
-    The auto time animations (Clock, Timer), including **Clock Start Frame** and **Timer Start Frame**, only work correctly with whole-number frame rates such as 24, 25, 30, or 60. Decimal frame rates like 23.98 or 29.97 cause small timing errors because of how Blender converts frames to time. Also, make sure the "Addon Frame Rate" dropdown in the N-panel matches your scene's frame rate. See the [Preferences & Settings](prefs_and_settings.md#time-synchronization) page for details.
+    The auto time animations (Clock, Timer), including **Clock Start Frame** and **Timer Start Frame**, only work correctly with whole-number frame rates such as 24, 25, 30, or 60. Decimal frame rates like 23.98 or 29.97 cause small timing errors because of how Blender converts frames to time. Also, make sure the "Addon Frame Rate" dropdown in the N-panel matches your scene's frame rate. See the [Time Synchronization](object_settings.md#time-synchronization) page for details.
 
 ## Sharing & Exporting
 

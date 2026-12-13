@@ -45,7 +45,7 @@ Build realistic digital clocks effortlessly. You can manually input the exact Ho
      When setting the time, if you see incorrect results on the display, make sure your scene's animation playhead is set to frame 0 or 1.
 
 !!! warning "Frame Rate Syncing (Important)"
-     Auto time animations only perform properly in sync with whole number frame rates (such as 24, 25, 30, or 60 fps). Fractional frame rates like 29.97 fps will not provide accurate results. Always ensure the add-on frame rate in the "Addon Settings" panel matches your scene frame rate. See the [Settings Page](prefs_and_settings.md#time-synchronization) for more details.
+     Auto time animations only perform properly in sync with whole number frame rates (such as 24, 25, 30, or 60 fps). Fractional frame rates like 29.97 fps will not provide accurate results. Always ensure the add-on frame rate in **Object Settings** matches your scene frame rate. See the [Time Synchronization](object_settings.md#time-synchronization) for more details.
 
 
 
