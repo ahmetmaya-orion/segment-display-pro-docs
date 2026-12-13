@@ -101,7 +101,7 @@ The object's `segdisp_*` properties can identify it as a Pro display without ide
 Use this section when a supported project library link is broken or points to an asset outside the current installation. Check the stored path, installed target and affected displays, then review **Reconnect this library**.
 
 
-<!-- ![Review & Recover - Disp needs re-link](assets/images/preferences/v1.0.1/r&r_disp_needs_relink.png){ align=right } -->
+<!-- ![Review & Recover | Reconnect Asset Library](assets/images/preferences/v1.0.1/r&r_reconnect_asset_library.png) -->
 
 
 <figure markdown="span">
