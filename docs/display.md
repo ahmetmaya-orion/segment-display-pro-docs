@@ -151,7 +151,7 @@ The 16-segment display unlocks a wide range of font possibilities, thanks to its
 
   ![Minus Sign Base Style: complete digit base](assets/images/display_options/v1.0.0/disp-minus-base-def.png){ width="300" }
   
-  ![Minus Sign Base Style: minus sign base only](assets/images/display_options/v1.0.0/disp-minus-base-hover.png){ .hover-img width="400" aria-hidden="true" }
+  ![Minus Sign Base Style: minus sign base only](assets/images/display_options/v1.0.0/disp-minus-base-hover.png){ .hover-img width="300" aria-hidden="true" }
 
 </figure>
 
