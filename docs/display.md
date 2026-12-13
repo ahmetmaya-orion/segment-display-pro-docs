@@ -1,5 +1,11 @@
 
-![Display Header](assets/images/display_options/v1.0.0/_disp_header.png){ align=right width="350" }
+<figure markdown>
+  ![Numeric month format](assets/images/display_options/v1.0.0/_disp_header.png){ width="370" }
+  <figcaption></figcaption>
+</figure>
+
+
+<!-- ![Display Header](assets/images/display_options/v1.0.0/_disp_header.png){ align=right width="350" } -->
 
 The display is the core visual element of any segment display, the panel of illuminated segments that forms each digit or character. In real-world electronics, displays vary in segment count (7-segment for simple digits, 14 or 16-segment for full alphanumeric characters), thickness, angle, and overall styling. SegDisp Pro gives you full control over the display model, segment appearance, font variations, alignment, spacing, sizing, and material properties. This section covers all display-related inputs across four panels: Models & Styles, Segment Fonts, Align/Spacing/Size, and Appearances.
 
@@ -7,7 +13,7 @@ The display is the core visual element of any segment display, the panel of illu
 
 ![Display Models Display](assets/images/display_options/v1.0.0/disp_models_display.png){  width="1100" }
 
-![Display Models UI](assets/images/display_options/v1.0.0/disp_models_ui.png){ align=right width="350" }
+![Display Models UI](assets/images/display_options/v1.0.0/disp_models_ui.png){ align=right width="280" }
 
 **[1] Segment Display Models:** Selects the segment display model used for your digits and letters (e.g., 7-segment, 16-segment).
 
@@ -41,7 +47,7 @@ The display is the core visual element of any segment display, the panel of illu
 
 </div>
 
-![Display 7-seg Fonts](assets/images/display_options/v1.0.0/disp_7seg_fonts_ui.png){ align=right width="350" }
+![Display 7-seg Fonts](assets/images/display_options/v1.0.0/disp_7seg_fonts_ui.png){ align=right width="280" }
 
 Switches to an alternative font variation. This option is limited to the digits 6, 9, and 7.
 
@@ -51,7 +57,8 @@ Switches to an alternative font variation. This option is limited to the digits 
 
 ### 16-Segment Fonts {: .clear }
 
-![Display 16-seg Fonts](assets/images/display_options/v1.0.2/disp_16seg_fonts_v2.png){ width="1100" }
+![Display 16-seg Fonts](assets/images/display_options/v1.1.0/ui_16seg_fonts.png){ align=right width="280" }
+
 
 The 16-segment display unlocks a wide range of font possibilities, thanks to its higher segment count.
 
@@ -59,6 +66,7 @@ The 16-segment display unlocks a wide range of font possibilities, thanks to its
 
 **[2] Font Align:** Aligns the font to the left or right side of the display base when "Narrow" is selected as the font width.
 
+![Display 16-seg Fonts](assets/images/display_options/v1.1.0/viewp_16seg_fonts.png){ width="1100" }
 **[3] Font Alternatives:** Selects alternative font variations for numeric and alphabetic characters.
 
 - **Number Fonts:** Sets the font variation per digit. The digit list changes with Font Width and Font Align, because each layout has a different number of segments to work with. Some digits also have more variations than others.
@@ -76,7 +84,7 @@ The 16-segment display unlocks a wide range of font possibilities, thanks to its
 
 ![Display Align](assets/images/display_options/v1.0.0/disp_align_display.png){ width="1100" }
 
-![Display Align](assets/images/display_options/v1.0.0/disp_align_ui.png){ align=right width="350" }
+![Display Align](assets/images/display_options/v1.0.0/disp_align_ui.png){ align=right width="280" }
 
 **[1] Display Horizontal & Vertical Align:** Aligns the display origin along both the horizontal and vertical axes.
 
@@ -103,7 +111,12 @@ The 16-segment display unlocks a wide range of font possibilities, thanks to its
 
 ## Display | Appearances {: .clear }
 
-![Display Appearances Header](assets/images/display_options/v1.0.0/_disp_appear_header.png){ align=right width="350" }
+<figure markdown>
+  ![Numeric month format](assets/images/display_options/v1.0.0/_disp_appear_header.png){ width="600" }
+  <figcaption></figcaption>
+</figure>
+
+<!-- ![Display Appearances Header](assets/images/display_options/v1.0.0/_disp_appear_header.png){ align=right width="350" } -->
 
 **[1] Display Material:** Selects the material applied to the display.
 
@@ -112,7 +125,7 @@ The 16-segment display unlocks a wide range of font possibilities, thanks to its
 
 ### LED {: .clear }
 
-![Display Appearances Header](assets/images/display_options/v1.0.2/disp_appear_ui.png){ align=right width="350" }
+![Display Appearances Header](assets/images/display_options/v1.0.0/disp_appear_ui.png){ align=right width="280" }
 
 **[2] Toggle Led:** Enables or disables the LED emission effect on the display segments.
 
@@ -136,7 +149,7 @@ The 16-segment display unlocks a wide range of font possibilities, thanks to its
 
 <figure class="img-hover left" markdown>
 
-  ![Minus Sign Base Style: complete digit base](assets/images/display_options/v1.0.0/disp-minus-base-def.png){ width="400" }
+  ![Minus Sign Base Style: complete digit base](assets/images/display_options/v1.0.0/disp-minus-base-def.png){ width="300" }
   
   ![Minus Sign Base Style: minus sign base only](assets/images/display_options/v1.0.0/disp-minus-base-hover.png){ .hover-img width="400" aria-hidden="true" }
 

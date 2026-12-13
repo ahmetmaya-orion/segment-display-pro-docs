@@ -1,11 +1,11 @@
 
 **Input Capabilities:** The Alphanumeric Main Display seamlessly processes inputs containing both numbers and letters, fully supporting both uppercase and lowercase characters, allowing you to mix and match digits and alphabetic characters freely within a single input. Both single and multi input options are available, and the input also supports blank spaces and separator characters.
 
-![Alphanum Single UI](assets/images/in_cat_alphanum/v1.0.0/ui_alpha_single_in.png){ align=right width="300" }
 
-![Alphanum Multi UI](assets/images/in_cat_alphanum/v1.0.0/ui_alpha_multi_in.png){ align=right width="300" }
 
-## Inputs
+## Inputs 
+![Alphanum Single UI](assets/images/in_cat_alphanum/v1.0.0/ui_alpha_single_in.png){ align=right width="260" }
+![Alphanum Multi UI](assets/images/in_cat_alphanum/v1.0.0/ui_alpha_multi_in.png){ align=right width="260" } 
 
 **[1] Display Count:** The alphanumeric category allows you to utilize up to three separate displays simultaneously.
 
@@ -51,11 +51,13 @@
 
 ### Display Length Behavior
 
-![Alphanum Display Length](assets/images/in_cat_alphanum/v1.0.0/alpha_disp_length_demo.png){ align=right width="600" }
+![Alphanum Display Length](assets/images/in_cat_alphanum/v1.0.0/alpha_disp_length_demo.png){ width="750" }
 
 When determining your overall "Display Length," remember that typing a space and selecting a separator character will take up exactly one digit of that total length. The same rule applies to the second separator character. To match the exact display length, use blank spaces.
 
 ### Multi-Display Setup {: .clear }
+
+![Alphanum Sep. Demo](assets/images/in_cat_alphanum/v1.1.0/ui_alpha_multi_disp.png){ align=right width="200" }
 
 
 **[1] Adding Displays:** You can creatively arrange and utilize up to three separate alphanumeric displays (Main Display 1, Display 2, and Display 3) at the same time.
@@ -67,9 +69,10 @@ When determining your overall "Display Length," remember that typing a space and
 
 **[4] Display Separations:** You can adjust the physical separation space between the main display and the additional displays using the "Display Separation" value.
 
-![Alphanum Sep. Demo](assets/images/in_cat_alphanum/v1.0.0/alpha_multi_disp_demo.png){ width="1200" }
 
-!!! warning "Important Separators Limitation"
+!!! warning wrap "Important Separators Limitation"
      Please note that fully functional separator characters are exclusively available on Main Display-1. If you use spaces in Display 2 or Display 3, they will appear as empty digits rather than actual separator characters. For more complex setups, manually stack additional segment display objects next to each other.
+
+![Alphanum Sep. Demo](assets/images/in_cat_alphanum/v1.1.0/ui_alpha_sep_in_between.png){ width="1200" }
 
 See the [Separators page](separators.md#alphanumeric-specific-separator-options) for more information.

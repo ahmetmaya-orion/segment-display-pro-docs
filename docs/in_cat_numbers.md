@@ -1,7 +1,12 @@
 
 ## Simple Number Inputs
 
-![Numbers Simple](assets/images/in_cat_numbers/v1.0.0/ui_num_simple.png){ align=right width="400" }
+<!-- <figure markdown="span">
+  ![Image title](assets/images/in_cat_numbers/v1.1.0/ui_num_simple.png){ width="350" }
+  <figcaption></figcaption>
+</figure> -->
+
+![Numbers Simple](assets/images/in_cat_numbers/v1.1.0/ui_num_simple.png){ align=right width="280" }
 
 **[1] Number Input Option:**
 
@@ -33,25 +38,41 @@
 
 ## Complex Number Input
 
-<div class="grid" markdown>
+<!-- <div class="grid" markdown>
 
-<div markdown>
+<div markdown> -->
 
 Blender uses single-precision floats (float32), which limit the precision of a single number input. SegDisp Pro's Simple input supports values up to **10,000,000**. For larger values, use **Complex** input to build a number from five three-digit input groups, each accepting **0-999**, for up to **15 display digits**.
 
 The groups control blocks of the current number; they are not fixed decimal or place-value separator groups. **Display Length** determines which groups remain active, while **Decimals** and **Decimal Length** determine decimal formatting. The rightmost group **[1]** remains active for whole numbers when Decimals is off.
 
-<figure markdown>
-  ![Complex Number Display](assets/images/in_cat_numbers/v1.0.0/disp_num_complex.png){ width="600" }
+![Numbers Simple](assets/images/in_cat_numbers/v1.0.0/ui_num_complex.png){ align=right width="300" }
+
+
+
+<!-- <figure markdown="span">
+  ![Image title](assets/images/in_cat_numbers/v1.0.0/ui_num_complex.png){ width="400" }
+  <figcaption></figcaption>
+</figure>
+
+<figure markdown="span">
+  ![Image title](assets/images/in_cat_numbers/v1.0.0/disp_num_complex.png){ width="800" }
+  <figcaption></figcaption>
+</figure> -->
+
+
+<!-- <figure markdown>
+  ![Complex Number Display](assets/images/in_cat_numbers/v1.0.0/disp_num_complex.png){ width="400" }
 </figure>
 
 </div>
 
 <figure markdown>
-  ![Complex Number UI](assets/images/in_cat_numbers/v1.0.0/ui_num_complex.png){ width="400" }
+  ![Complex Number UI](assets/images/in_cat_numbers/v1.0.0/ui_num_complex.png){ width=300" }
 </figure>
 
-</div>
+</div> -->
+
 
 The callouts below refer to the five input fields in the Complex Number UI screenshot, numbered from right to left:
 
@@ -65,4 +86,8 @@ The callouts below refer to the five input fields in the Complex Number UI scree
 
 **[5] Leftmost input group:** Sets the leftmost three-digit block, from 0-999.
 
-**Note:** Groups that are not needed for the selected Display Length become inactive. These five callout numbers are separate from the Simple Number Inputs callouts above.
+![Numbers Simple](assets/images/in_cat_numbers/v1.0.0/disp_num_complex.png){ width="700" }
+
+!!! info "Note"
+    Groups that are not needed for the selected Display Length become inactive. These five callout numbers are separate from the Simple Number Inputs callouts above.
+
