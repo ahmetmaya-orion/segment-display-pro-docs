@@ -63,9 +63,19 @@ If Asset Status reports **Not Available**, follow [the missing-asset steps](#ass
 
 This section restores the asset-tree assignment on an existing, identified modifier. Review the listed object, scene and modifier before leaving it selected. In v1.0.2, Pro rechecks the selected empty modifier before assigning the node tree. N-panel controls can work again after supported recovery to a differently named modifier.
 
+<figure markdown="span">
+  ![Restore Node Tree Condition](assets/images/preferences/v1.1.0/r&r_restore_node_tree_condition.png){ width="500" }
+  <figcaption>Condition</figcaption>
+</figure>
 
-![Restore Node Tree | Empty Modifier](assets/images/preferences/v1.0.1/r&r_restore_node_tree_empty_modifier.png)
+<figure markdown="span">
+  ![Restore Node Tree Recovery](assets/images/preferences/v1.1.0/r&r_restore_node_tree_recovery.png){ width="750" }
+  <figcaption>Recovery</figcaption>
+</figure>
 
+<!-- ![Restore Node Tree | Empty Modifier](assets/images/preferences/v1.1.0/r&r_restore_node_tree_condition.png){ width=280 }
+
+![Restore Node Tree | Empty Modifier](assets/images/preferences/v1.1.0/r&r_restore_node_tree_recovery.png) -->
 
 !!! warning "Deleted settings and animation are not restored"
     Assigning the tree again cannot restore input settings or animation already deleted when you removed the node tree from the Geometry Nodes panel. By contrast, removing the asset through **Outliner > Blender File** can leave settings that recovery can retain. Recovery depends on the data still present; do not deliberately delete the asset as a repair step.
@@ -76,8 +86,17 @@ This section restores the asset-tree assignment on an existing, identified modif
 
 If a recognized, supported Pro object has no Geometry Nodes modifier, recovery can offer to create one. **This option is unchecked by default.** Select it only when you want a replacement using defaults.
 
+<figure markdown="span">
+  ![Recreate Missing Modifier Condition](assets/images/preferences/v1.1.0/r&r_restore_missing_modifier_condition.png){ width="500" }
+  <figcaption>Condition</figcaption>
+</figure>
 
-![Review & Recover | Recreate Missing Modifier](assets/images/preferences/v1.0.1/r&r_recreate_missing_modifier.png)
+<figure markdown="span">
+  ![Recreate Missing Modifier Recovery](assets/images/preferences/v1.1.0/r&r_restore_missing_modifier_recovery.png){ width="750" }
+  <figcaption>Recovery</figcaption>
+</figure>
+
+<!-- ![Review & Recover | Recreate Missing Modifier](assets/images/preferences/v1.0.1/r&r_recreate_missing_modifier.png) -->
 
 
 The new modifier is added at the end of the stack. **Deleted input settings, animation and the original modifier-stack position are not restored.** Not every object with a missing modifier qualifies for recreation.
@@ -86,11 +105,21 @@ The new modifier is added at the end of the stack. **Deleted input settings, ani
 
 These entries are unchecked by default because recovery cannot confidently choose the target. Select only a display you recognize, then choose its correct empty Geometry Nodes modifier from the dropdown.
 
+<figure markdown="span">
+  ![Needs Review with the GeometryNodes Condition](assets/images/preferences/v1.1.0/r&r_needs_review_condition.png){ width="500" }
+  <figcaption>Condition</figcaption>
+</figure>
 
-![Review & Recover | Needs Review with the GeometryNodes](assets/images/preferences/v1.0.1/r&r_needs_review_restore_geonodes_tree.png)
+<figure markdown="span">
+  ![Needs Review with the GeometryNodes Recovery](assets/images/preferences/v1.1.0/r&r_needs_review_recovery.png){ width="750" }
+  <figcaption>Recovery</figcaption>
+</figure>
+
+<!-- ![Review & Recover | Needs Review with the GeometryNodes](assets/images/preferences/v1.0.1/r&r_needs_review_restore_geonodes_tree.png) -->
 
 *segdisp_pro.002 selected here after review.*
 
+---
 
 The object's `segdisp_*` properties can identify it as a Pro display without identifying which empty modifier belongs to it. Recovery also checks the remembered modifier name in `segdisp_modifier`. If that name no longer matches, or the target is ambiguous, a generic name such as **GeometryNodes** or **GeometryNodes.001** is not enough to choose safely. A generic name does not always require review: an exact remembered match can still identify the correct modifier.
 
@@ -214,7 +243,7 @@ Update checks require internet access and **Preferences > System > Network > All
 ### N-panel update notifications
 
 
-![Update Available Not.](assets/images/preferences/v1.0.1/pref_update_available_not.png){ align=right width="350" }
+![Update Available Not.](assets/images/preferences/v1.0.1/pref_update_available_not.png){ align=right width="280" }
 
 
 An automatic check can show **Update Available** at the top of the N-panel, with the installed and latest versions. **Open Downloads** opens the release page, the same as in About. **Dismiss** asks whether to hide these header notices. You can change the same preference under **Edit > Preferences > Add-ons > Segment Display Pro > N-panel Options > Hide "Update Available" Notifications on the N-Panel Header**.
