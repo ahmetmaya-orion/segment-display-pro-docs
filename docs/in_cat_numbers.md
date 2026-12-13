@@ -22,7 +22,7 @@
 
 - **In the Time Category (Timers):** Toggling timer decimals allows for high-precision time tracking. Once enabled, you can set the display to show specific decimal time units, such as centiseconds, deciseconds, or milliseconds.Read more on the [Time page](in_cat_time.md#timer).
 
-**[4] Decimal Length:** This option becomes available when **Decimals** is enabled. It allows you to specify the number of decimal places to display in your digital readout, providing fine-tuned control over the precision of your numeric data.
+**[4] Decimal Length:** This option becomes available when **Decimals** is enabled. It allows you to specify the number of decimal places to display in your digital readout, providing fine-tuned control over the precision of your numerical data.
 
 !!! warning "**Decimal Length** cannot equal the main **Display Length [2]**. An error message will appear if they match."
 

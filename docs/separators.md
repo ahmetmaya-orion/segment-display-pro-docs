@@ -6,7 +6,7 @@
 
 <!-- ![Separators Header](assets/images/separators/v1.0.0/_sep_header_fade.png){ /align=right width="350" } -->
 
-Separators are the characters placed between digits or display groups, such as colons, dots, dashes, and other shapes. In real-world electronics, separators are commonly seen as the blinking colon on a digital clock or the decimal point on a calculator. SegDisp Pro gives you full control over which separator characters to use, their shape and style, and precisely where they sit relative to your digits. This section covers all separator-related inputs across five panels: Alphanumeric settings, Characters & Shapes, Styles, Position/Spacing/Size, and Decimal-specific options.
+Separators are the characters placed between digits or display groups, such as colons, dots, dashes, and other shapes. In real-world electronics, these are commonly seen as the blinking colon on a digital clock or the decimal point on a calculator. SegDisp Pro gives you full control over which separator characters to use, their shape and style, and precisely where they sit relative to your digits. This section covers all separator-related inputs across five panels: Alphanumeric settings, Characters & Shapes, Styles, Position/Spacing/Size, and Decimal-specific options.
 
 
 
@@ -14,7 +14,7 @@ Separators are the characters placed between digits or display groups, such as c
 
 ![Separators General](assets/images/separators/v1.0.0/sep_general.png){ align=right width="280" }
 
-**[1] Separators tab:** Select which separator to edit. Use this tab to switch between the different separators available in your display, allowing you to configure each one individually.
+**[1] Separators tab:** Selects which separator to edit. Use this tab to switch between the different separators available in your display, allowing you to configure each one individually.
 
 **[2] Characters:** Selects which character is used as the separator between digits (e.g., colon, dot, dash, slash).
 
@@ -30,7 +30,7 @@ Each character and shape has its own dedicated settings and properties. These op
 - **Dash Length:** Controls the length of the dash separator character.
 - **Colon Distance:** Adjusts the vertical spacing between the two dots of the colon separator.
 
-**[4] Shape Corners:** Toggles between sharp or rounded corners on the separator character shapes. **Round Style:** Selects the rounding style applied to dash or slash/line rectangle-shaped characters.
+**[4] Shape Corners:** Toggles between sharp or rounded corners on the separator character shapes. **Round Style:** Controls the rounding style applied to dash or slash/line rectangle-shaped previews.
 
 **[5] Character Angle:** Switches the separator character between **Straight** and **Shear**. **Note:** Not available for slash and line characters.
 
@@ -42,7 +42,7 @@ Each character and shape has its own dedicated settings and properties. These op
 
 **[9] Separator Size:** Scales the overall size of the separator character. **Note:** Not available for dash, slash, and line characters since they have their own dedicated size settings.
 
-**[10] Size Link to Decimal / Manual:** Only on the Decimal Number tab. "Size Link to Decimal" links the separator size to the decimal digit size; "Manual" lets you set it yourself. Decimal digit position options can be found on the [Display page](display.md#display-align-spacing-and-size).
+**[10] Size Link to Decimal / Manual:** Only on the Decimal Number tab. "Size Link to Decimal" links the separator size to the decimal digit size; "Manual" lets you set it yourself. Decimal digit size options can be found on the [Display page](display.md#display-align-spacing-and-size).
 
 **[11] Separation Space:** Controls the spacing for the selected separator. The decimal separator has its own space control. In the Alphanumeric category, use **First Separation Space** and **Second Separation Space** for the two separators.
 
@@ -56,7 +56,7 @@ Separators In Between Option:
 
 **[1] Characters:** Separator characters are inserted between each individual character of the text. (Main Display-1 only)
 
-**[2] Displays:** Separators characters are inserted between the additional displays.
+**[2] Displays:** Separator characters are inserted between the additional displays.
 
 **[3] Display Separations:** You can adjust the physical separation space between the main display and the additional displays using the "Display Separation" value. 
 
@@ -83,7 +83,7 @@ See the [Alphanumeric Input page](in_cat_alphanum.md#multi-display-setup) for mo
 
 **[5] Style Options:** Fine-tunes the look of the separator's digit character in the "Whole Sep. | Style Options" panel:
 
-- **Regular / Bold:** Sets the pre-defined thickness of the individual segments used in the separator display.
+- **Regular / Bold:** Sets the pre-defined thickness of the individual segments used in the separator's digit characters.
 
 - **1 – 4:** Adjusts the gap between individual segments within the separator's digit characters.
 
