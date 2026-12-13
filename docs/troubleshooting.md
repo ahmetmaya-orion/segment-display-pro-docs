@@ -66,7 +66,7 @@ Local Pro objects can contain `segdisp_type`, `segdisp_schema`, `segdisp_edition
 
 **Why these IDs matter:** Review & Recover uses these properties to recognize a SegDisp Pro object and help determine which repairs are safe, especially when its asset-tree assignment or modifier is missing. `segdisp_type` and `segdisp_edition` identify the object as a Pro display, `segdisp_schema` records the recognition-data format, and `segdisp_modifier` remembers the display modifier's name. Changing or deleting them can prevent confident identification, send an object to **Needs Review**, or make supported recovery unavailable. They do not store a backup of your input settings or animation, so keeping them intact does not restore data that has already been deleted.
 
-An object can be recognized while its empty modifier remains ambiguous. Names such as **GeometryNodes** are not proof of a SegDisp modifier. If the remembered modifier name no longer matches, select the correct target only if you recognize it in **Needs Review**; otherwise leave it unchecked. An exact remembered match can still identify a generically named modifier. See [Needs Review](prefs_and_settings.md#needs-review).
+An object can be recognized while its empty modifier remains ambiguous. Names such as **GeometryNodes** are not proof of a SegDisp modifier. If the remembered name no longer matches, select the correct target only if you recognize it in **Needs Review**; otherwise leave it unchecked. An exact remembered match can still identify a generically named modifier. See [Needs Review](prefs_and_settings.md#needs-review).
 
 ### Linking displays from another project {: .clear }
 
@@ -97,7 +97,7 @@ When the add-on is locked, a red message appears at the top of the N-panel and i
 | Message | What it means | What to do |
 | ------- | ------------- | ---------- |
 | Offline period expired | The license couldn't be checked online for 14 days. | Go online, make sure "Allow Online Access" is enabled, and click **Verify now**. The add-on also unlocks on its own within about 2 minutes, or after a Blender restart. |
-| System clock was moved back | Your computer's clock is earlier than the last license check or the last time the add-on was active. | Correct your system date and time, connect to the internet, and click **Verify now**. |
+| System clock was moved back | Your computer's clock is earlier than the last license check or the last time the add-on was used. | Correct your system date and time, go online, make sure "Allow Online Access" is enabled, then click **Verify now**. |
 | License not verified online | The license couldn't be confirmed online. | Go online, make sure "Allow Online Access" is enabled, and click **Verify now**. |
 | Activation belongs to another computer (Status line) | The activation was copied from a different computer. | Activate with your license key on this computer. Each computer needs its own activation. |
 
@@ -107,7 +107,7 @@ After you click **Verify now**, the add-on checks your license online and shows 
 
 | Popup | What it means |
 | ----- | ------------- |
-| License Verified | Your license was confirmed online. It becomes active again and the 14-day offline period starts over. |
+| License Verified | Your license was confirmed online. The add-on is active again and the 14-day offline period starts over. |
 | No Internet Connection | The license server couldn't be reached. Check your internet connection and make sure "Allow Online Access" is enabled in Blender under Preferences > System > Network, then try again. |
 | Verification Failed | The server rejected the activation (for example, the device was removed from your Lemon Squeezy order dashboard) or didn't answer in time. Try again, or activate again with your license key. |
 
@@ -170,7 +170,7 @@ Failed to add relation "VFont -> Node"
 Could not find op_from: ComponentKey(VFBfont Regular, GENERIC_DATABLOCK)
 ```
 
-These are technical warnings from Blender's Dependency Graph (Depsgraph). They occur when Blender attempts to rebuild the internal connection map between objects and fonts while a script or asset is being reloaded. Because the add-on uses complex, nested Geometry Node groups to generate dynamic text, Blender sometimes tries to link the Font datablock to the node tree before the font has been fully registered.
+These are technical warnings from Blender's Dependency Graph (Depsgraph). They occur when Blender attempts to rebuild the internal connection map between objects and fonts while a script or asset is being reloaded. Because the add-on uses complex, nested Geometry Node groups to generate dynamic text, Blender sometimes tries to link the Font datablock to the node tree before it has been fully registered.
 
 This is most common when:
 
@@ -178,7 +178,7 @@ This is most common when:
 - Reverting or restarting the current Blender project file.
 Linking or re-importing the display asset from a library.
 
-**Should you be worried?** No. These messages are non-fatal, purely cosmetic, and do not affect your final output. The fonts referenced in these warnings are only used during the development stage for math, time, and numbering debug purposes. The Segment Display add-on is built entirely using custom meshes and curves, not fonts; it does not rely on these system fonts for the final generated geometry or rendering. Blender's dependency graph recovers automatically after the reload is complete.
+**Should you be worried?** No. These messages are non-fatal, purely cosmetic, and do not affect your final output. The fonts referenced in these warnings are only used during the development stage for math, time, and numbering debug purposes. The Segment Display add-on is built entirely using custom meshes and curves, not fonts; it does not rely on these system fonts for the final generated geometry or rendering. Blender's dependency graph recovers automatically once the reload is complete.
 
 To resolve: Simply save and restart Blender, or open a fresh file. Since the add-on's functionality is not affected, you can safely ignore these messages during your workflow.
 
