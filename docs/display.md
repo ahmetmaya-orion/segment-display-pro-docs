@@ -1,6 +1,6 @@
 
 <figure markdown>
-  ![Numeric month format](assets/images/display_options/v1.0.0/_disp_header.png){ width="370" }
+  ![Segment display overview](assets/images/display_options/v1.0.0/_disp_header.png){ width="370" }
   <figcaption></figcaption>
 </figure>
 
@@ -112,7 +112,7 @@ The 16-segment display unlocks a wide range of font possibilities, thanks to its
 ## Display | Appearances {: .clear }
 
 <figure markdown>
-  ![Numeric month format](assets/images/display_options/v1.0.0/_disp_appear_header.png){ width="600" }
+  ![Display appearance examples](assets/images/display_options/v1.0.0/_disp_appear_header.png){ width="600" }
   <figcaption></figcaption>
 </figure>
 

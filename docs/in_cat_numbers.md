@@ -22,7 +22,7 @@
 
 - **In the Time Category (Timers):** Toggling timer decimals allows for high-precision time tracking. Once enabled, you can set the display to show specific decimal time units, such as centiseconds, deciseconds, or milliseconds.Read more on the [Time page](in_cat_time.md#timer).
 
-**[4] Decimal Length:** This option becomes available when **Decimals** is enabled. It allows you to specify the number of decimal places to display in your digital readout, providing fine-tuned control over the precision of your numerical data.
+**[4] Decimal Length:** This option becomes available when **Decimals** is enabled. It allows you to specify the number of decimal places to display in your digital readout, providing fine-tuned control over the precision of your numeric data.
 
 !!! warning "**Decimal Length** cannot equal the main **Display Length [2]**. An error message will appear if they match."
 
@@ -46,7 +46,7 @@ Blender uses single-precision floats (float32), which limit the precision of a s
 
 The groups control blocks of the current number; they are not fixed decimal or place-value separator groups. **Display Length** determines which groups remain active, while **Decimals** and **Decimal Length** determine decimal formatting. The rightmost group **[1]** remains active for whole numbers when Decimals is off.
 
-![Numbers Simple](assets/images/in_cat_numbers/v1.0.0/ui_num_complex.png){ align=right width="300" }
+![Complex Number input controls](assets/images/in_cat_numbers/v1.0.0/ui_num_complex.png){ align=right width="300" }
 
 
 
@@ -86,7 +86,7 @@ The callouts below refer to the five input fields in the Complex Number UI scree
 
 **[5] Leftmost input group:** Sets the leftmost three-digit block, from 0-999.
 
-![Numbers Simple](assets/images/in_cat_numbers/v1.0.0/disp_num_complex.png){ width="700" }
+![Complex Number display example](assets/images/in_cat_numbers/v1.0.0/disp_num_complex.png){ width="700" }
 
 !!! info "Note"
     Groups that are not needed for the selected Display Length become inactive. These five callout numbers are separate from the Simple Number Inputs callouts above.
