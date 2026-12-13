@@ -50,10 +50,6 @@ The object settings will only appear if a Segment Display object is active or se
 !!! info "Important"
     Each edition can only control objects created with that edition. SegDisp Pro cannot control SegDisp Lite objects, and SegDisp Lite cannot control SegDisp Pro objects. Use the matching add-on's N-panel to adjust each object.
 
-### N-panel controls respond slowly
-
-If the Segment Display N-panel lags when you enter or adjust values, check whether Blender’s Properties editor is on the **Modifiers** tab. Switching to another tab, such as **Object Properties**, can make the N-panel controls noticeably more responsive. Try the same control again. You don’t need to disable or remove the modifier.
-
 ### Pro recognition properties and modifiers
 
 
@@ -73,6 +69,12 @@ An object can be recognized while its empty modifier remains ambiguous. Names su
 Linking SegDisp objects from another project is not currently a validated workflow. Configure and animate displays in their owning project. Changes saved there do not live-update an already open destination; reload the source library after repairing and saving the source.
 
 Lite testing showed modifier input-type errors after a source-library reload (**Property type does not match input socket**, for example on Show Separator Origin Point). Restarting Blender cleared the observed error, but is not a guaranteed fix or a confirmed Pro defect. Neither still nor animated rendering through this nested-link workflow has been validated. Recovery does not directly edit source-linked modifiers, although reconnecting a shared asset library can affect linked displays visually.
+
+---
+
+## N-panel controls respond slowly
+
+If the Segment Display N-panel lags when you enter or adjust values, check whether Blender’s Properties editor is on the **Modifiers** tab. Switching to another tab, such as **Object Properties**, can make the N-panel controls noticeably more responsive. Try the same control again. You don’t need to disable or remove the modifier.
 
 ---
 
