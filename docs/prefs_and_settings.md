@@ -101,7 +101,7 @@ The object's `segdisp_*` properties can identify it as a Pro display without ide
 Use this section when a supported project library link is broken or points to an asset outside the current installation. Check the stored path, installed target and affected displays, then review **Reconnect this library**.
 
 
-<!-- ![Review & Recover | Reconnect Asset Library](assets/images/preferences/v1.0.1/r&r_reconnect_asset_library.png) -->
+<!-- ![Review & Recover - Disp needs re-link](assets/images/preferences/v1.0.1/r&r_disp_needs_relink.png){ align=right } -->
 
 
 <figure markdown="span">
@@ -233,6 +233,9 @@ The **Clock Start Frame** and **Timer Start Frame** options set the starting fra
 
 !!! info
      These options only work correctly with whole-number frame rates (e.g., 24, 25, 30, 60). Decimal frame rates such as 23.98 or 29.97 will produce slightly inaccurate results due to mathematical limitations.
+
+!!! warning "Frame rate is set per object"
+    Set **Addon Frame Rate** separately on every Segment Display object that uses Clock or Timer. Match each object’s setting to the scene’s frame rate. Changing it on one display does not update the others.
 
 <div class="grid" markdown>
 
