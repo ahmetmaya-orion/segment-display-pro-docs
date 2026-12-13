@@ -97,7 +97,7 @@ When the add-on is locked, a red message appears at the top of the N-panel and i
 | Message | What it means | What to do |
 | ------- | ------------- | ---------- |
 | Offline period expired | The license couldn't be checked online for 14 days. | Go online, make sure "Allow Online Access" is enabled, and click **Verify now**. The add-on also unlocks on its own within about 2 minutes, or after a Blender restart. |
-| System clock was moved back | Your computer's clock is earlier than the last license check or the current time on the server. | Correct your system date and time, go online, make sure "Allow Online Access" is enabled, then click **Verify now**. |
+| System clock was moved back | Your computer's clock is earlier than the last license check or the last time the add-on was used. | Correct your system date and time, go online, make sure "Allow Online Access" is enabled, then click **Verify now**. |
 | License not verified online | The license couldn't be confirmed online. | Go online, make sure "Allow Online Access" is enabled, and click **Verify now**. |
 | Activation belongs to another computer (Status line) | The activation was copied from a different computer. | Activate with your license key on this computer. Each computer needs its own activation. |
 
@@ -108,7 +108,7 @@ After you click **Verify now**, the add-on checks your license online and shows 
 | Popup | What it means |
 | ----- | ------------- |
 | License Verified | Your license was confirmed online. The add-on is active again and the 14-day offline period starts over. |
-| No Internet Connection | The license server couldn't be reached. Check your internet connection and make sure "Allow Online Access" is enabled in Blender under Preferences > System > Network. |
+| No Internet Connection | The license server couldn't be reached. Check your internet connection and make sure "Allow Online Access" is enabled in Blender under Preferences > System > Network, then try again. |
 | Verification Failed | The server rejected the activation (for example, the device was removed from your Lemon Squeezy order dashboard) or didn't answer in time. Try again, or activate again with your license key. |
 
 ---
@@ -183,7 +183,6 @@ Linking or re-importing the display asset from a library.
 To resolve: Simply save and restart Blender, or open a fresh file. Since the add-on's functionality is not affected, you can safely ignore these messages during your workflow.
 
 <a href="https://projects.blender.org/blender/blender/issues/154517" target="_blank" rel="noopener">See the current issue on Blender Developer</a>
-
 
 
 
