@@ -16,7 +16,7 @@ The Settings & Preferences panel is where you manage your license activation and
 The License Activation section displays your current activation status and allows you to manage your license key.
 
 License notice: In the last 3 days of the offline grace period (e.g. "Offline verification: 2 days left") or when the add-on is locked (e.g. "Offline period expired"), a red message appears at the top of this section. The same notice also appears at the top of the add-on's N-panel. See the [Activation page](installation.md#activationdeactivation) for details.
-Read more...: Opens a popup explaining the cause and what to do.
+Read more...: Opens a popup with the full explanation and the steps to fix it.
 Verify now: Checks your license online right away and shows the result: "License Verified", "No Internet Connection" or "Verification Failed". Verifying never uses another activation seat. See [Verify now results](troubleshooting.md#verify-now-results).
 
 Status: Shows whether your license is currently activated or not (checkmark icon when active). When the add-on is locked, it shows "Not Activated" and the reason appears in the red license notice above it. Other problems, for example "Activation belongs to another computer", are shown here.
@@ -165,7 +165,7 @@ The **Resources & Support** box in the add-on preferences collects quick links t
 - **Troubleshooting:** Opens the [Troubleshooting](troubleshooting.md) page.
 - **Orion November Studio:** Opens the studio website.
 - **SegDisp Pro Overview Video:** Opens the add-on overview video on YouTube.
-- **Email Support:** :material-tag-outline: **Pro v1.0.1 and later.** Opens your default email app with a new message to **support@orionnovemberstudio.com**. If nothing opens, your computer may not have a default email app configured. Send your message to that address from any email account.
+- **Email Support:** :material-tag-outline: **Pro v1.0.1 and later.** Opens your default email app with a new message to **support@orionnovemberstudio.com**. If nothing opens, your computer has no default email app set up; send your message to that address from any email account.
 - **Manage My Orders:** Opens your Lemon Squeezy order dashboard, where you can find your license key and manage your activations.
 
 !!! info "Contacting support"
@@ -192,7 +192,7 @@ About shows your installed product information and update-check results. Open **
 The v1.0.1 interface labels this group **Add-on Credits**.
 
 - **Add-on Version:** The version of the code currently running in Blender.
-- **Assets Version:** The version reported by the installed asset file. **Unknown** means the asset version could not be read, not that the asset is up to date.
+- **Assets Version:** The version reported by the installed asset file. **Unknown** means its version information is unavailable, not that the asset is current.
 - **Compatible Blender:** The add-on's declared minimum Blender version, not a list of every tested or recommended version. See [Requirements](installation.md#requirements).
 - **Developer:** The product's developer credit.
 
