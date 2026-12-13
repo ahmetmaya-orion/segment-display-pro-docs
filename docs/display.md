@@ -114,6 +114,14 @@ The 16-segment display unlocks a wide range of font possibilities, thanks to its
 
 ![Display Appearances Panel](assets/images/display_options/v1.0.2/disp_appear_ui.png){ align=right width="350" }
 
+<figure class="img-hover right" markdown>
+
+  ![Minus Sign Base Style: complete digit base](assets/images/display_options/v1.0.0/disp-minus-base-def.png){ width="350" }
+  
+  ![Minus Sign Base Style: minus sign base only](assets/images/display_options/v1.0.0/disp-minus-base-hover.png){ .hover-img width="350" aria-hidden="true" }
+
+</figure>
+
 **[2] Toggle Led:** Enables or disables the LED emission effect on the display segments.
 
 !!! info wrap
@@ -134,14 +142,7 @@ The 16-segment display unlocks a wide range of font possibilities, thanks to its
 
 **[7] Minus Sign Base Style:** Selects whether to display the complete digit base or only the the minus sign's base.
 
-<figure class="img-hover left" markdown>
-
-  ![Minus Sign Base Style: complete digit base](assets/images/display_options/v1.0.0/disp-minus-base-def.png){ width="400" }
-  
-  ![Minus Sign Base Style: minus sign base only](assets/images/display_options/v1.0.0/disp-minus-base-hover.png){ .hover-img width="400" aria-hidden="true" }
-
-</figure>
-
 **[8] Digit Separator Base Style:** Selects whether to display the complete digit base or only the separator segment variations. For a more realistic look, select "Whole Display."
 
 **[9] Base Z Offset & Thickness:** Controls the distance from the display base to the LED surface and the overall thickness of the base panel.
+
