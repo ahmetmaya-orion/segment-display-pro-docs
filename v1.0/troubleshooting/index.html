@@ -1132,6 +1132,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#n-panel-controls-respond-slowly" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        N-panel controls respond slowly
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#licensing" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1140,9 +1151,10 @@
     </span>
   </a>
   
-</li>
-      
-        <li class="md-nav__item">
+    <nav class="md-nav" aria-label="Licensing">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
   <a href="#license-deactivation-before-uninstall" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1152,8 +1164,8 @@
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
+        
+          <li class="md-nav__item">
   <a href="#license-locked-messages" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1173,6 +1185,11 @@
       
     </span>
   </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
         
@@ -1419,11 +1436,14 @@
 <p>Linking SegDisp objects from another project is not currently a validated workflow. Configure and animate displays in their owning project. Changes saved there do not live-update an already open destination; reload the source library after repairing and saving the source.</p>
 <p>Lite testing showed modifier input-type errors after a source-library reload (<strong>Property type does not match input socket</strong>, for example on Show Separator Origin Point). Restarting Blender cleared the observed error, but is not a guaranteed fix or a confirmed Pro defect. Neither still nor animated rendering through this nested-link workflow has been validated. Recovery does not directly edit source-linked modifiers, although reconnecting a shared asset library can affect linked displays visually.</p>
 <hr />
+<h2 id="n-panel-controls-respond-slowly">N-panel controls respond slowly<a class="headerlink" href="#n-panel-controls-respond-slowly" title="Permanent link">&para;</a></h2>
+<p>If the Segment Display N-panel lags when you enter or adjust values, check whether Blender’s Properties editor is on the <strong>Modifiers</strong> tab. Switching to another tab, such as <strong>Object Properties</strong>, can make the N-panel controls noticeably more responsive. Try the same control again. You don’t need to disable or remove the modifier.</p>
+<hr />
 <h2 id="licensing">Licensing<a class="headerlink" href="#licensing" title="Permanent link">&para;</a></h2>
 <p>Activation limits per license key: <strong>Pro: 3 activation seats; Lite: 1 activation seat.</strong></p>
 <p>Segment Display Pro is a commercial add-on. It uses license-key activation, so a
 valid key is required to unlock the full feature set. See the <a href="../installation/#activationdeactivation">Activation Page</a> for details.</p>
-<h2 id="license-deactivation-before-uninstall">License Deactivation Before Uninstall<a class="headerlink" href="#license-deactivation-before-uninstall" title="Permanent link">&para;</a></h2>
+<h3 id="license-deactivation-before-uninstall">License Deactivation Before Uninstall<a class="headerlink" href="#license-deactivation-before-uninstall" title="Permanent link">&para;</a></h3>
 <div class="admonition warning">
 <p class="admonition-title">Always deactivate your license before uninstalling the add-on.</p>
 <p>If you remove the add-on without deactivating first, the device will still count toward your activation limit. Unfortunately, Blender's API does not allow add-ons to prevent or intercept the uninstall action, so the add-on cannot warn you or auto-deactivate at that point. If you accidentally uninstall without deactivating, you can free up the slot yourself from your <a href="https://app.lemonsqueezy.com/my-orders" target="_blank" rel="noopener">Lemon Squeezy order dashboard</a>. If you need help with this, please contact us via our support email.</p>
@@ -1432,7 +1452,7 @@ valid key is required to unlock the full feature set. See the <a href="../instal
 <p class="admonition-title">License activation and deactivation both require an internet connection.</p>
 <p>Activation validates your license key online, and deactivation contacts the server to free up your activation slot. This ensures your activation count stays accurate and protected. If either fails, make sure "Allow Online Access" is enabled in Blender under Preferences &gt; System &gt; Network.</p>
 </div>
-<h2 id="license-locked-messages">License Locked Messages<a class="headerlink" href="#license-locked-messages" title="Permanent link">&para;</a></h2>
+<h3 id="license-locked-messages">License Locked Messages<a class="headerlink" href="#license-locked-messages" title="Permanent link">&para;</a></h3>
 <p>When the add-on is locked, a red message appears at the top of the N-panel and in the license panel in Preferences, with <strong>Read more...</strong> and <strong>Verify now</strong> buttons below it. The Status line shows "Not Activated". None of these use a new activation seat.</p>
 <table>
 <thead>
@@ -1465,7 +1485,7 @@ valid key is required to unlock the full feature set. See the <a href="../instal
 </tr>
 </tbody>
 </table>
-<h3 id="verify-now-results">Verify now results<a class="headerlink" href="#verify-now-results" title="Permanent link">&para;</a></h3>
+<h4 id="verify-now-results">Verify now results<a class="headerlink" href="#verify-now-results" title="Permanent link">&para;</a></h4>
 <p>After you click <strong>Verify now</strong>, the add-on checks your license online and shows one of these popups:</p>
 <table>
 <thead>
