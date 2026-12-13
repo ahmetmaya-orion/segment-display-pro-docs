@@ -52,7 +52,7 @@ The object settings will only appear if a Segment Display object is active or se
 
 ### N-panel controls respond slowly
 
-If the Segment Display N-panel lags when you enter or adjust values, check whether Blender’s Properties editor is on the **Modifiers** tab. Switch the Properties editor to another tab, such as **Object Properties**, then try the same control again. You don’t need to disable or remove the modifier.
+If the Segment Display N-panel lags when you enter or adjust values, check whether Blender’s Properties editor is on the **Modifiers** tab. Switching to another tab, such as **Object Properties**, can make the N-panel controls noticeably more responsive. Try the same control again. You don’t need to disable or remove the modifier.
 
 ### Pro recognition properties and modifiers
 
