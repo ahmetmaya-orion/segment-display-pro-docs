@@ -14,7 +14,7 @@ Separators are the characters placed between digits or display groups, such as c
 
 ![Separators General](assets/images/separators/v1.0.0/sep_general.png){ align=right width="280" }
 
-**[1] Separators tab:** Selects which separator to edit. Use this tab to switch between the different separators available in your display, allowing you to configure each one individually.
+**[1] Separators tab:** Select which separator to edit. Use this tab to switch between the different separators available in your display, allowing you to configure each one individually.
 
 **[2] Characters:** Selects which character is used as the separator between digits (e.g., colon, dot, dash, slash).
 
@@ -30,7 +30,7 @@ Each character and shape has its own dedicated settings and properties. These op
 - **Dash Length:** Controls the length of the dash separator character.
 - **Colon Distance:** Adjusts the vertical spacing between the two dots of the colon separator.
 
-**[4] Shape Corners:** Toggles between sharp or rounded corners on the separator character shapes. **Round Style:** Controls the rounding style applied to dash or slash/line rectangle-shaped previews.
+**[4] Shape Corners:** Toggles between sharp or rounded corners on the separator character shapes. **Round Style:** Selects the rounding style applied to dash or slash/line rectangle-shaped characters.
 
 **[5] Character Angle:** Switches the separator character between **Straight** and **Shear**. **Note:** Not available for slash and line characters.
 
@@ -83,7 +83,7 @@ See the [Alphanumeric Input page](in_cat_alphanum.md#multi-display-setup) for mo
 
 **[5] Style Options:** Fine-tunes the look of the separator's digit character in the "Whole Sep. | Style Options" panel:
 
-- **Regular / Bold:** Sets the pre-defined thickness of the individual segments used in the separator's digit characters.
+- **Regular / Bold:** Sets the pre-defined thickness of the individual segments used in the separator display.
 
 - **1 – 4:** Adjusts the gap between individual segments within the separator's digit characters.
 
