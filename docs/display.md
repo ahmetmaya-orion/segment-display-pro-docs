@@ -123,9 +123,11 @@ The 16-segment display unlocks a wide range of font possibilities, thanks to its
 - **Light-Emitting:** A glowing LED material where active segments emit light and inactive segments appear as a dark monochrome tone, creating the classic on-off contrast of real LED displays. Found on elevator floor indicators, electronic scoreboards, industrial control panels, gas station price signs, and digital alarm clocks.
 - **Monochrome:**  A flat, non-emitting material where segments appear as solid dark shapes against a neutral background, with no glow or lighting effect. Mimics passive LCD panels found on calculators, digital watches, and air conditioning controllers, where segments are always visible but never illuminate.
 
+
+
 ### LED {: .clear }
 
-![Display Appearances Header](assets/images/display_options/v1.0.2/disp_appear_ui.png){ align=right width="280" }
+![Display Appearances Header](assets/images/display_options/v1.1.0/disp_appear_ui_led.png){ align=right width="280" }
 
 **[2] Toggle Led:** Enables or disables the LED emission effect on the display segments.
 
@@ -137,24 +139,39 @@ The 16-segment display unlocks a wide range of font possibilities, thanks to its
 !!! info wrap
     The strength option is not available for passive LED materials.
 
+
+
 ### LED Base
+
+![Display Appearances Header](assets/images/display_options/v1.1.0/disp_appear_ui_ledbase.png){ align=right width="280" }
 
 **[4] Toggle Led Base:** Enables or disables the display base panel behind the segments.
 
 **[5] Base | Top/Side Colors:** Sets the color of the side/top surfaces of the base behind active segments. Each LED material has its own specific color settings.
 
+
+<!-- #### Minus Sign & Digit Separators  -->
+
 **[6] Minus Sign Base Visibility:** Keeps the minus sign base permanently visible, even when the minus sign is disabled in the Numbers panel.
 
-**[7] Minus Sign Base Style:** Selects whether to display the complete digit base or only the the minus sign's base.
 
-<figure class="img-hover left" markdown>
 
-  ![Minus Sign Base Style: complete digit base](assets/images/display_options/v1.0.0/disp-minus-base-def.png){ width="300" }
+#### Base Styles {: .clear }
+
+<figure class="img-hover right" markdown>
+
+  ![Minus Sign Base Style: complete digit base](assets/images/display_options/v1.0.0/disp-minus-base-def.png){ width="280" }
   
-  ![Minus Sign Base Style: minus sign base only](assets/images/display_options/v1.0.0/disp-minus-base-hover.png){ .hover-img width="300" aria-hidden="true" }
+  ![Minus Sign Base Style: minus sign base only](assets/images/display_options/v1.0.0/disp-minus-base-hover.png){ .hover-img width="280" aria-hidden="true" }
 
 </figure>
 
+**[7] Minus Sign Base Style:** Selects whether to display the complete digit base or only the the minus sign's base.
+
 **[8] Digit Separator Base Style:** Selects whether to display the complete digit base or only the separator segment variations. For a more realistic look, select "Whole Display."
+
+
+
+#### Additional Base Options {: .clear }
 
 **[9] Base Z Offset & Thickness:** Controls the distance from the display base to the LED surface and the overall thickness of the base panel.
