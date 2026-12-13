@@ -50,6 +50,10 @@ The object settings will only appear if a Segment Display object is active or se
 !!! info "Important"
     Each edition can only control objects created with that edition. SegDisp Pro cannot control SegDisp Lite objects, and SegDisp Lite cannot control SegDisp Pro objects. Use the matching add-on's N-panel to adjust each object.
 
+### N-panel controls respond slowly
+
+If the Segment Display N-panel lags when you enter or adjust values, check whether Blender’s Properties editor is on the **Modifiers** tab. Switch the Properties editor to another tab, such as **Object Properties**, then try the same control again. You don’t need to disable or remove the modifier.
+
 ### Pro recognition properties and modifiers
 
 
