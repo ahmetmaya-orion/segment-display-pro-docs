@@ -42,13 +42,13 @@ Blender uses single-precision floats (float32), which limit the precision of a s
 The groups control blocks of the current number; they are not fixed decimal or place-value separator groups. **Display Length** determines which groups remain active, while **Decimals** and **Decimal Length** determine decimal formatting. The rightmost group **[1]** remains active for whole numbers when Decimals is off.
 
 <figure markdown>
-  ![Complex Number Display](assets/images/in_cat_numbers/v1.0.0/disp_num_complex.png){ width="600" }
+  ![Complex Number display example](assets/images/in_cat_numbers/v1.0.0/disp_num_complex.png){ width="600" }
 </figure>
 
 </div>
 
 <figure markdown>
-  ![Complex Number UI](assets/images/in_cat_numbers/v1.0.0/ui_num_complex.png){ width="400" }
+  ![Complex Number input controls](assets/images/in_cat_numbers/v1.0.0/ui_num_complex.png){ width="400" }
 </figure>
 
 </div>

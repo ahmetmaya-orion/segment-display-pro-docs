@@ -1,5 +1,5 @@
 
-![Viewport Page Header](assets/images/viewport_overlays/v1.0.0/_snap_guides_header.jpg){ align=right width="400" }
+![Viewport snap guides](assets/images/viewport_overlays/v1.0.0/_snap_guides_header.jpg){ align=right width="400" }
 
 In complex 3D scenes, constantly switching between viewport shading modes to check your segment display can slow you down. Real LED panels are visible from across a room, but in Blender's Solid viewport mode, material-based effects like emission aren't rendered. SegDisp Pro includes viewport utilities that let you preview your display without leaving Solid mode, so you don't have to switch to Material or Rendered view just to see your results, keeping performance smooth even in busy scenes. Additional overlays let you visualize inactive segments for easier layout and snap-align your display to other objects. This section covers all viewport and overlay inputs across two groups: Solid Viewport Preview and Overlay helpers.
 

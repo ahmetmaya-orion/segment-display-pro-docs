@@ -1,5 +1,5 @@
 
-![Display Header](assets/images/display_options/v1.0.0/_disp_header.png){ align=right width="350" }
+![Segment display overview](assets/images/display_options/v1.0.0/_disp_header.png){ align=right width="350" }
 
 The display is the core visual element of any segment display, the panel of illuminated segments that forms each digit or character. In real-world electronics, displays vary in segment count (7-segment for simple digits, 14 or 16-segment for full alphanumeric characters), thickness, angle, and overall styling. SegDisp Pro gives you full control over the display model, segment appearance, font variations, alignment, spacing, sizing, and material properties. This section covers all display-related inputs across four panels: Models & Styles, Segment Fonts, Align/Spacing/Size, and Appearances.
 
@@ -103,7 +103,7 @@ The 16-segment display unlocks a wide range of font possibilities, thanks to its
 
 ## Display | Appearances {: .clear }
 
-![Display Appearances Header](assets/images/display_options/v1.0.0/_disp_appear_header.png){ align=right width="350" }
+![Display appearance examples](assets/images/display_options/v1.0.0/_disp_appear_header.png){ align=right width="350" }
 
 **[1] Display Material:** Selects the material applied to the display.
 

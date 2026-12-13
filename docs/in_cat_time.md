@@ -1,5 +1,5 @@
 
-![Time Overview](assets/images/in_cat_time/_time_header.png){ align=right width="350" }
+![Time input overview](assets/images/in_cat_time/_time_header.png){ align=right width="350" }
 
 ## General Overview 
 
