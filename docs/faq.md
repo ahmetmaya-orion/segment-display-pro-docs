@@ -28,7 +28,7 @@ Quick answers to the most common questions about Segment Display Pro and Segment
     
     :material-tag-outline: **Add-on v1.1.0**
 
-    Segment Display Pro and Segment Display Lite v1.1.0 support Blender 5.1 (starting at **5.1.2**) and **Blender 5.2**. Compatibility with later Blender series has not been confirmed. The add-on runs on Windows, macOS and Linux (tested on Windows 11 only), and works with both the Cycles and EEVEE render engines. If a future add-on update needs a newer Blender version, the add-on will notify you. See the [Installation & Activation](installation.md#requirements) page for the full system requirements.
+    Segment Display Pro and Segment Display Lite v1.1.0 support Blender 5.1 (starting at **5.1.2**) and **Blender 5.2**. Earliest Blender 5.2 patch tested: **5.2.5**. Compatibility with later Blender series has not been confirmed. The add-on runs on Windows, macOS and Linux (tested on Windows 11 only), and works with both the Cycles and EEVEE render engines. If a future add-on update needs a newer Blender version, the add-on will notify you. See the [Installation & Activation](installation.md#requirements) page for the full system requirements.
 
 
 ??? question "How do I update the add-on without losing my activation?"

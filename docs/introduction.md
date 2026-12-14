@@ -41,7 +41,7 @@ display geometry stays procedural and adjustable after creation.
 | Asset Size          | 170 – 200 MB³                  |
 
 !!! info "Important"
-    ¹ Segment Display Pro v1.1.0 supports Blender 5.1 (starting at 5.1.2) and Blender 5.2. Compatibility with later Blender series has not been confirmed.
+    ¹ Segment Display Pro v1.1.0 supports Blender 5.1 (starting at 5.1.2) and Blender 5.2. Earliest Blender 5.2 patch tested: **5.2.5**. Compatibility with later Blender series has not been confirmed.
 
     ² The Segment Display add-on was not developed for a specific operating system. However, it has only been tested on a Windows 11 system. Before purchasing the Pro edition, we recommend testing your system with the free Lite edition.
     

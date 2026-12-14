@@ -7,7 +7,7 @@
 :material-tag-outline: **Blender vs. add-on versions:** **Blender 5.2** marks guidance specific to that Blender series. **Add-on v1.1.0** refers to the Segment Display Pro release. When both matter, both labels appear. The manual’s version selector follows add-on releases, not Blender releases.
 
 !!! info "Blender Compatibility"
-    Segment Display Pro v1.1.0 supports Blender 5.1 (starting at **5.1.2**) and **Blender 5.2**. Compatibility with later Blender series has not been confirmed.
+    Segment Display Pro v1.1.0 supports Blender 5.1 (starting at **5.1.2**) and **Blender 5.2**. Earliest Blender 5.2 patch tested: **5.2.5**. Compatibility with later Blender series has not been confirmed.
 
 !!! note "Note for Lite edition users:" 
      The Segment Display Lite edition does not have a separate user manual. However, Lite users can still reference this manual for the Installation, Activation, Troubleshooting, and Settings & Preferences sections, as they apply to both editions. **Exception: Lite's asset recovery procedure differs from Pro's and is not covered in this manual.** The remaining sections (such as Input Categories) cover Pro-specific features, but may still be useful as a general reference.
