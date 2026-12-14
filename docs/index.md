@@ -4,6 +4,8 @@
 
 :material-tag-outline: **Patch-specific instructions:** A tag icon followed by a version label identifies instructions that apply only to the stated patch version or version range (for example, **v1.0.1 only** or **v1.0.1 and later**).
 
+:material-tag-outline: **Blender vs. add-on versions:** **Blender 5.2** marks guidance specific to that Blender series. **Add-on v1.1.0** refers to the Segment Display Pro release. When both matter, both labels appear. The manual’s version selector follows add-on releases, not Blender releases.
+
 !!! info "Blender Compatibility"
     SegDisp v1.0.1 has been tested with **Blender 5.1.2**, the recommended version for this release.
     The declared minimum requirement remains **Blender 5.1.1**, but v1.0.1 has not yet been re-tested on that version.

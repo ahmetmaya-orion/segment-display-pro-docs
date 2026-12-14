@@ -64,6 +64,15 @@ Local Pro objects can contain `segdisp_type`, `segdisp_schema`, `segdisp_edition
 
 An object can be recognized while its empty modifier remains ambiguous. Names such as **GeometryNodes** are not proof of a SegDisp modifier. If the remembered modifier name no longer matches, select the correct target only if you recognize it in **Needs Review**; otherwise leave it unchecked. An exact remembered match can still identify a generically named modifier. See [Needs Review](prefs_and_settings.md#needs-review).
 
+### Why do I see `sdpro_` and `segdisp_` properties on my display object? {: .clear }
+
+Select a Segment Display Pro object and open **Item > Properties** in the 3D Viewport sidebar. The custom properties listed there are expected. They are not extra Geometry Nodes inputs.
+
+- :material-tag-outline: **Blender 5.2:** `sdpro_collapse_*` remembers which sidebar sections are expanded for this display. On Blender 5.1, the add-on stored this state on the Geometry Nodes modifier. Blender 5.2 changed how modifier inputs are exposed, so the add-on now stores this state on the object. That’s why the checkboxes can appear under **Item > Properties**.
+- `segdisp_*` properties are existing identity markers, not new Blender 5.2 controls. **Review & Recover** uses them to recognize the display. `segdisp_schema = 1` describes the marker format, not the add-on version.
+
+**No action needed.** Leave these properties in place. Use the chevrons in the Segment Display Pro sidebar to expand or collapse sections. Editing or deleting the identity markers can make it harder for **Review & Recover** to recognize the display.
+
 ### Linking displays from another project {: .clear }
 
 Linking SegDisp objects from another project is not currently a validated workflow. Configure and animate displays in their owning project. Changes saved there do not live-update an already open destination; reload the source library after repairing and saving the source.
@@ -122,6 +131,16 @@ Blender uses single-precision floating point (float32) internally, which limits 
 ![Number Precision](assets/images/troubleshoot/num_precision.png){ width="1000" }
 
 Complex input splits the current number into five three-digit input groups, each accepting **0-999**, for up to **15 display digits**. These groups are not fixed decimal or place-value separator groups: Display Length controls which groups are active, and Decimal Length controls decimal formatting. Group **[1]** also remains active for whole numbers when Decimals is off. See the [Numbers Page](in_cat_numbers.md) for details.
+
+---
+
+## Typed numeric values can exceed the intended range
+
+:material-tag-outline: **Blender 5.2**
+
+Typing directly into a Segment Display Pro numeric field can accept values outside the intended range. This applies to whole-number and decimal fields. The Geometry Nodes asset still defines the minimum and maximum used when you drag the control, but these are not hard limits on typed values.
+
+**To stay in range, click and drag the field instead of typing.** If you entered an out-of-range value, drag it back into range, type a known in-range value, or hover over the field and press **Backspace** to reset it to its default.
 
 ---
 
