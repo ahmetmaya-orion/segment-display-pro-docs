@@ -173,13 +173,34 @@ Activation limits per license key: **Pro: 3 activation seats; Lite: 1 activation
 4. If Asset Status shows **Not Available**, reinstall the matching complete package to restore the shipped asset in the add-on's `assets` folder, then restart again. Do not delete modifiers or remove node-tree assignments to fix this state.
 5. If supported connection issues remain while the installed asset is available, open **Edit > Preferences > Add-ons > Segment Display Pro > Asset Status > Review & Recover…**. Review the proposed actions, recover, inspect the result and save the project. See [the recovery walkthrough](prefs_and_settings.md#review-recover).
 
-Reconnection uses settings and animation still present in your project. It cannot restore data already deleted by removing a modifier or node-tree assignment. **Lite recovery differs and is not covered in this Pro manual.**
+Reconnection uses settings and animation still present in your project. It cannot restore data already deleted by removing a modifier or node-tree assignment. **Lite uses a separate Re-link Asset workflow; see the Blender 5.2 walkthrough below.**
 
 !!! info "Changing Blender versions"
     Blender keeps installations in version-specific folders, so changing Blender versions can change asset paths. Install a matching, supported package in the target Blender version and restart before checking the project. Recovery is not a guarantee of compatibility with an untested Blender version.
 
 !!! warning "Custom add-on directories are not tested"
     If you installed the add-on into a custom Target Path or Script Directory, updating may not work properly. Use the default add-on folder.
+
+### Continue an existing project in Blender 5.2
+
+:material-tag-outline: **Blender 5.2** · :material-tag-outline: **Add-on v1.1.0**
+
+Use these steps when moving a project from Blender 5.1 to a separate Blender 5.2 installation. If you are only updating the add-on within the same Blender installation, follow the steps above instead.
+
+1. **Keep a Blender 5.1 copy.** Save a separate copy of the project before opening it in Blender 5.2. Do not overwrite the original or delete its add-on assets to force a repair.
+2. **Install the matching v1.1.0 ZIP in Blender 5.2.** In **Edit > Preferences > Add-ons**, choose **Install from Disk** and select the complete ZIP for your edition. Leave **Target Path** set to **Default**. If that edition is already installed in Blender 5.2, enable **Overwrite**. Install both matching ZIPs if your project uses both editions. Enable the add-on and **restart Blender before opening the project**. If **Asset Status** shows **Not Available**, reinstall the complete matching ZIP and restart again. Do not remove the modifier or its node tree.
+3. **Open the copy and check the displays before repairing.** Inspect a non-keyframed setting and scrub to a known keyframe. A working display can still show a notice: the project links to an external `.blend` asset that may still be in the Blender 5.1 add-on folder. If the asset is reachable, the display can work normally. If the link is broken, the display may stop working, but that alone does not mean settings or animation were lost.
+4. **Reconnect to the Blender 5.2 installation if needed.** If there is no warning and the project already points to the correct assets, skip repair. In a mixed project, reconnect each edition separately.
+
+    - **Segment Display Pro:** Open **Edit > Preferences > Add-ons > Segment Display Pro > Asset Status > Review & Recover**. Look for **Linked to an asset file outside this installation**, review the old path and affected displays, then choose the library reconnection. For missing node trees or modifiers, see [Review & Recover](prefs_and_settings.md#review-recover).
+    - **Segment Display Lite:** Open **Edit > Preferences > Add-ons > Segment Display Lite > Asset Status > Re-link Asset**. Lite does not offer the Pro recovery preview or modifier recreation.
+
+    !!! info "Reconnecting changes the project link, not the asset files"
+        Review & Recover and Re-link Asset point the open project to the matching asset already installed in Blender 5.2. They do not move or copy the Blender 5.1 asset file. Save the project to keep the updated link.
+
+5. **Verify, save, and reopen the copy in Blender 5.2.** Check that the links point to the assets in the current installation, non-keyframed settings persist, and existing animation still plays. Reconnecting does not restore deleted settings or keyframes, and it does not save the project for you.
+
+This workflow was tested with both editions in one project using the default add-on target. Custom add-on locations may behave differently.
 
 ## Uninstalling
 
