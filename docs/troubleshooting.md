@@ -20,9 +20,9 @@ In About, these cases appear as **Doesn’t match add-on version** next to Asset
 
 ### Recovery limits and lost settings
 
-Reconnecting a library restores displays using settings and animation still present. **Restore Node Tree** assigns the tree to an existing supported modifier; it cannot restore settings or animation already deleted by removing the assignment in the Geometry Nodes panel. Removing the asset through **Outliner > Blender File** can leave recoverable settings, but is not a recommended repair method.
+Reconnecting a library restores displays using settings and animation still in the project. **Restore Node Tree** reuses the existing modifier. In testing, unkeyframed values returned after reassignment on :material-tag-outline: **Blender 5.2.5**, but not on :material-tag-outline: **Blender 5.1.2**. This is not guaranteed. A message that previous values could not be verified is not proof they were lost.
 
-**Recreate Missing Modifier (Defaults)** is opt-in and adds a new modifier at the end of the stack. It does not restore deleted settings, animation or the original stack position. Pro v1.0.2 shows the deleted-settings warning in **Restore Node Tree** and **Needs Review**. The v1.0.1 Restore Node Tree dialog does not show that warning, but the same recovery limit applies. See the [full walkthrough](prefs_and_settings.md#review-recover).
+**Recreate Missing Modifier (Defaults)** is opt-in and adds a replacement at the end of the stack. It starts with defaults, not the previous unkeyframed values. After either repair, Blender can apply surviving keyframes when you play or scrub the timeline if their animation paths match the recovered inputs. Recovery does not recreate deleted keyframes. Do not unlink the tree or remove the modifier or asset as a repair step. See the [full walkthrough](prefs_and_settings.md#review-recover).
 
 ### Blender temporarily stops responding
 

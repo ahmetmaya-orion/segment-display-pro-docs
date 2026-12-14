@@ -78,9 +78,16 @@ This section restores the asset-tree assignment on an existing, identified modif
 ![Restore Node Tree | Empty Modifier](assets/images/preferences/v1.1.0/r&r_restore_node_tree_recovery.png) -->
 
 !!! warning "Deleted settings and animation are not restored"
-    Assigning the tree again cannot restore input settings or animation already deleted when you removed the node tree from the Geometry Nodes panel. By contrast, removing the asset through **Outliner > Blender File** can leave settings that recovery can retain. Recovery depends on the data still present; do not deliberately delete the asset as a repair step.
+    Review & Recover does not recreate deleted input values or keyframes. If keyframes are still in the project and their animation paths match the recovered inputs, Blender can apply them when you play or scrub the timeline. Do not unlink the tree or remove the modifier or asset as a repair step.
 
-    **In v1.0.2**, Restore Node Tree and Needs Review warn about this limit in the dialog. The v1.0.1 Restore Node Tree dialog does not show that warning.
+When the original modifier was kept, tests showed different results for **unkeyframed** values after reassigning the tree:
+
+- :material-tag-outline: **Blender 5.1.2:** Previous unkeyframed values did not return in the test.
+- :material-tag-outline: **Blender 5.2.5:** Previous unkeyframed values returned in the test.
+
+These are observations, not guarantees. A message that previous values could not be verified does not mean they were lost. Inspect the values and scrub to a known keyframe before saving.
+
+**In v1.0.2**, Restore Node Tree and Needs Review warn about deleted data in the dialog. The v1.0.1 Restore Node Tree dialog does not show that warning.
 
 #### Recreate Missing Modifier (Defaults)
 
@@ -99,11 +106,11 @@ If a recognized, supported Pro object has no Geometry Nodes modifier, recovery c
 <!-- ![Review & Recover | Recreate Missing Modifier](assets/images/preferences/v1.0.1/r&r_recreate_missing_modifier.png) -->
 
 
-The new modifier is added at the end of the stack. **Deleted input settings, animation and the original modifier-stack position are not restored.** Not every object with a missing modifier qualifies for recreation.
+The new modifier is added at the end of the stack and starts with defaults. Previous unkeyframed values and the original stack position do not return. When Blender evaluates the timeline, surviving keyframes can still drive matching inputs; Review & Recover does not recreate deleted keyframes. Not every object with a missing modifier qualifies for recreation.
 
 #### Needs Review
 
-These entries are unchecked by default because recovery cannot confidently choose the target. Select only a display you recognize, then choose its correct empty Geometry Nodes modifier from the dropdown.
+These entries are unchecked by default because recovery cannot confidently choose the target. Select only a display you recognize, then choose its correct empty Geometry Nodes modifier from the dropdown. The same [Restore Node Tree limits](#restore-node-tree) apply: restoring the assignment cannot recreate deleted data, but Blender can still apply surviving keyframes whose paths match the recovered inputs.
 
 <figure markdown="span">
   ![Needs Review with the GeometryNodes Condition](assets/images/preferences/v1.1.0/r&r_needs_review_condition.png){ width="500" }
