@@ -20,6 +20,10 @@ In About, these cases appear as **Doesn’t match add-on version** next to Asset
 
 ### Add Segment Display asset checks
 
+![SegDisp Object Properties](assets/images/troubleshoot/v1.1.0/add_seg_disp_button.png){ align=right width="280" }
+
+![SegDisp Object Properties](assets/images/troubleshoot/v1.1.0/add_seg_disp_button_mismatch.png){ align=right width="280" }
+
 :material-tag-outline: **Add-on v1.1.0**
 
 In both editions, a missing installed asset or a mismatch already known at startup disables **Add Segment Display**. If Add is enabled, it checks the installed asset first, then the node tree Blender would use. A short pause is normal. A mismatch detected on click shows a popup once with the detected and running versions. The red N-panel warning stays visible and Add stays disabled until you restart Blender. If the asset cannot be verified, Add also blocks until restart. No display is created and existing project libraries are not automatically reloaded or repaired. This protects the scene from mixing versions.
