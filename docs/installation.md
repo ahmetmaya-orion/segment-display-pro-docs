@@ -225,3 +225,13 @@ This workflow was tested with both editions in one project using the default add
 
 !!! info "Accidentally Uninstalled the Add-on Mid-Project?"
     Displays can appear as planes because the linked asset is unavailable; this does not by itself mean their stored settings are lost. Preserve the project and leave its modifiers untouched. Reinstall the complete matching add-on, restart Blender and check the project first. Displays often return without manual recovery. If supported issues remain, use Pro **Review & Recover…** once the asset is available. Inspect settings and animation before saving; deleted data cannot be guaranteed recoverable. See [Review & Recover](prefs_and_settings.md#review-recover).
+
+### Optional preference cleanup on Windows
+
+After uninstalling, keep `addon_userpref.json` if you want to reuse your preferences. To reset them, close Blender and delete only that file from the folder for the edition you uninstalled:
+
+**Segment Display Pro:** `%LOCALAPPDATA%\OrionNovember.Studio\SegmentDisplay_Pro\`
+
+**Segment Display Lite:** `%LOCALAPPDATA%\OrionNovember.Studio\SegmentDisplay_Lite\`
+
+This resets the add-on preferences stored in that file, not the display settings saved in your `.blend` projects. Leave the activation file alone for a preference reset. Deactivate before uninstalling to free the activation seat; deleting local files does not free it.
