@@ -51,7 +51,12 @@ The add-on ships with the asset blend file already included in the zip package. 
 
 ### From the Preferences Panel
 
-![Installation (Preferences)](assets/images/preferences/v1.0.0/installation.png){ align=right width="350" }
+<figure markdown>
+  ![Add-on Installation from Disk](assets/images/preferences/v1.0.0/installation.png){ width="300" }
+  <figcaption></figcaption>
+</figure>
+
+<!-- ![Installation (Preferences)](assets/images/preferences/v1.0.0/installation.png){ align=right width="280" } -->
 
 1. Open Blender.
 2. Go to **Edit** → **Preferences** → **Add-ons**.
@@ -63,7 +68,12 @@ The add-on ships with the asset blend file already included in the zip package. 
 
 ### Drag & Drop the ZIP (Optional)
 
-![Installation (Drag & Drop)](assets/images/preferences/v1.0.0/installation_drag_drop.jpg){ align=right width="500" }
+<figure markdown>
+  ![Add-on Drag & Drop Popup](assets/images/preferences/v1.0.0/installation_drag_drop.jpg){ width="500" }
+  <figcaption></figcaption>
+</figure>
+
+<!-- ![Installation (Drag & Drop)](assets/images/preferences/v1.0.0/installation_drag_drop.jpg){ align=right width="500" } -->
 
 1. You can also install the add-on by dragging its ZIP file directly into Blender instead of opening Preferences first.
 2. Drag the Segment Display Pro ZIP file from your computer’s file manager onto the Blender window. You do not need to drop it in a specific editor or area. Do not extract it first.
@@ -101,7 +111,12 @@ The add-on and its related asset files will be installed in the same directory (
 
 ## Activation/Deactivation
 
-![License activation in Blender Preferences](assets/images/preferences/v1.0.0/prefs_license_key.png){ align=right width="500" }
+<figure markdown>
+  ![Add-on Installation from Disk](assets/images/preferences/v1.0.0/prefs_license_key.png){ width="750" }
+  <figcaption></figcaption>
+</figure>
+
+<!-- ![License activation in Blender Preferences](assets/images/preferences/v1.0.0/prefs_license_key.png){ align=right width="500" } -->
 
 After purchasing Segment Display Pro, you will receive an order confirmation email from Lemon Squeezy containing your license key. You can also find your license key anytime in your Lemon Squeezy account under your order details.
 
