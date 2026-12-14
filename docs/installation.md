@@ -9,7 +9,7 @@ Before you begin, make sure your system matches the add-on's requirements:
 
 | Item                | Requirement         |
 | ------------------- | ------------------- |
-| Compatible Blender  | 5.1 (minimum 5.1.1)    |
+| Compatible Blender  | 5.1 series: 5.1.2 minimum; 5.2 series: 5.2.5 minimum |
 | Render Engines      | Eevee, Cycles          |
 | OS Platforms        | Windows, Linux, macOS  |
 | Add-on Format       | Legacy/zip             |
@@ -50,7 +50,12 @@ The add-on ships with the asset blend file already included in the zip package. 
 
 ### From the Preferences Panel
 
-![Installation (Preferences)](assets/images/preferences/v1.0.0/installation.png){ align=right width="350" }
+<figure markdown>
+  ![Add-on Installation from Disk](assets/images/preferences/v1.0.0/installation.png){ width="300" }
+  <figcaption></figcaption>
+</figure>
+
+<!-- ![Installation (Preferences)](assets/images/preferences/v1.0.0/installation.png){ align=right width="280" } -->
 
 1. Open Blender.
 2. Go to **Edit** → **Preferences** → **Add-ons**.
@@ -62,7 +67,12 @@ The add-on ships with the asset blend file already included in the zip package. 
 
 ### Drag & Drop the ZIP (Optional)
 
-![Installation (Drag & Drop)](assets/images/preferences/v1.0.0/installation_drag_drop.jpg){ align=right width="500" }
+<figure markdown>
+  ![Add-on Drag & Drop Popup](assets/images/preferences/v1.0.0/installation_drag_drop.jpg){ width="500" }
+  <figcaption></figcaption>
+</figure>
+
+<!-- ![Installation (Drag & Drop)](assets/images/preferences/v1.0.0/installation_drag_drop.jpg){ align=right width="500" } -->
 
 1. You can also install the add-on by dragging its ZIP file directly into Blender instead of opening Preferences first.
 2. Drag the Segment Display Pro ZIP file from your computer’s file manager onto the Blender window. You do not need to drop it in a specific editor or area. Do not extract it first.
@@ -100,7 +110,12 @@ The add-on and its related asset files will be installed in the same directory (
 
 ## Activation/Deactivation
 
-![License activation in Blender Preferences](assets/images/preferences/v1.0.0/prefs_license_key.png){ align=right width="500" }
+<figure markdown>
+  ![Add-on Installation from Disk](assets/images/preferences/v1.0.0/prefs_license_key.png){ width="750" }
+  <figcaption></figcaption>
+</figure>
+
+<!-- ![License activation in Blender Preferences](assets/images/preferences/v1.0.0/prefs_license_key.png){ align=right width="500" } -->
 
 After purchasing Segment Display Pro, you will receive an order confirmation email from Lemon Squeezy containing your license key. You can also find your license key anytime in your Lemon Squeezy account under your order details.
 
@@ -173,13 +188,45 @@ Activation limits per license key: **Pro: 3 activation seats; Lite: 1 activation
 4. If Asset Status shows **Not Available**, reinstall the matching complete package to restore the shipped asset in the add-on's `assets` folder, then restart again. Do not delete modifiers or remove node-tree assignments to fix this state.
 5. If supported connection issues remain while the installed asset is available, open **Edit > Preferences > Add-ons > Segment Display Pro > Asset Status > Review & Recover…**. Review the proposed actions, recover, inspect the result and save the project. See [the recovery walkthrough](prefs_and_settings.md#review-recover).
 
-Reconnection uses settings and animation still present in your project. It cannot restore data already deleted by removing a modifier or node-tree assignment. **Lite recovery differs and is not covered in this Pro manual.**
+Reconnection uses settings and animation still present in your project. It cannot restore data already deleted by removing a modifier or node-tree assignment. **Lite uses a separate [Re-link Asset workflow](#lite-re-link-asset).**
 
 !!! info "Changing Blender versions"
     Blender keeps installations in version-specific folders, so changing Blender versions can change asset paths. Install a matching, supported package in the target Blender version and restart before checking the project. Recovery is not a guarantee of compatibility with an untested Blender version.
 
 !!! warning "Custom add-on directories are not tested"
     If you installed the add-on into a custom Target Path or Script Directory, updating may not work properly. Use the default add-on folder.
+
+:material-tag-outline: **Add-on v1.1.0:** **Restart Blender after installing, updating, or reinstalling the ZIP, before using Add Segment Display.** Installing the right ZIP or restoring a matching asset does not unlock Add if it was already disabled in this session. See [Add Segment Display asset checks](troubleshooting.md#add-segment-display-asset-checks) to distinguish an installed-file mismatch from a linked-project mismatch.
+
+!!! note "Updating from v1.0.2 to v1.1.0"
+    Input Categories may not work correctly until you fully quit and reopen Blender. This is a temporary UI issue, not project data loss. Do not run Review & Recover or Re-link Asset for this symptom alone.
+
+### Continue an existing project in Blender 5.2
+
+:material-tag-outline: **Blender 5.2** · :material-tag-outline: **Add-on v1.1.0**
+
+Use these steps when moving a project from Blender 5.1 to a separate Blender 5.2 installation. If you are only updating the add-on within the same Blender installation, follow the steps above instead.
+
+1. **Keep a Blender 5.1 copy.** Save a separate copy of the project before opening it in Blender 5.2. Do not overwrite the original or delete its add-on assets to force a repair.
+2. **Install the matching v1.1.0 ZIP in Blender 5.2.** In **Edit > Preferences > Add-ons**, choose **Install from Disk** and select the complete ZIP for your edition. Leave **Target Path** set to **Default**. If that edition is already installed in Blender 5.2, enable **Overwrite**. Install both matching ZIPs if your project uses both editions. Enable the add-on and **restart Blender before opening the project**. If **Asset Status** shows **Not Available**, reinstall the complete matching ZIP and restart again. Do not remove the modifier or its node tree.
+3. **Open the copy and check the displays before repairing.** Inspect a non-keyframed setting and scrub to a known keyframe. A working display can still show a notice: the project links to an external `.blend` asset that may still be in the Blender 5.1 add-on folder. If the asset is reachable, the display can work normally. If the link is broken, the display may stop working, but that alone does not mean settings or animation were lost.
+4. **Reconnect to the Blender 5.2 installation if needed.** If there is no warning and the project already points to the correct assets, skip repair. In a mixed project, reconnect each edition separately.
+
+    - **Segment Display Pro:** Open **Edit > Preferences > Add-ons > Segment Display Pro > Asset Status > Review & Recover**. Look for **Linked to an asset file outside this installation**, review the old path and affected displays, then choose the library reconnection. For missing node trees or modifiers, see [Review & Recover](prefs_and_settings.md#review-recover).
+    - **Segment Display Lite:** Open **Edit > Preferences > Add-ons > Segment Display Lite > Asset Status > Re-link Asset**. See [Lite Re-link Asset](#lite-re-link-asset) for requirements and limits.
+
+    !!! info "Reconnecting changes the project link, not the asset files"
+        Review & Recover and Re-link Asset point the open project to the matching asset already installed in Blender 5.2. They do not move or copy the Blender 5.1 asset file. Save the project to keep the updated link.
+
+5. **Verify, save, and reopen the copy in Blender 5.2.** Check that the links point to the assets in the current installation, non-keyframed settings persist, and existing animation still plays. Reconnecting does not restore deleted settings or keyframes, and it does not save the project for you.
+
+This workflow was tested with both editions in one project using the default add-on target. Custom add-on locations may behave differently.
+
+### Lite Re-link Asset
+
+Use **Re-link Asset** when an existing Segment Display Lite project has a missing or outdated asset link after you install the matching add-on. Save a separate project copy, install the complete matching Lite ZIP, and restart Blender. Open the copy and go to **Edit > Preferences > Add-ons > Segment Display Lite > Asset Status > Re-link Asset**. Check the displays and animation, then save the copy if the result is correct.
+
+Keep the Geometry Nodes modifier named `Segment Display` for reliable recovery. Lite has no modifier picker or recovery backup control, does not recreate removed or ambiguous modifiers, and skips unmarked lookalikes in Blender 5.2. Keep a backup of the project yourself before trying recovery.
 
 ## Uninstalling
 
@@ -188,3 +235,13 @@ Reconnection uses settings and animation still present in your project. It canno
 
 !!! info "Accidentally Uninstalled the Add-on Mid-Project?"
     Displays can appear as planes because the linked asset is unavailable; this does not by itself mean their stored settings are lost. Preserve the project and leave its modifiers untouched. Reinstall the complete matching add-on, restart Blender and check the project first. Displays often return without manual recovery. If supported issues remain, use Pro **Review & Recover…** once the asset is available. Inspect settings and animation before saving; deleted data cannot be guaranteed recoverable. See [Review & Recover](prefs_and_settings.md#review-recover).
+
+### Optional preference cleanup on Windows
+
+After uninstalling, keep `addon_userpref.json` if you want to reuse your preferences. To reset them, close Blender and delete only that file from the folder for the edition you uninstalled:
+
+**Segment Display Pro:** `%LOCALAPPDATA%\OrionNovember.Studio\SegmentDisplay_Pro\`
+
+**Segment Display Lite:** `%LOCALAPPDATA%\OrionNovember.Studio\SegmentDisplay_Lite\`
+
+This resets the add-on preferences stored in that file, not the display settings saved in your `.blend` projects. Leave the activation file alone for a preference reset. Deactivate before uninstalling to free the activation seat; deleting local files does not free it.

@@ -15,7 +15,7 @@ Quick answers to the most common questions about Segment Display Pro and Segment
 
 ??? question "Will the Lite version receive updates in the future?"
     
-    No. For major future updates and releases, we focus all our efforts on the Pro version. The Lite version will only receive occasional hotfix patches.
+    Not necessarily. Segment Display Pro and Segment Display Lite can receive different changes. Check the release notes for the edition you use.
 
 
 ??? question "Are the Lite and Pro versions independent add-ons?"
@@ -26,9 +26,9 @@ Quick answers to the most common questions about Segment Display Pro and Segment
 
 ??? question "Which Blender versions are supported?"
     
-    :material-tag-outline: **v1.0.1 and later**
+    :material-tag-outline: **Add-on v1.1.0**
 
-    SegDisp v1.0.1 has been tested with **Blender 5.1.2**, the recommended version for this release. The declared minimum is **Blender 5.1.1**, but v1.0.1 has not yet been re-tested on that version. Newer Blender versions are not confirmed as supported yet. The add-on runs on Windows, macOS and Linux (tested on Windows 11 only), and works with both the Cycles and EEVEE render engines. If a future add-on update needs a newer Blender version, the add-on will notify you. See the [Installation & Activation](installation.md#requirements) page for the full system requirements.
+    Segment Display Pro and Segment Display Lite v1.1.0 support Blender **5.1.2 or later in the 5.1 series** and **5.2.5 or later in the 5.2 series**. Earlier patches in either series are not supported. Compatibility with later Blender series has not been confirmed. The add-on runs on Windows, macOS and Linux (tested on Windows 11 only), and works with both the Cycles and EEVEE render engines. If a future add-on update needs a newer Blender version, the add-on will notify you. See the [Installation & Activation](installation.md#requirements) page for the full system requirements.
 
 
 ??? question "How do I update the add-on without losing my activation?"
@@ -47,7 +47,7 @@ Quick answers to the most common questions about Segment Display Pro and Segment
 
     If displays appear as planes, preserve a project copy and leave their modifiers untouched. Reinstall the complete matching add-on and restart Blender first; this often restores displays without manual recovery. If problems remain, use **Preferences > Add-ons > Segment Display Pro > Asset Status > Review & Recover…**. Review the actions and backup option, recover, inspect settings/animation and save.
 
-    Reconnection uses data still present. Deleted settings and animation cannot be restored by assigning a node tree again or recreating a modifier with defaults. Lite uses a different recovery procedure, not covered here. See [Review & Recover](prefs_and_settings.md#review-recover).
+    Reconnection uses data still present. Deleted settings and animation cannot be restored by assigning a node tree again or recreating a modifier with defaults. Use [Review & Recover](prefs_and_settings.md#review-recover) for Segment Display Pro or [Re-link Asset](installation.md#lite-re-link-asset) for Segment Display Lite.
 
 ??? question "Why is Add unavailable after updating?"
 
@@ -131,7 +131,7 @@ Quick answers to the most common questions about Segment Display Pro and Segment
 
 ??? question "Why is my timer drifting at 29.97 fps?"
 
-    The auto time animations (Clock, Timer), including **Clock Start Frame** and **Timer Start Frame**, only work correctly with whole-number frame rates such as 24, 25, 30, or 60. Decimal frame rates like 23.98 or 29.97 cause small timing errors because of how Blender converts frames to time. Also, make sure the "Addon Frame Rate" dropdown in the N-panel matches your scene's frame rate. See the [Preferences & Settings](prefs_and_settings.md#time-synchronization) page for details.
+    The auto time animations (Clock, Timer), including **Clock Start Frame** and **Timer Start Frame**, only work correctly with whole-number frame rates such as 24, 25, 30, or 60. Decimal frame rates like 23.98 or 29.97 cause small timing errors because of how Blender converts frames to time. Also, make sure the "Addon Frame Rate" dropdown in the N-panel matches your scene's frame rate. See the [Time Synchronization](object_settings.md#time-synchronization) page for details.
 
 ## Sharing & Exporting
 

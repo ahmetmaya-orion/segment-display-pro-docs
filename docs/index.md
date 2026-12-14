@@ -1,15 +1,16 @@
 # Segment Display Pro
 
-*User manual for **SegDisp v1.0.x** · Compatible with Blender 5.1 (minimum 5.1.1).*
+*User manual v1.1 for **Segment Display Pro v1.1.0** · Compatible with Blender 5.1.2+ (5.1 series) and 5.2.5+ (5.2 series).*
 
 :material-tag-outline: **Patch-specific instructions:** A tag icon followed by a version label identifies instructions that apply only to the stated patch version or version range (for example, **v1.0.1 only** or **v1.0.1 and later**).
 
+:material-tag-outline: **Blender vs. add-on versions:** **Blender 5.2** marks guidance specific to that Blender series. **Add-on v1.1.0** refers to the Segment Display Pro release. When both matter, both labels appear. The manual’s version selector follows add-on releases, not Blender releases.
+
 !!! info "Blender Compatibility"
-    SegDisp v1.0.1 has been tested with **Blender 5.1.2**, the recommended version for this release.
-    The declared minimum requirement remains **Blender 5.1.1**, but v1.0.1 has not yet been re-tested on that version.
+    Segment Display Pro v1.1.0 supports Blender **5.1.2 or later in the 5.1 series** and **5.2.5 or later in the 5.2 series**. Earlier patches in either series are not supported. Compatibility with later Blender series has not been confirmed.
 
 !!! note "Note for Lite edition users:" 
-     The Segment Display Lite edition does not have a separate user manual. However, Lite users can still reference this manual for the Installation, Activation, Troubleshooting, and Settings & Preferences sections, as they apply to both editions. **Exception: Lite's asset recovery procedure differs from Pro's and is not covered in this manual.** The remaining sections (such as Input Categories) cover Pro-specific features, but may still be useful as a general reference.
+     The Segment Display Lite edition does not have a separate user manual. However, Lite users can still reference this manual for the Installation, Activation, Troubleshooting, and Settings & Preferences sections, as they apply to both editions. **Lite uses Re-link Asset, not Review & Recover.** See [Lite Re-link Asset](installation.md#lite-re-link-asset). The remaining sections (such as Input Categories) cover Pro-specific features, but may still be useful as a general reference.
 
 ## Overview
 

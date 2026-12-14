@@ -1,5 +1,10 @@
 
-![Time Overview](assets/images/in_cat_time/_time_header.png){ align=right width="350" }
+<figure markdown>
+  ![Time input overview](assets/images/in_cat_time/_headers/v1.1.0/_time_header.png){ width="370" }
+  <figcaption></figcaption>
+</figure>
+
+<!-- ![Time Overview](assets/images/in_cat_time/_time_header.png){ #align=right width="250" } -->
 
 ## General Overview 
 
@@ -11,7 +16,7 @@ Animation Modes: You can fully automate your displays by syncing them directly t
 
 ## Clock {: .clear }
 
-![Time|Clock](assets/images/in_cat_time/clock/v1.0.0/time_clock_ui.png){ align=right width="350" }
+![Time|Clock](assets/images/in_cat_time/clock/v1.1.0/time_clock_ui.png){ align=right width="270" }
 
 Build realistic digital clocks effortlessly. You can manually input the exact Hour, Minute, and Second, and precisely control the readout by toggling seconds on or off.
 
@@ -27,27 +32,28 @@ Build realistic digital clocks effortlessly. You can manually input the exact Ho
 
 **[6] Auto Time Animation:** The clock starts when you hit play in the scene. **Clock Start Frame** lets you specify the exact frame number at which the animation begins playing back.
 
-**[7] Manual Time Animation:** You can manually keyframe your animation in non-linear time. The multiplier menu also lets you create high-speed time lapses by scaling your input range — for example, multiplying the speed so that one input second visually represents a full minute or even an hour:
+**[7] Manual Time Animation:** Keyframe **Manual Clock Animation** to animate the clock at your own pace. The field displays a plain number, such as `1.000`. The multiplier sets how much time each unit adds: with **a Second** selected, `1.000` still adds one second.
 
 !!! info "Time Example"
-     |If the clock is set to **07:00:00** and the animation slider to **1s**:||
+     With the clock at **07:00:00** and **Manual Clock Animation** set to `1.000`:
+
+     | Multiplier | Clock displays |
      | --- | --- |
-     | 1 second = [a second]: | 07:00:01|
-     | 1 second = [a minute]: | 07:01:00|
-     | 1 second = [an hour]: | 08:00:00|
+     | a Second | 07:00:01 |
+     | a Minute | 07:01:00 |
+     | an Hour | 08:00:00 |
 
 !!! failure "Wrong Results"
      When setting the time, if you see incorrect results on the display, make sure your scene's animation playhead is set to frame 0 or 1.
 
 !!! warning "Frame Rate Syncing (Important)"
-     Auto time animations only perform properly in sync with whole number frame rates (such as 24, 25, 30, or 60 fps). Fractional frame rates like 29.97 fps will not provide accurate results. Always ensure the add-on frame rate in the "Addon Settings" panel matches your scene frame rate. See the [Settings Page](prefs_and_settings.md#time-synchronization) for more details.
-
+     Auto time animations only perform properly in sync with whole number frame rates (such as 24, 25, 30, or 60 fps). Fractional frame rates like 29.97 fps will not provide accurate results. Always ensure the add-on frame rate in **Object Settings** matches your scene frame rate. See the [Time Synchronization](object_settings.md#time-synchronization) for more details.
 
 
 
 ## Timer {: .clear }
 
-![Time|Timer](assets/images/in_cat_time/timer/v1.0.0/time_timer_ui.png){ align=right width="350" }
+![Time|Timer](assets/images/in_cat_time/timer/v1.0.0/time_timer_ui.png){ align=right width="270" }
 
 Perfect for explosive countdowns or intricate chronometers, the Timer feature spans across days, hours, minutes, and seconds.
 
@@ -74,7 +80,7 @@ Perfect for explosive countdowns or intricate chronometers, the Timer feature sp
 
 ## Date {: .clear }
 
-![Time|Date](assets/images/in_cat_time/date/v1.0.0/time_date_ui.png){ align=right width="350" }
+![Time|Date](assets/images/in_cat_time/date/v1.0.0/time_date_ui.png){ align=right width="260" }
 
 Quickly generate procedural calendar readouts with full formatting control over your display.
 

@@ -63,34 +63,70 @@ If Asset Status reports **Not Available**, follow [the missing-asset steps](#ass
 
 This section restores the asset-tree assignment on an existing, identified modifier. Review the listed object, scene and modifier before leaving it selected. In v1.0.2, Pro rechecks the selected empty modifier before assigning the node tree. N-panel controls can work again after supported recovery to a differently named modifier.
 
+<figure markdown="span">
+  ![Restore Node Tree Condition](assets/images/preferences/v1.1.0/r&r_restore_node_tree_condition.png){ width="500" }
+  <figcaption>Condition</figcaption>
+</figure>
 
-![Restore Node Tree | Empty Modifier](assets/images/preferences/v1.0.1/r&r_restore_node_tree_empty_modifier.png)
+<figure markdown="span">
+  ![Restore Node Tree Recovery](assets/images/preferences/v1.1.0/r&r_restore_node_tree_recovery.png){ width="750" }
+  <figcaption>Recovery</figcaption>
+</figure>
 
+<!-- ![Restore Node Tree | Empty Modifier](assets/images/preferences/v1.1.0/r&r_restore_node_tree_condition.png){ width=280 }
+
+![Restore Node Tree | Empty Modifier](assets/images/preferences/v1.1.0/r&r_restore_node_tree_recovery.png) -->
 
 !!! warning "Deleted settings and animation are not restored"
-    Assigning the tree again cannot restore input settings or animation already deleted when you removed the node tree from the Geometry Nodes panel. By contrast, removing the asset through **Outliner > Blender File** can leave settings that recovery can retain. Recovery depends on the data still present; do not deliberately delete the asset as a repair step.
+    Review & Recover does not recreate deleted input values or keyframes. If keyframes are still in the project and their animation paths match the recovered inputs, Blender can apply them when you play or scrub the timeline. Do not unlink the tree or remove the modifier or asset as a repair step.
 
-    **In v1.0.2**, Restore Node Tree and Needs Review warn about this limit in the dialog. The v1.0.1 Restore Node Tree dialog does not show that warning.
+When the original modifier was kept, tests showed different results for **unkeyframed** values after reassigning the tree:
+
+- :material-tag-outline: **Blender 5.1.2:** Previous unkeyframed values did not return in the test.
+- :material-tag-outline: **Blender 5.2.5:** Previous unkeyframed values returned in the test.
+
+These are observations, not guarantees. A message that previous values could not be verified does not mean they were lost. Inspect the values and scrub to a known keyframe before saving.
+
+**In v1.0.2**, Restore Node Tree and Needs Review warn about deleted data in the dialog. The v1.0.1 Restore Node Tree dialog does not show that warning.
 
 #### Recreate Missing Modifier (Defaults)
 
 If a recognized, supported Pro object has no Geometry Nodes modifier, recovery can offer to create one. **This option is unchecked by default.** Select it only when you want a replacement using defaults.
 
+<figure markdown="span">
+  ![Recreate Missing Modifier Condition](assets/images/preferences/v1.1.0/r&r_restore_missing_modifier_condition.png){ width="500" }
+  <figcaption>Condition</figcaption>
+</figure>
 
-![Review & Recover | Recreate Missing Modifier](assets/images/preferences/v1.0.1/r&r_recreate_missing_modifier.png)
+<figure markdown="span">
+  ![Recreate Missing Modifier Recovery](assets/images/preferences/v1.1.0/r&r_restore_missing_modifier_recovery.png){ width="750" }
+  <figcaption>Recovery</figcaption>
+</figure>
+
+<!-- ![Review & Recover | Recreate Missing Modifier](assets/images/preferences/v1.0.1/r&r_recreate_missing_modifier.png) -->
 
 
-The new modifier is added at the end of the stack. **Deleted input settings, animation and the original modifier-stack position are not restored.** Not every object with a missing modifier qualifies for recreation.
+The new modifier is added at the end of the stack and starts with defaults. Previous unkeyframed values and the original stack position do not return. When Blender evaluates the timeline, surviving keyframes can still drive matching inputs; Review & Recover does not recreate deleted keyframes. Not every object with a missing modifier qualifies for recreation.
 
 #### Needs Review
 
-These entries are unchecked by default because recovery cannot confidently choose the target. Select only a display you recognize, then choose its correct empty Geometry Nodes modifier from the dropdown.
+These entries are unchecked by default because recovery cannot confidently choose the target. Select only a display you recognize, then choose its correct empty Geometry Nodes modifier from the dropdown. The same [Restore Node Tree limits](#restore-node-tree) apply: restoring the assignment cannot recreate deleted data, but Blender can still apply surviving keyframes whose paths match the recovered inputs.
 
+<figure markdown="span">
+  ![Needs Review with the GeometryNodes Condition](assets/images/preferences/v1.1.0/r&r_needs_review_condition.png){ width="500" }
+  <figcaption>Condition</figcaption>
+</figure>
 
-![Review & Recover | Needs Review with the GeometryNodes](assets/images/preferences/v1.0.1/r&r_needs_review_restore_geonodes_tree.png)
+<figure markdown="span">
+  ![Needs Review with the GeometryNodes Recovery](assets/images/preferences/v1.1.0/r&r_needs_review_recovery.png){ width="750" }
+  <figcaption>Recovery</figcaption>
+</figure>
+
+<!-- ![Review & Recover | Needs Review with the GeometryNodes](assets/images/preferences/v1.0.1/r&r_needs_review_restore_geonodes_tree.png) -->
 
 *segdisp_pro.002 selected here after review.*
 
+---
 
 The object's `segdisp_*` properties can identify it as a Pro display without identifying which empty modifier belongs to it. Recovery also checks the remembered modifier name in `segdisp_modifier`. If that name no longer matches, or the target is ambiguous, a generic name such as **GeometryNodes** or **GeometryNodes.001** is not enough to choose safely. A generic name does not always require review: an exact remembered match can still identify the correct modifier.
 
@@ -124,7 +160,7 @@ Only sections relevant to your project appear. Recovery can be unavailable if th
 #### Backup, recover and save
 
 1. Review the selected actions. Leave uncertain entries unchecked.
-2. Keep **Save a backup copy to your current project location first** enabled when possible. In v1.0.2, the checkbox is labeled **(Optional)** and is still checked by default when a backup is available. A backup requires a project already saved to disk; an unsaved project shows **File not saved yet, no backup copy possible**. Save it first if you want a backup.
+2. :material-tag-outline: **Add-on v1.1.0:** **Save a backup copy to your current project location first** is unchecked by default. Tick it to save a copy beside your project before recovery. The project must already be saved to disk. If you see **File not saved yet, no backup copy possible**, save it first if you want a backup.
 3. Click **Recover**. If a requested backup fails, recovery cancels without making changes.
 4. Read the result, including skipped/failed repairs or settings that could not be restored. Inspect the displays, settings and animation.
 5. **Save your project** to retain successful repairs. Creating a backup does not save the repaired project automatically.
@@ -185,7 +221,11 @@ The **Resources & Support** box in the add-on preferences collects quick links t
 
 :material-tag-outline: **v1.0.1 and later**
 
-About shows your installed product information and update-check results. Open **Edit > Preferences > Add-ons > Segment Display Pro > About**, or expand **About** at the bottom of the **SegDisp Pro** N-panel. The N-panel section starts collapsed; the Preferences section is not collapsible. If the N-panel hides About while an unrelated object is selected, deselect it or use Preferences.
+About shows your installed product information and update-check results. Open **Edit > Preferences > Add-ons > Segment Display Pro > About**, or expand **About** at the bottom of the **SegDisp Pro** N-panel.
+
+:material-tag-outline: **Add-on v1.1.0:** The N-panel section starts **Expanded** by default. Under **N-panel Options > About Section Default**, choose **Expanded** or **Collapsed** for startup. Use **Addon Preferences** in the N-panel’s About section to open the add-on preferences.
+
+The About section in Blender Preferences is not collapsible. If the N-panel hides About while an unrelated object is selected, deselect it or use Preferences.
 
 ### Add-on Credits
 
@@ -214,7 +254,7 @@ Update checks require internet access and **Preferences > System > Network > All
 ### N-panel update notifications
 
 
-![Update Available Not.](assets/images/preferences/v1.0.1/pref_update_available_not.png){ align=right width="350" }
+![Update Available Not.](assets/images/preferences/v1.0.1/pref_update_available_not.png){ align=right width="280" }
 
 
 An automatic check can show **Update Available** at the top of the N-panel, with the installed and latest versions. **Open Downloads** opens the release page, the same as in About. **Dismiss** asks whether to hide these header notices. You can change the same preference under **Edit > Preferences > Add-ons > Segment Display Pro > N-panel Options > Hide "Update Available" Notifications on the N-Panel Header**.
@@ -222,28 +262,3 @@ An automatic check can show **Update Available** at the top of the N-panel, with
 This hides only the N-panel header update notice. Update information remains available in About and Preferences; license and asset-status warnings are not hidden.
 
 The notification preference is saved in `addon_userpref.json` beside the activation file, outside the installed add-on folder, so it can survive normal updates and reinstalls. **In v1.0.1, this file stores only the header update-notice preference, not all add-on preferences or per-object display settings.** Change it through Blender rather than editing the file manually. See [The License File](installation.md#the-license-file) for the Pro storage directory; the preference file is separate from the activation file and does not activate the add-on.
-
-## Addon N-panel Settings {: .clear }
-### Time Synchronization
-
-Time Synchronization syncs the Clock and Timer display values to Blender's timeline, matching the add-on's FPS with the scene FPS so the displayed time updates accurately as the animation plays.
-Set the FPS using the Addon Frame Rate dropdown menu in Addon Settings to match your project's frame rate.
-
-The **Clock Start Frame** and **Timer Start Frame** options set the starting frame for their respective auto animations. Their timing depends on the scene FPS and the add-on's internal FPS. See the [Input Categories/ Time Page](in_cat_time.md#general-overview) for more details.
-
-!!! info
-     These options only work correctly with whole-number frame rates (e.g., 24, 25, 30, 60). Decimal frame rates such as 23.98 or 29.97 will produce slightly inaccurate results due to mathematical limitations.
-
-<div class="grid" markdown>
-
-<figure markdown>
-  ![Addon FPS](assets/images/object_settings/v1.0.0/set_fps_addon.png){ width="400" }
-  <figcaption>Addon FPS</figcaption>
-</figure>
-
-<figure markdown>
-  ![Scene FPS](assets/images/object_settings/v1.0.0/set_fps_blender.png){ width="400" }
-  <figcaption>Scene FPS</figcaption>
-</figure>
-
-</div>

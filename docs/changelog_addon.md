@@ -1,6 +1,16 @@
 
 All notable changes to Segment Display Pro are listed here, newest first.
 
+## v1.1.0
+
+**Released:** 2026/12/12. **Minimum supported patches per the release notes:** Blender **5.1.2** for the 5.1 series and **5.2.5** for the 5.2 series.
+
+**Upgrading:** Install the complete matching ZIP, save your work, then fully quit and reopen Blender. Input Categories may not work correctly until restart; that temporary UI issue does not require recovery. Keep the original Blender 5.1 project and save a separate copy in 5.2. See [Updating the Add-on](installation.md#updating-the-add-on).
+
+**Asset checks and recovery:** [Add Segment Display](troubleshooting.md#add-segment-display-asset-checks) checks the installed asset and the node tree it will use. A failed check blocks Add until restart. In Pro, [Review & Recover](prefs_and_settings.md#review-recover) makes backups and missing-modifier recreation opt-in. A replacement starts with defaults; surviving keyframes can still drive matching inputs.
+
+**Controls and updates:** Blender 5.2 uses native, keyframeable Geometry Nodes inputs. N-panel preferences are saved separately for Blender 5.1 and 5.2. New options control category layout, separator collapse, and sliders versus step-arrow fields. **Addon Settings** is now [Object Settings](object_settings.md). **About** has a configurable startup state, and update checks respect Blender’s **Allow Online Access**.
+
 ## v1.0.2 (Hotfix)
 
 **Released:** 2026/11/17 &nbsp;·&nbsp; **Requires:** Blender 5.1 (minimum 5.1.1)

@@ -5,7 +5,7 @@ Segment Display Pro is a procedural Blender add-on that lets you create fully cu
 This manual covers everything you need to get started: installation, activation, the N-panel interface, and a detailed breakdown of every input and setting available to you. Whether you're building a retro dashboard or a sci-fi HUD, this guide will help you get the most out of the add-on.
 
 !!! note "Note for Lite edition users:" 
-     The Segment Display Lite edition does not have a separate user manual. However, Lite users can still reference this manual for the Installation, Activation, Troubleshooting, and Settings & Preferences sections, as they apply to both editions. **Exception: Lite's asset recovery procedure differs from Pro's and is not covered in this manual.** The remaining sections (such as Input Categories) cover Pro-specific features, but may still be useful as a general reference.
+     The Segment Display Lite edition does not have a separate user manual. However, Lite users can still reference this manual for the Installation, Activation, Troubleshooting, and Settings & Preferences sections, as they apply to both editions. **Lite uses Re-link Asset, not Review & Recover.** See [Lite Re-link Asset](installation.md#lite-re-link-asset). The remaining sections (such as Input Categories) cover Pro-specific features, but may still be useful as a general reference.
 
 ## What it does
 
@@ -29,9 +29,9 @@ display geometry stays procedural and adjustable after creation.
 | ----------------- | ------------------------------------------------------------ |
 | Full Name           | Segment Display Pro           |
 | N-panel Label       | SegDisp Pro                   |
-| Add-on Version      | 1.0.1                         |
-| Assets Version      | 1.0.1 (must match the add-on version) |
-| Compatible Blender  | 5.1 (Minimum 5.1.1)¹          |
+| Add-on Version      | 1.1.0                         |
+| Assets Version      | 1.1.0 (must match the add-on version) |
+| Compatible Blender  | 5.1 series: 5.1.2 minimum; 5.2 series: 5.2.5 minimum¹          |
 | Developer           | Orion November Studio         |
 | Render Engines      | Eevee, Cycles                 |
 | OS Platforms        | Windows², Linux, macOS        |
@@ -41,7 +41,7 @@ display geometry stays procedural and adjustable after creation.
 | Asset Size          | 170 – 200 MB³                  |
 
 !!! info "Important"
-    ¹ 5.1.1 is the minimum Blender version the add-on declares. SegDisp v1.0.1 has been tested with **Blender 5.1.2**, the recommended version for this release, but has not yet been re-tested on 5.1.1. Newer Blender versions are not confirmed as supported yet.
+    ¹ Segment Display Pro v1.1.0 supports Blender **5.1.2 or later in the 5.1 series** and **5.2.5 or later in the 5.2 series**. Earlier patches in either series are not supported. Compatibility with later Blender series has not been confirmed.
 
     ² The Segment Display add-on was not developed for a specific operating system. However, it has only been tested on a Windows 11 system. Before purchasing the Pro edition, we recommend testing your system with the free Lite edition.
     
@@ -73,6 +73,8 @@ Preserve a project copy, reinstall the complete matching add-on and restart Blen
     **Why this matters for support:** OrionNovember.Studio cannot provide support for modified asset files. Opening and re-saving the shipped asset changes its digital fingerprint, even if you make no visible changes. If the asset has been modified, reinstall the complete add-on from the original ZIP before requesting support.
 
 ## The Segment Display Object
+
+:material-tag-outline: **Add-on v1.1.0:** In Segment Display Pro and Segment Display Lite, **Add Segment Display** checks the installed asset against the running add-on, then checks the node tree Blender would use. A short pause is normal. A failed check blocks Add to protect the scene from mixing asset versions. See [Add Segment Display asset checks](troubleshooting.md#add-segment-display-asset-checks).
 
 - The "Add Segment Display" button in the N-panel interface only appears when you click on an empty space in the 3D scene. The object is always added at the current **3D cursor** location.
 
