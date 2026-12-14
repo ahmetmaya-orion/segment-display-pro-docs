@@ -95,7 +95,8 @@ The 16-segment display unlocks a wide range of font possibilities, thanks to its
 
 **[3] Digit Spaces:** Controls the distance between digits of whole and decimal numbers in the `Numbers` and `Time` categories. 
 
-!!! info wrap "To enable spacing  options, you need a display and a decimal length of at least two."
+!!! info wrap "Spacing depends on the input category"
+    In Numbers, whole-digit spacing requires a Display Length of at least two, and decimal spacing requires a Decimal Length of at least two. In **Add-on v1.1.0**, **Whole Digit Space** is also available in Time for Clock, Timer, and Date, regardless of the Numbers Display Length.
 
 **[3] Character Space:** Controls the distance between character spaces in the `Alphanumeric` category. 
 

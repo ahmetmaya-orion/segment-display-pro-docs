@@ -221,7 +221,11 @@ The **Resources & Support** box in the add-on preferences collects quick links t
 
 :material-tag-outline: **v1.0.1 and later**
 
-About shows your installed product information and update-check results. Open **Edit > Preferences > Add-ons > Segment Display Pro > About**, or expand **About** at the bottom of the **SegDisp Pro** N-panel. The N-panel section starts collapsed; the Preferences section is not collapsible. If the N-panel hides About while an unrelated object is selected, deselect it or use Preferences.
+About shows your installed product information and update-check results. Open **Edit > Preferences > Add-ons > Segment Display Pro > About**, or expand **About** at the bottom of the **SegDisp Pro** N-panel.
+
+:material-tag-outline: **Add-on v1.1.0:** The N-panel section starts **Expanded** by default. Under **N-panel Options > About Section Default**, choose **Expanded** or **Collapsed** for startup. Use **Addon Preferences** in the N-panel’s About section to open the add-on preferences.
+
+The About section in Blender Preferences is not collapsible. If the N-panel hides About while an unrelated object is selected, deselect it or use Preferences.
 
 ### Add-on Credits
 

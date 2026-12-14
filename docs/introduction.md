@@ -5,7 +5,7 @@ Segment Display Pro is a procedural Blender add-on that lets you create fully cu
 This manual covers everything you need to get started: installation, activation, the N-panel interface, and a detailed breakdown of every input and setting available to you. Whether you're building a retro dashboard or a sci-fi HUD, this guide will help you get the most out of the add-on.
 
 !!! note "Note for Lite edition users:" 
-     The Segment Display Lite edition does not have a separate user manual. However, Lite users can still reference this manual for the Installation, Activation, Troubleshooting, and Settings & Preferences sections, as they apply to both editions. **Exception: Lite's asset recovery procedure differs from Pro's and is not covered in this manual.** The remaining sections (such as Input Categories) cover Pro-specific features, but may still be useful as a general reference.
+     The Segment Display Lite edition does not have a separate user manual. However, Lite users can still reference this manual for the Installation, Activation, Troubleshooting, and Settings & Preferences sections, as they apply to both editions. **Lite uses Re-link Asset, not Review & Recover.** See [Lite Re-link Asset](installation.md#lite-re-link-asset). The remaining sections (such as Input Categories) cover Pro-specific features, but may still be useful as a general reference.
 
 ## What it does
 
@@ -31,7 +31,7 @@ display geometry stays procedural and adjustable after creation.
 | N-panel Label       | SegDisp Pro                   |
 | Add-on Version      | 1.1.0                         |
 | Assets Version      | 1.1.0 (must match the add-on version) |
-| Compatible Blender  | 5.1 and 5.2 (minimum 5.1.2)¹          |
+| Compatible Blender  | 5.1 series: 5.1.2 minimum; 5.2 series: 5.2.5 minimum¹          |
 | Developer           | Orion November Studio         |
 | Render Engines      | Eevee, Cycles                 |
 | OS Platforms        | Windows², Linux, macOS        |
@@ -41,7 +41,7 @@ display geometry stays procedural and adjustable after creation.
 | Asset Size          | 170 – 200 MB³                  |
 
 !!! info "Important"
-    ¹ Segment Display Pro v1.1.0 supports Blender 5.1 (starting at 5.1.2) and Blender 5.2. Earliest Blender 5.2 patch tested: **5.2.5**. Compatibility with later Blender series has not been confirmed.
+    ¹ Segment Display Pro v1.1.0 supports Blender **5.1.2 or later in the 5.1 series** and **5.2.5 or later in the 5.2 series**. Earlier patches in either series are not supported. Compatibility with later Blender series has not been confirmed.
 
     ² The Segment Display add-on was not developed for a specific operating system. However, it has only been tested on a Windows 11 system. Before purchasing the Pro edition, we recommend testing your system with the free Lite edition.
     

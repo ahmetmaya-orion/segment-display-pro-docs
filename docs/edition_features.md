@@ -6,7 +6,6 @@ A side-by-side look at what ships in **Segment Display Pro** and **Segment Displ
 | ------- | ---- | --- |
 | **GENERAL** | | |
 | License Activation Seats | 1 activation | 3 activation |
-| Future Updates/Upgrades | Hotfixes Only | ✓ |
 | Add-on Support | Social | E-mail |
 | Documentation | Reference Only | Full |
 | **NUMBERS** | | |
@@ -67,4 +66,4 @@ Recovery only reconnects what's still in your file. It can't bring back deleted 
 
 **Tip:** Reinstalling the matching add-on version and restarting Blender often fixes displays without any recovery.
 
-Lite's recovery steps aren't covered in this manual. See [Pro Review & Recover](prefs_and_settings.md#review-recover).
+See [Lite Re-link Asset](installation.md#lite-re-link-asset) or [Pro Review & Recover](prefs_and_settings.md#review-recover) for your edition.

@@ -15,7 +15,7 @@ Quick answers to the most common questions about Segment Display Pro and Segment
 
 ??? question "Will the Lite version receive updates in the future?"
     
-    No. For major future updates and releases, we focus all our efforts on the Pro version. The Lite version will only receive occasional hotfix patches.
+    Not necessarily. Segment Display Pro and Segment Display Lite can receive different changes. Check the release notes for the edition you use.
 
 
 ??? question "Are the Lite and Pro versions independent add-ons?"
@@ -28,7 +28,7 @@ Quick answers to the most common questions about Segment Display Pro and Segment
     
     :material-tag-outline: **Add-on v1.1.0**
 
-    Segment Display Pro and Segment Display Lite v1.1.0 support Blender 5.1 (starting at **5.1.2**) and **Blender 5.2**. Earliest Blender 5.2 patch tested: **5.2.5**. Compatibility with later Blender series has not been confirmed. The add-on runs on Windows, macOS and Linux (tested on Windows 11 only), and works with both the Cycles and EEVEE render engines. If a future add-on update needs a newer Blender version, the add-on will notify you. See the [Installation & Activation](installation.md#requirements) page for the full system requirements.
+    Segment Display Pro and Segment Display Lite v1.1.0 support Blender **5.1.2 or later in the 5.1 series** and **5.2.5 or later in the 5.2 series**. Earlier patches in either series are not supported. Compatibility with later Blender series has not been confirmed. The add-on runs on Windows, macOS and Linux (tested on Windows 11 only), and works with both the Cycles and EEVEE render engines. If a future add-on update needs a newer Blender version, the add-on will notify you. See the [Installation & Activation](installation.md#requirements) page for the full system requirements.
 
 
 ??? question "How do I update the add-on without losing my activation?"
@@ -47,7 +47,7 @@ Quick answers to the most common questions about Segment Display Pro and Segment
 
     If displays appear as planes, preserve a project copy and leave their modifiers untouched. Reinstall the complete matching add-on and restart Blender first; this often restores displays without manual recovery. If problems remain, use **Preferences > Add-ons > Segment Display Pro > Asset Status > Review & Recover…**. Review the actions and backup option, recover, inspect settings/animation and save.
 
-    Reconnection uses data still present. Deleted settings and animation cannot be restored by assigning a node tree again or recreating a modifier with defaults. Lite uses a different recovery procedure, not covered here. See [Review & Recover](prefs_and_settings.md#review-recover).
+    Reconnection uses data still present. Deleted settings and animation cannot be restored by assigning a node tree again or recreating a modifier with defaults. Use [Review & Recover](prefs_and_settings.md#review-recover) for Segment Display Pro or [Re-link Asset](installation.md#lite-re-link-asset) for Segment Display Lite.
 
 ??? question "Why is Add unavailable after updating?"
 

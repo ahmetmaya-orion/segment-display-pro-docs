@@ -27,6 +27,8 @@
 
 **[6] [7] Preset Selector & Slots:** Because Blender does not natively support the animation of string (text) inputs, the add-on includes a built-in multi-input preset system. By switching your input option to "Multi," you can type different words and numbers into a pre-defined list of up to 10 preset slots. You can then keyframe the "Preset Selector" number to animate the text changing over time. Please note that blank spaces and separator characters are not synced between presets. For a realistic result, you will need to configure them manually for each preset.
 
+:material-tag-outline: **Add-on v1.1.0:** New Alphanumeric displays start with **Display Length** set to **5** and Multi preset slots **A** through **J**. Updating does not reset existing entries.
+
 **[8] Preset Focus Mode:** Use the two icon buttons beside **Preset Selector** to choose which preset inputs are visible:
 
 - **Show as List** (list icon): Shows all preset inputs for this display.
