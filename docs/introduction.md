@@ -74,6 +74,8 @@ Preserve a project copy, reinstall the complete matching add-on and restart Blen
 
 ## The Segment Display Object
 
+:material-tag-outline: **Add-on v1.1.0:** In Segment Display Pro and Segment Display Lite, **Add Segment Display** checks the installed asset against the running add-on, then checks the node tree Blender would use. A short pause is normal. A failed check blocks Add to protect the scene from mixing asset versions. See [Add Segment Display asset checks](troubleshooting.md#add-segment-display-asset-checks).
+
 - The "Add Segment Display" button in the N-panel interface only appears when you click on an empty space in the 3D scene. The object is always added at the current **3D cursor** location.
 
 - If you add a SegDisp object while the viewport is in **Solid** shading mode, you may not see the results of your inputs. Switch to **Material Preview** or **Rendered** shading, enable **Solid Viewport Preview** in the **Viewport & Overlays** panel, or disable/hide the **LED Base** to make the segment values visible. See [Troubleshooting: Viewport | Solid Color Preview](troubleshooting.md#viewport-solid-color-preview) for Solid viewport limitations and fixes.
