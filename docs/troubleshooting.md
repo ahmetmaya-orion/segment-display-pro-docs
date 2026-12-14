@@ -53,7 +53,7 @@ The object settings will only appear if a Segment Display object is active or se
 ### Pro recognition properties and modifiers
 
 
-![SegDisp Object Properties](assets/images/object_settings/v1.0.0/segdisp_object_properties_v1.png){ align=right width="350" }
+![SegDisp Object Properties](assets/images/object_settings/v1.0.0/segdisp_object_properties_v1.png){ align=right width="280" }
 
 
 Local Pro objects can contain `segdisp_type`, `segdisp_schema`, `segdisp_edition` and `segdisp_modifier`. These are recognition/recovery metadata, not display inputs or the asset file's fingerprint. **Do not change or delete these properties, or rename or delete a modifier as a repair step.** In Pro v1.0.2, the N-panel recognizes healthy, identifiable displays without requiring the modifier name `Segment Display`.
@@ -141,7 +141,12 @@ Make sure the Addon Frame Rate dropdown in the add-on's N-panel settings matches
 
 ## Viewport | Solid Color Preview
 
-![Solid Viewport Preview in Blender](assets/images/troubleshoot/solid_view_preview.png){ align=right width="500" }
+<figure markdown>
+  ![Solid Viewport Glitch](assets/images/troubleshoot/solid_view_preview.png){ width="700" }
+  <figcaption></figcaption>
+</figure>
+
+<!-- ![Solid Viewport Preview in Blender](assets/images/troubleshoot/solid_view_preview.png){ align=right width="350" } -->
 
 
 The Solid Viewport Preview feature may not display correctly in certain conditions:
@@ -158,7 +163,12 @@ For more details on this feature, see the  [Viewport & Overlays page](viewport_o
 
 To allow the Segment Display emission to interact with the scene in EEVEE — similar to the Cycles engine — enable the Raytracing option in Properties > Render Properties.
 
-![EEVEE Raytracing option in Render Properties](assets/images/troubleshoot/eevee_raytracing.jpg){width="400"}
+<figure markdown>
+  ![Solid Viewport Glitch](assets/images/troubleshoot/eevee_raytracing.jpg){ width="350" }
+  <figcaption></figcaption>
+</figure>
+
+<!-- ![EEVEE Raytracing option in Render Properties](assets/images/troubleshoot/eevee_raytracing.jpg){width="400"} -->
 
 ---
 
