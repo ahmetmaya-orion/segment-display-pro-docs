@@ -6,8 +6,8 @@
       "latest"
     ],
     "properties": {
-      "source_tag": "v1.1.0",
-      "source_commit": "1a90968aec3b058068379d869d07a5b0e7c2563c"
+      "source_tag": "v1.1.0-corr.1",
+      "source_commit": "2f9029e68e5331037fb0fc1601418cc7f42c4daa"
     }
   },
   {
