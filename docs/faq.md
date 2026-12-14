@@ -26,9 +26,9 @@ Quick answers to the most common questions about Segment Display Pro and Segment
 
 ??? question "Which Blender versions are supported?"
     
-    :material-tag-outline: **v1.0.1 and later**
+    :material-tag-outline: **Add-on v1.1.0**
 
-    SegDisp v1.0.1 has been tested with **Blender 5.1.2**, the recommended version for this release. The declared minimum is **Blender 5.1.1**, but v1.0.1 has not yet been re-tested on that version. Newer Blender versions are not confirmed as supported yet. The add-on runs on Windows, macOS and Linux (tested on Windows 11 only), and works with both the Cycles and EEVEE render engines. If a future add-on update needs a newer Blender version, the add-on will notify you. See the [Installation & Activation](installation.md#requirements) page for the full system requirements.
+    Segment Display Pro and Segment Display Lite v1.1.0 support Blender 5.1 (starting at **5.1.2**) and **Blender 5.2**. Compatibility with later Blender series has not been confirmed. The add-on runs on Windows, macOS and Linux (tested on Windows 11 only), and works with both the Cycles and EEVEE render engines. If a future add-on update needs a newer Blender version, the add-on will notify you. See the [Installation & Activation](installation.md#requirements) page for the full system requirements.
 
 
 ??? question "How do I update the add-on without losing my activation?"

@@ -9,7 +9,7 @@ Before you begin, make sure your system matches the add-on's requirements:
 
 | Item                | Requirement         |
 | ------------------- | ------------------- |
-| Compatible Blender  | 5.1 (minimum 5.1.1)    |
+| Compatible Blender  | 5.1 and 5.2 (minimum 5.1.2)    |
 | Render Engines      | Eevee, Cycles          |
 | OS Platforms        | Windows, Linux, macOS  |
 | Add-on Format       | Legacy/zip             |
