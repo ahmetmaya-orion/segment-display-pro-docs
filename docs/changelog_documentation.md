@@ -2,6 +2,18 @@
 
 Notable changes to the SegDisp Pro user manual. This history covers documentation, screenshots and instructions, not changes to the add-on code. Entries are grouped into patch and minor documentation updates; routine editorial corrections are not logged separately.
 
+## v1.1
+
+Updated the manual for [Segment Display Pro v1.1.0](changelog_addon.md#v110).
+
+**Navigation and layout:** Split [Preferences](prefs_and_settings.md) and [Object Settings](object_settings.md) into separate pages. Moved the table of contents to the right and adapted guide layouts and screenshots to the narrower reading area.
+
+**Compatibility and upgrading:** Added Blender-version labels, updated the [requirements](installation.md#requirements), and documented how to [continue an existing project in Blender 5.2](installation.md#continue-an-existing-project-in-blender-52), with separate Pro and Lite recovery steps.
+
+**Troubleshooting:** Added [Add asset checks](troubleshooting.md#add-segment-display-asset-checks), clarified what survives [Review & Recover](prefs_and_settings.md#review-recover) and how to opt in to backups, and documented numeric input limits, step arrows, and a workaround for slow N-panel controls.
+
+**Time and uninstalling:** Clarified [per-object frame rate](object_settings.md#time-synchronization), updated the Manual Clock Animation example to use `1.000`, and added [optional Windows preference cleanup](installation.md#optional-preference-cleanup-on-windows).
+
 ## v1.0.2
 
 Updated the manual for the [SegDisp v1.0.2 hotfix](changelog_addon.md#v102-hotfix).
