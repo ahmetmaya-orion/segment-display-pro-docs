@@ -4,7 +4,11 @@
     "title": "v1.1",
     "aliases": [
       "latest"
-    ]
+    ],
+    "properties": {
+      "source_tag": "v1.1.0",
+      "source_commit": "1a90968aec3b058068379d869d07a5b0e7c2563c"
+    }
   },
   {
     "version": "v1.0",
