@@ -18,6 +18,22 @@ The recovery button may be disabled while the installed asset is unavailable. **
 
 In About, these cases appear as **Doesn’t match add-on version** next to Assets Version, or **Restart Blender to finish updating to…** after installing an update while Blender is running. See [Add-on Credits](prefs_and_settings.md#add-on-credits).
 
+### Add Segment Display asset checks
+
+:material-tag-outline: **Add-on v1.1.0**
+
+In both editions, a missing installed asset or a mismatch already known at startup disables **Add Segment Display**. If Add is enabled, it checks the installed asset first, then the node tree Blender would use. A short pause is normal. A mismatch detected on click shows a popup once with the detected and running versions. The red N-panel warning stays visible and Add stays disabled until you restart Blender. If the asset cannot be verified, Add also blocks until restart. No display is created and existing project libraries are not automatically reloaded or repaired. This protects the scene from mixing versions.
+
+**Installed asset version mismatch:** Restart Blender first if you just installed or updated. If the warning remains, install the complete ZIP for the matching edition and release, then restart and retry. Do not swap, open, or modify the shipped `.blend` file.
+
+**Linked asset version mismatch:** The installed file matches, but the project still has a mismatched linked tree. Save your work, restart Blender, reopen the project, and retry. If the project still points to an old or missing library, use **Review & Recover** in Segment Display Pro or **Re-link Asset** in Segment Display Lite. See [the existing-project walkthrough](installation.md#continue-an-existing-project-in-blender-52). Neither tool repairs a mismatched installed ZIP.
+
+**Missing, unreadable, or unverifiable asset:** Restart Blender before retrying. If the file is missing or damaged, or verification still fails after restart, reinstall the complete matching ZIP and restart again. If it still fails, send support the exact error and any available Blender, add-on, and asset versions.
+
+**Where to look:** Check the warning in the N-panel. **About** and **Preferences > Add-ons > Asset Status** can show the version detected during the last failed Add version check. That is a session result, not proof that any project library changed.
+
+**Restart is required** after installing, updating, or reinstalling. Restoring a matching file does not unlock Add in the current session. See [Updating the Add-on](installation.md#updating-the-add-on).
+
 ### Recovery limits and lost settings
 
 Reconnecting a library restores displays using settings and animation still in the project. **Restore Node Tree** reuses the existing modifier. In testing, unkeyframed values returned after reassignment on :material-tag-outline: **Blender 5.2.5**, but not on :material-tag-outline: **Blender 5.1.2**. This is not guaranteed. A message that previous values could not be verified is not proof they were lost.
