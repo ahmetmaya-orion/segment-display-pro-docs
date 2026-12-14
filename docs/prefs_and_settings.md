@@ -160,7 +160,7 @@ Only sections relevant to your project appear. Recovery can be unavailable if th
 #### Backup, recover and save
 
 1. Review the selected actions. Leave uncertain entries unchecked.
-2. Keep **Save a backup copy to your current project location first** enabled when possible. In v1.0.2, the checkbox is labeled **(Optional)** and is still checked by default when a backup is available. A backup requires a project already saved to disk; an unsaved project shows **File not saved yet, no backup copy possible**. Save it first if you want a backup.
+2. :material-tag-outline: **Add-on v1.1.0:** **Save a backup copy to your current project location first** is unchecked by default. Tick it to save a copy beside your project before recovery. The project must already be saved to disk. If you see **File not saved yet, no backup copy possible**, save it first if you want a backup.
 3. Click **Recover**. If a requested backup fails, recovery cancels without making changes.
 4. Read the result, including skipped/failed repairs or settings that could not be restored. Inspect the displays, settings and animation.
 5. **Save your project** to retain successful repairs. Creating a backup does not save the repaired project automatically.
