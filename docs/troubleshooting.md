@@ -142,6 +142,10 @@ Typing directly into a Segment Display Pro numeric field can accept values outsi
 
 **To stay in range, click and drag the field instead of typing.** If you entered an out-of-range value, drag it back into range, type a known in-range value, or hover over the field and press **Backspace** to reset it to its default.
 
+:material-tag-outline: **Add-on v1.1.0**
+
+Under **Edit > Preferences > Add-ons > Segment Display Pro > N-panel Options**, set **Numeric Controls** to **Sliders** (the default) or **Fields with step arrows** for eligible N-panel controls. On Blender 5.2, use the step arrows or drag the field to stay within the intended range. Typing can still accept out-of-range values in either mode; switching modes does not add hard limits.
+
 ---
 
 ## Alphanumeric Preset Animations (Multi-Input)
