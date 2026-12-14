@@ -32,14 +32,16 @@ Build realistic digital clocks effortlessly. You can manually input the exact Ho
 
 **[6] Auto Time Animation:** The clock starts when you hit play in the scene. **Clock Start Frame** lets you specify the exact frame number at which the animation begins playing back.
 
-**[7] Manual Time Animation:** You can manually keyframe your animation in non-linear time. The multiplier menu also lets you create high-speed time lapses by scaling your input range — for example, multiplying the speed so that one input second visually represents a full minute or even an hour:
+**[7] Manual Time Animation:** Keyframe **Manual Clock Animation** to animate the clock at your own pace. The field displays a plain number, such as `1.000`. The multiplier sets how much time each unit adds: with **a Second** selected, `1.000` still adds one second.
 
 !!! info "Time Example"
-     |If the clock is set to **07:00:00** and the animation slider to **1s**:||
+     With the clock at **07:00:00** and **Manual Clock Animation** set to `1.000`:
+
+     | Multiplier | Clock displays |
      | --- | --- |
-     | 1 second = [a second]: | 07:00:01|
-     | 1 second = [a minute]: | 07:01:00|
-     | 1 second = [an hour]: | 08:00:00|
+     | a Second | 07:00:01 |
+     | a Minute | 07:01:00 |
+     | an Hour | 08:00:00 |
 
 !!! failure "Wrong Results"
      When setting the time, if you see incorrect results on the display, make sure your scene's animation playhead is set to frame 0 or 1.
