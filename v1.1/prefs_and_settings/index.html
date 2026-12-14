@@ -1,0 +1,1890 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="User manual for the Segment Display Pro Blender add-on.">
+      
+      
+        <meta name="author" content="Segment Display Pro">
+      
+      
+        <link rel="canonical" href="https://ahmetmaya-orion.github.io/segment-display-pro-docs/v1.1/prefs_and_settings/">
+      
+      
+        <link rel="prev" href="../installation/">
+      
+      
+        <link rel="next" href="../in_cat_numbers/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>Preferences - Segment Display Pro</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#license-activation-panel" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+      <div data-md-color-scheme="default" data-md-component="outdated" hidden>
+        
+          <aside class="md-banner md-banner--warning">
+            <div class="md-banner__inner md-grid md-typeset">
+              
+  You’re viewing an older version of this manual.
+  <a href="../.."><strong>View the latest manual.</strong></a>
+
+            </div>
+            <script>var el=document.querySelector("[data-md-component=outdated]"),base=new URL(".."),outdated=__md_get("__outdated",sessionStorage,base);!0===outdated&&el&&(el.hidden=!1)</script>
+          </aside>
+        
+      </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow md-header--lifted" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="Segment Display Pro" class="md-header__button md-logo" aria-label="Segment Display Pro" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Segment Display Pro
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Preferences
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="black" data-md-color-accent="deep-orange"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+    
+      
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href=".." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Home
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../introduction/" class="md-tabs__link">
+          
+  
+  
+  Getting Started
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../in_cat_numbers/" class="md-tabs__link">
+          
+  
+  
+  User Guide
+
+        </a>
+      </li>
+    
+  
+
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../edition_features/" class="md-tabs__link">
+          
+  
+  
+  Reference
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+    
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="Segment Display Pro" class="md-nav__button md-logo" aria-label="Segment Display Pro" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Segment Display Pro
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Getting Started
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Getting Started
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../introduction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Introduction
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../installation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Installation & Activation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Preferences
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Preferences
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#license-activation-panel" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        License Activation Panel
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#asset-status-panel" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Asset Status Panel
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Asset Status Panel">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#review-recover" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Review &amp; Recover
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Review &amp; Recover">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#before-you-recover" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Before you recover
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#restore-node-tree" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Restore Node Tree
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#recreate-missing-modifier-defaults" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Recreate Missing Modifier (Defaults)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#needs-review" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Needs Review
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#reconnect-asset-library" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Reconnect Asset Library
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#other-results" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Other results
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#backup-recover-and-save" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Backup, recover and save
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#asset-not-available" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Asset Not Available
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#linked-asset" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Linked Asset
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#resources-support-panel" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Resources &amp; Support Panel
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#about-panel" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        About Panel
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="About Panel">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#add-on-credits" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Add-on Credits
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#add-on-update" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Add-on Update
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#n-panel-update-notifications" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        N-panel update notifications
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    User Guide
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    User Guide
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_1" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_1" id="__nav_3_1_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Input Categories
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Input Categories
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../in_cat_numbers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Numbers
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../in_cat_alphanum/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Alphanumeric
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../in_cat_time/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Time
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../separators/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Separators
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../display/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Display Options
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../viewport_overlays/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Viewport & Overlays
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../object_settings/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Object Settings
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reference
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Reference
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../edition_features/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Edition Features Table
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../changelog_addon/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Changelog (Add-on)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../changelog_documentation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Changelog (Documentation)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../troubleshooting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Troubleshooting
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../faq/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    FAQ
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#license-activation-panel" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        License Activation Panel
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#asset-status-panel" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Asset Status Panel
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Asset Status Panel">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#review-recover" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Review &amp; Recover
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Review &amp; Recover">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#before-you-recover" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Before you recover
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#restore-node-tree" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Restore Node Tree
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#recreate-missing-modifier-defaults" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Recreate Missing Modifier (Defaults)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#needs-review" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Needs Review
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#reconnect-asset-library" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Reconnect Asset Library
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#other-results" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Other results
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#backup-recover-and-save" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Backup, recover and save
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#asset-not-available" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Asset Not Available
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#linked-asset" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Linked Asset
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#resources-support-panel" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Resources &amp; Support Panel
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#about-panel" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        About Panel
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="About Panel">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#add-on-credits" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Add-on Credits
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#add-on-update" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Add-on Update
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#n-panel-update-notifications" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        N-panel update notifications
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+                
+
+
+
+  
+
+
+  <nav class="md-path" aria-label="Navigation" >
+    <ol class="md-path__list">
+      
+        
+  
+  
+    <li class="md-path__item">
+      <a href=".." class="md-path__link">
+        
+  <span class="md-ellipsis">
+    Home
+  </span>
+
+      </a>
+    </li>
+  
+
+      
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="../introduction/" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    Getting Started
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ol>
+  </nav>
+
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+  <h1>Preferences</h1>
+
+<p>The Settings &amp; Preferences panel is where you manage your license activation and monitor the health of your linked asset files. Access it via Edit &gt; Preferences &gt; Add-ons, then expand the Segment Display Pro entry.</p>
+<h2 id="license-activation-panel">License Activation Panel<a class="headerlink" href="#license-activation-panel" title="Permanent link">&para;</a></h2>
+<!-- ![Activation Panel in Blender Preferences](assets/images/preferences/v1.0.0/prefs_license_key.png){ align=center width="550" } -->
+
+<!-- MkDocs does not has a center align for images. The only option is to use figure format with blank caption -->
+
+<figure>
+  <img alt="License activation in Blender Preferences" src="../assets/images/preferences/v1.0.0/prefs_license_key.png" width="750" />
+<br />
+<figcaption></figcaption>
+</figure>
+<p>The License Activation section displays your current activation status and allows you to manage your license key.</p>
+<p>License notice: In the last 3 days of the offline grace period (e.g. "Offline verification: 2 days left") or when the add-on is locked (e.g. "Offline period expired"), a red message appears at the top of this section. The same notice also appears at the top of the add-on's N-panel. See the <a href="../installation/#activationdeactivation">Activation page</a> for details.
+Read more...: Opens a popup with the full explanation and the steps to fix it.
+Verify now: Checks your license online right away and shows the result: "License Verified", "No Internet Connection" or "Verification Failed". Verifying never uses another activation seat. See <a href="../troubleshooting/#verify-now-results">Verify now results</a>.</p>
+<p>Status: Shows whether your license is currently activated or not (checkmark icon when active). When the add-on is locked, it shows "Not Activated" and the reason appears in the red license notice above it. Other problems, for example "Activation belongs to another computer", are shown here.
+Activations: Displays how many device slots you've used out of your total allowance. <strong>Pro: 3 activation seats; Lite: 1 activation seat</strong> (e.g. 1/3 for Pro or 1/1 for Lite). The count is refreshed by the online check, so it shows "(last known)" when the add-on is locked or the offline grace period is almost over.</p>
+<p>License Key: The masked key field where you enter or view your license key.
+Activate: Activates your license key on this device. If this device was activated before, its existing seat is reused instead of taking a new one.
+Deactivate: Removes the license activation from the current device, freeing up a slot for use on another machine.</p>
+<p><strong>Click to read this before uninstalling the add-on:</strong> Opens a popup explaining why you must deactivate your license before uninstalling.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>Always deactivate your license before uninstalling the add-on. If you skip this step, the device will still count toward your activation limit. See the <a href="../installation/#activationdeactivation">Activation page</a> for more details.</p>
+</div>
+<h2 id="asset-status-panel">Asset Status Panel<a class="headerlink" href="#asset-status-panel" title="Permanent link">&para;</a></h2>
+<h3 id="review-recover">Review &amp; Recover<a class="headerlink" href="#review-recover" title="Permanent link">&para;</a></h3>
+<p><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m21.41 11.58-9-9A2 2 0 0 0 11 2H4a2 2 0 0 0-2 2v7a2 2 0 0 0 .59 1.42l9 9A2 2 0 0 0 13 22a2 2 0 0 0 1.41-.59l7-7A2 2 0 0 0 22 13a2 2 0 0 0-.59-1.42M13 20l-9-9V4h7l9 9M6.5 5A1.5 1.5 0 1 1 5 6.5 1.5 1.5 0 0 1 6.5 5"/></svg></span> <strong>Pro v1.0.1 and later</strong></p>
+<p>Your displays use a linked asset file supplied with the add-on. <strong>Review &amp; Recover…</strong> checks supported connections and lets you review repairs before applying them. Open <strong>Edit &gt; Preferences &gt; Add-ons &gt; Segment Display Pro &gt; Asset Status</strong>.</p>
+<!-- ![Review & Recover - Disp needs re-link](assets/images/preferences/v1.0.1/r&r_disp_needs_relink.png){ align=right } -->
+
+<figure>
+  <img alt="Asset Status panel showing displays needing re-linking" src="../assets/images/preferences/v1.0.1/r%26r_disp_needs_relink.png" width="750" />
+<br />
+<figcaption></figcaption>
+</figure>
+<p><strong>Available</strong> means the installed asset file can be found, not that every display in your project is connected correctly. A separate message can report displays needing re-linking or toggle inputs needing repair. The asset name and <strong>Asset Version</strong> identify the installed asset.</p>
+<p><strong>Lite users:</strong> For reliable <strong>Re-link Asset</strong> recovery, keep the Geometry Nodes modifier named <code>Segment Display</code>. Lite v1.0.2 can control a renamed modifier while its assigned asset tree is identifiable, but it does not offer a picker for ambiguous empty modifiers. See <a href="../troubleshooting/#the-asset-file">Troubleshooting</a>. Pro recovery does not convert Lite objects into Pro objects.</p>
+<h4 id="before-you-recover">Before you recover<a class="headerlink" href="#before-you-recover" title="Permanent link">&para;</a></h4>
+<p>Save a copy of your project. If displays appear as planes after an update or reinstall, <strong>restart Blender and reopen the project first</strong>. Reinstalling the complete matching add-on and restarting usually restored displays automatically in testing. If the displays, settings and animation are correct, no manual recovery is needed.</p>
+<p>If Asset Status reports <strong>Not Available</strong>, follow <a href="#asset-not-available">the missing-asset steps</a> before attempting recovery. Do not delete modifiers, remove node-tree assignments or edit recognition properties to repair a missing asset connection.</p>
+<h4 id="restore-node-tree">Restore Node Tree<a class="headerlink" href="#restore-node-tree" title="Permanent link">&para;</a></h4>
+<p>This section restores the asset-tree assignment on an existing, identified modifier. Review the listed object, scene and modifier before leaving it selected. In v1.0.2, Pro rechecks the selected empty modifier before assigning the node tree. N-panel controls can work again after supported recovery to a differently named modifier.</p>
+<figure>
+  <img alt="Restore Node Tree Condition" src="../assets/images/preferences/v1.1.0/r%26r_restore_node_tree_condition.png" width="500" />
+<br />
+<figcaption>Condition</figcaption>
+</figure>
+<figure>
+  <img alt="Restore Node Tree Recovery" src="../assets/images/preferences/v1.1.0/r%26r_restore_node_tree_recovery.png" width="750" />
+<br />
+<figcaption>Recovery</figcaption>
+</figure>
+<!-- ![Restore Node Tree | Empty Modifier](assets/images/preferences/v1.1.0/r&r_restore_node_tree_condition.png){ width=280 }
+
+![Restore Node Tree | Empty Modifier](assets/images/preferences/v1.1.0/r&r_restore_node_tree_recovery.png) -->
+
+<div class="admonition warning">
+<p class="admonition-title">Deleted settings and animation are not restored</p>
+<p>Review &amp; Recover does not recreate deleted input values or keyframes. If keyframes are still in the project and their animation paths match the recovered inputs, Blender can apply them when you play or scrub the timeline. Do not unlink the tree or remove the modifier or asset as a repair step.</p>
+</div>
+<p>When the original modifier was kept, tests showed different results for <strong>unkeyframed</strong> values after reassigning the tree:</p>
+<ul>
+<li><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m21.41 11.58-9-9A2 2 0 0 0 11 2H4a2 2 0 0 0-2 2v7a2 2 0 0 0 .59 1.42l9 9A2 2 0 0 0 13 22a2 2 0 0 0 1.41-.59l7-7A2 2 0 0 0 22 13a2 2 0 0 0-.59-1.42M13 20l-9-9V4h7l9 9M6.5 5A1.5 1.5 0 1 1 5 6.5 1.5 1.5 0 0 1 6.5 5"/></svg></span> <strong>Blender 5.1.2:</strong> Previous unkeyframed values did not return in the test.</li>
+<li><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m21.41 11.58-9-9A2 2 0 0 0 11 2H4a2 2 0 0 0-2 2v7a2 2 0 0 0 .59 1.42l9 9A2 2 0 0 0 13 22a2 2 0 0 0 1.41-.59l7-7A2 2 0 0 0 22 13a2 2 0 0 0-.59-1.42M13 20l-9-9V4h7l9 9M6.5 5A1.5 1.5 0 1 1 5 6.5 1.5 1.5 0 0 1 6.5 5"/></svg></span> <strong>Blender 5.2.5:</strong> Previous unkeyframed values returned in the test.</li>
+</ul>
+<p>These are observations, not guarantees. A message that previous values could not be verified does not mean they were lost. Inspect the values and scrub to a known keyframe before saving.</p>
+<p><strong>In v1.0.2</strong>, Restore Node Tree and Needs Review warn about deleted data in the dialog. The v1.0.1 Restore Node Tree dialog does not show that warning.</p>
+<h4 id="recreate-missing-modifier-defaults">Recreate Missing Modifier (Defaults)<a class="headerlink" href="#recreate-missing-modifier-defaults" title="Permanent link">&para;</a></h4>
+<p>If a recognized, supported Pro object has no Geometry Nodes modifier, recovery can offer to create one. <strong>This option is unchecked by default.</strong> Select it only when you want a replacement using defaults.</p>
+<figure>
+  <img alt="Recreate Missing Modifier Condition" src="../assets/images/preferences/v1.1.0/r%26r_restore_missing_modifier_condition.png" width="500" />
+<br />
+<figcaption>Condition</figcaption>
+</figure>
+<figure>
+  <img alt="Recreate Missing Modifier Recovery" src="../assets/images/preferences/v1.1.0/r%26r_restore_missing_modifier_recovery.png" width="750" />
+<br />
+<figcaption>Recovery</figcaption>
+</figure>
+<!-- ![Review & Recover | Recreate Missing Modifier](assets/images/preferences/v1.0.1/r&r_recreate_missing_modifier.png) -->
+
+<p>The new modifier is added at the end of the stack and starts with defaults. Previous unkeyframed values and the original stack position do not return. When Blender evaluates the timeline, surviving keyframes can still drive matching inputs; Review &amp; Recover does not recreate deleted keyframes. Not every object with a missing modifier qualifies for recreation.</p>
+<h4 id="needs-review">Needs Review<a class="headerlink" href="#needs-review" title="Permanent link">&para;</a></h4>
+<p>These entries are unchecked by default because recovery cannot confidently choose the target. Select only a display you recognize, then choose its correct empty Geometry Nodes modifier from the dropdown. The same <a href="#restore-node-tree">Restore Node Tree limits</a> apply: restoring the assignment cannot recreate deleted data, but Blender can still apply surviving keyframes whose paths match the recovered inputs.</p>
+<figure>
+  <img alt="Needs Review with the GeometryNodes Condition" src="../assets/images/preferences/v1.1.0/r%26r_needs_review_condition.png" width="500" />
+<br />
+<figcaption>Condition</figcaption>
+</figure>
+<figure>
+  <img alt="Needs Review with the GeometryNodes Recovery" src="../assets/images/preferences/v1.1.0/r%26r_needs_review_recovery.png" width="750" />
+<br />
+<figcaption>Recovery</figcaption>
+</figure>
+<!-- ![Review & Recover | Needs Review with the GeometryNodes](assets/images/preferences/v1.0.1/r&r_needs_review_restore_geonodes_tree.png) -->
+
+<p><em>segdisp_pro.002 selected here after review.</em></p>
+<hr />
+<p>The object's <code>segdisp_*</code> properties can identify it as a Pro display without identifying which empty modifier belongs to it. Recovery also checks the remembered modifier name in <code>segdisp_modifier</code>. If that name no longer matches, or the target is ambiguous, a generic name such as <strong>GeometryNodes</strong> or <strong>GeometryNodes.001</strong> is not enough to choose safely. A generic name does not always require review: an exact remembered match can still identify the correct modifier.</p>
+<p><strong>Do not delete the modifier or change its recognition properties as a repair step.</strong> A healthy renamed Pro modifier can still work in the N-panel in v1.0.2, but that does not identify an empty recovery target. If you cannot identify the correct modifier, leave the entry unchecked.</p>
+<h4 id="reconnect-asset-library">Reconnect Asset Library<a class="headerlink" href="#reconnect-asset-library" title="Permanent link">&para;</a></h4>
+<p>Use this section when a supported project library link is broken or points to an asset outside the current installation. Check the stored path, installed target and affected displays, then review <strong>Reconnect this library</strong>.</p>
+<!-- ![Review & Recover | Reconnect Asset Library](assets/images/preferences/v1.0.1/r&r_reconnect_asset_library.png) -->
+
+<figure>
+  <img alt="Review &amp; Recover dialog showing Reconnect Asset Library" src="../assets/images/preferences/v1.0.1/r%26r_reconnect_asset_library.png" width="750" />
+<br />
+<figcaption></figcaption>
+</figure>
+<p><strong>Reconnecting a library affects every display using it, in every scene.</strong> When the original modifiers and stored settings/animation remain intact, reconnecting restores the displays using that retained data.</p>
+<p>Blender may temporarily stop responding while relocating and reloading linked asset data, particularly for paths outside the current installation. Allow it to finish; a temporary not-responding message does not necessarily mean Blender has crashed. Duration varies.</p>
+<h4 id="other-results">Other results<a class="headerlink" href="#other-results" title="Permanent link">&para;</a></h4>
+<ul>
+<li><strong>Will Fix: Toggle Inputs:</strong> Repairs supported Boolean inputs stored as numbers while preserving their on/off values.</li>
+<li><strong>Not Changed:</strong> Reports unsupported or excluded items, such as other-edition objects, local asset-tree copies, unknown asset sources, non-editable or source-linked objects, and missing modifiers that do not qualify for recreation. Recovery does not directly edit source-linked modifiers; repair and save the owning project instead.</li>
+</ul>
+<p>Only sections relevant to your project appear. Recovery can be unavailable if the license is inactive, the installed asset is missing or there is nothing supported to recover.</p>
+<h4 id="backup-recover-and-save">Backup, recover and save<a class="headerlink" href="#backup-recover-and-save" title="Permanent link">&para;</a></h4>
+<ol>
+<li>Review the selected actions. Leave uncertain entries unchecked.</li>
+<li><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m21.41 11.58-9-9A2 2 0 0 0 11 2H4a2 2 0 0 0-2 2v7a2 2 0 0 0 .59 1.42l9 9A2 2 0 0 0 13 22a2 2 0 0 0 1.41-.59l7-7A2 2 0 0 0 22 13a2 2 0 0 0-.59-1.42M13 20l-9-9V4h7l9 9M6.5 5A1.5 1.5 0 1 1 5 6.5 1.5 1.5 0 0 1 6.5 5"/></svg></span> <strong>Add-on v1.1.0:</strong> <strong>Save a backup copy to your current project location first</strong> is unchecked by default. Tick it to save a copy beside your project before recovery. The project must already be saved to disk. If you see <strong>File not saved yet, no backup copy possible</strong>, save it first if you want a backup.</li>
+<li>Click <strong>Recover</strong>. If a requested backup fails, recovery cancels without making changes.</li>
+<li>Read the result, including skipped/failed repairs or settings that could not be restored. Inspect the displays, settings and animation.</li>
+<li><strong>Save your project</strong> to retain successful repairs. Creating a backup does not save the repaired project automatically.</li>
+</ol>
+<h4 id="asset-not-available">Asset Not Available<a class="headerlink" href="#asset-not-available" title="Permanent link">&para;</a></h4>
+<figure>
+  <img alt="Asset Status panel showing Not Available, Asset file info not loaded and Asset Version Unknown" src="../assets/images/preferences/v1.0.1/asset_status_not_available.png" width="650" />
+<br />
+<figcaption></figcaption>
+</figure>
+<!-- ![Asset Status | Not Available](assets/images/preferences/v1.0.1/asset_status_not_available.png) -->
+
+<p>If your displays appear as planes and you see these messages, <strong>do not panic or try to fix the Modifiers panel</strong>. The installed asset may be missing, damaged or outside the expected add-on <code>assets</code> location. This does not by itself mean your stored display settings are lost.</p>
+<ol>
+<li>Preserve a project copy and leave existing modifiers, node-tree assignments and recognition properties untouched.</li>
+<li>Reinstall the complete matching Pro ZIP with the shipped asset included, then restart Blender and reopen the project.</li>
+<li>Check the displays first. Reinstalling and restarting is often sufficient; if they are restored correctly, no recovery operation is needed.</li>
+<li>If supported connection problems remain, use <strong>Review &amp; Recover…</strong> once the installed asset is available. Inspect the result and save.</li>
+</ol>
+<p>The recovery button can remain disabled until the installed asset is available. Reconnection preserves data still present; it cannot restore deleted settings or animation. See <a href="../troubleshooting/#the-asset-file">Troubleshooting</a> for related issues.</p>
+<h3 id="linked-asset">Linked Asset<a class="headerlink" href="#linked-asset" title="Permanent link">&para;</a></h3>
+<p>You can inspect the linked library in <strong>Outliner &gt; Blender File</strong>. Do not remove it as a cleanup or recovery shortcut. Do not open, modify, re-save, rename or move the shipped asset file; reinstall the original ZIP if it was altered.</p>
+<h2 id="resources-support-panel">Resources &amp; Support Panel<a class="headerlink" href="#resources-support-panel" title="Permanent link">&para;</a></h2>
+<p>The <strong>Resources &amp; Support</strong> box in the add-on preferences collects quick links to help and account pages. Each link opens in your web browser unless noted otherwise.</p>
+<ul>
+<li><strong>Documentation Home:</strong> Opens this manual.</li>
+<li><strong>Activation/Deactivation:</strong> Opens the <a href="../installation/#activationdeactivation">activation steps</a>.</li>
+<li><strong>Get Started:</strong> Opens the <a href="../introduction/">Introduction</a>.</li>
+<li><strong>User Guide:</strong> Opens the Input Categories pages, starting with <a href="../in_cat_numbers/">Numbers</a>.</li>
+<li><strong>Troubleshooting:</strong> Opens the <a href="../troubleshooting/">Troubleshooting</a> page.</li>
+<li><strong>Orion November Studio:</strong> Opens the studio website.</li>
+<li><strong>SegDisp Pro Overview Video:</strong> Opens the add-on overview video on YouTube.</li>
+<li><strong>Email Support:</strong> <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m21.41 11.58-9-9A2 2 0 0 0 11 2H4a2 2 0 0 0-2 2v7a2 2 0 0 0 .59 1.42l9 9A2 2 0 0 0 13 22a2 2 0 0 0 1.41-.59l7-7A2 2 0 0 0 22 13a2 2 0 0 0-.59-1.42M13 20l-9-9V4h7l9 9M6.5 5A1.5 1.5 0 1 1 5 6.5 1.5 1.5 0 0 1 6.5 5"/></svg></span> <strong>Pro v1.0.1 and later.</strong> Opens your default email app with a new message to <strong>support@orionnovemberstudio.com</strong>. If nothing opens, your computer has no default email app set up; send your message to that address from any email account.</li>
+<li><strong>Manage My Orders:</strong> Opens your Lemon Squeezy order dashboard, where you can find your license key and manage your activations.</li>
+</ul>
+<div class="admonition info">
+<p class="admonition-title">Contacting support</p>
+<p>Include your Blender version, operating system and add-on version (shown in <a href="#about-panel">About</a>) so we can help you faster.</p>
+</div>
+<h2 id="about-panel">About Panel<a class="headerlink" href="#about-panel" title="Permanent link">&para;</a></h2>
+<!-- ![About Panel](assets/images/preferences/v1.0.1/pref_about_panel.png) -->
+
+<figure>
+  <img alt="About panel showing Add-on Credits and Add-on Update" src="../assets/images/preferences/v1.0.1/pref_about_panel.png" width="650" />
+<br />
+<figcaption></figcaption>
+</figure>
+<p><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m21.41 11.58-9-9A2 2 0 0 0 11 2H4a2 2 0 0 0-2 2v7a2 2 0 0 0 .59 1.42l9 9A2 2 0 0 0 13 22a2 2 0 0 0 1.41-.59l7-7A2 2 0 0 0 22 13a2 2 0 0 0-.59-1.42M13 20l-9-9V4h7l9 9M6.5 5A1.5 1.5 0 1 1 5 6.5 1.5 1.5 0 0 1 6.5 5"/></svg></span> <strong>v1.0.1 and later</strong></p>
+<p>About shows your installed product information and update-check results. Open <strong>Edit &gt; Preferences &gt; Add-ons &gt; Segment Display Pro &gt; About</strong>, or expand <strong>About</strong> at the bottom of the <strong>SegDisp Pro</strong> N-panel.</p>
+<p><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m21.41 11.58-9-9A2 2 0 0 0 11 2H4a2 2 0 0 0-2 2v7a2 2 0 0 0 .59 1.42l9 9A2 2 0 0 0 13 22a2 2 0 0 0 1.41-.59l7-7A2 2 0 0 0 22 13a2 2 0 0 0-.59-1.42M13 20l-9-9V4h7l9 9M6.5 5A1.5 1.5 0 1 1 5 6.5 1.5 1.5 0 0 1 6.5 5"/></svg></span> <strong>Add-on v1.1.0:</strong> The N-panel section starts <strong>Expanded</strong> by default. Under <strong>N-panel Options &gt; About Section Default</strong>, choose <strong>Expanded</strong> or <strong>Collapsed</strong> for startup. Use <strong>Addon Preferences</strong> in the N-panel’s About section to open the add-on preferences.</p>
+<p>The About section in Blender Preferences is not collapsible. If the N-panel hides About while an unrelated object is selected, deselect it or use Preferences.</p>
+<h3 id="add-on-credits">Add-on Credits<a class="headerlink" href="#add-on-credits" title="Permanent link">&para;</a></h3>
+<p>The v1.0.1 interface labels this group <strong>Add-on Credits</strong>.</p>
+<ul>
+<li><strong>Add-on Version:</strong> The version of the code currently running in Blender.</li>
+<li><strong>Assets Version:</strong> The version reported by the installed asset file. <strong>Unknown</strong> means its version information is unavailable, not that the asset is current.</li>
+<li><strong>Compatible Blender:</strong> The add-on's declared minimum Blender version, not a list of every tested or recommended version. See <a href="../installation/#requirements">Requirements</a>.</li>
+<li><strong>Developer:</strong> The product's developer credit.</li>
+</ul>
+<p><strong>The add-on and asset versions must match.</strong> If you see <strong>Doesn’t match add-on version</strong> or <strong>Restart Blender to finish updating to…</strong>, restart Blender first: replacing installed files does not immediately replace code already loaded in memory. If a mismatch remains after restarting, reinstall the complete matching Pro ZIP. Do not mix script and asset files from different versions or editions. A known mismatch can block adding a display; <strong>Unknown</strong> is not confirmation that the versions match.</p>
+<h3 id="add-on-update">Add-on Update<a class="headerlink" href="#add-on-update" title="Permanent link">&para;</a></h3>
+<p>Click <strong>Check for Updates</strong> to request a check. The add-on also checks automatically at startup; opening About does not itself start another check.</p>
+<ul>
+<li><strong>Checking… / Checking for updates...:</strong> A request is running. Wait for it to finish; repeat checks are disabled while it runs.</li>
+<li><strong>You're using the latest version.:</strong> The check found no newer release.</li>
+<li><strong>Update available: v…:</strong> A newer release was found. Check for Updates is disabled while a confirmed downloadable update is already available; use <strong>Open Downloads</strong> instead.</li>
+<li><strong>Couldn't check for updates. Try again.:</strong> The request failed. Check your connection and Blender online-access permission, then retry. A previous successful result may remain visible as <strong>Previous result</strong>; it is not a fresh check.</li>
+</ul>
+<p><strong>Open Downloads</strong> opens the release download page in your browser; it does not download or install the add-on or restart Blender. An activated license is required to use this button. If a <strong>Before you update</strong> dialog appears, read its release notice before continuing. Install the downloaded ZIP yourself and restart Blender. See <a href="../installation/#updating-the-add-on">Updating the Add-on</a>.</p>
+<p>Update checks require internet access and <strong>Preferences &gt; System &gt; Network &gt; Allow Online Access</strong>. If Blender was launched with <code>--offline-mode</code>, restart without that flag before checking again.</p>
+<h3 id="n-panel-update-notifications">N-panel update notifications<a class="headerlink" href="#n-panel-update-notifications" title="Permanent link">&para;</a></h3>
+<p><img align="right" alt="Update Available Not." src="../assets/images/preferences/v1.0.1/pref_update_available_not.png" width="280" /></p>
+<p>An automatic check can show <strong>Update Available</strong> at the top of the N-panel, with the installed and latest versions. <strong>Open Downloads</strong> opens the release page, the same as in About. <strong>Dismiss</strong> asks whether to hide these header notices. You can change the same preference under <strong>Edit &gt; Preferences &gt; Add-ons &gt; Segment Display Pro &gt; N-panel Options &gt; Hide "Update Available" Notifications on the N-Panel Header</strong>.</p>
+<p>This hides only the N-panel header update notice. Update information remains available in About and Preferences; license and asset-status warnings are not hidden.</p>
+<p>The notification preference is saved in <code>addon_userpref.json</code> beside the activation file, outside the installed add-on folder, so it can survive normal updates and reinstalls. <strong>In v1.0.1, this file stores only the header update-notice preference, not all add-on preferences or per-object display settings.</strong> Change it through Blender rather than editing the file manually. See <a href="../installation/#the-license-file">The License File</a> for the Pro storage directory; the preference file is separate from the activation file and does not activate the add-on.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="../installation/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Installation &amp; Activation">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                Installation & Activation
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../in_cat_numbers/" class="md-footer__link md-footer__link--next" aria-label="Next: Numbers">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                Numbers
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright &copy; OrionNovember.Studio
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.instant", "navigation.tracking", "navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.top", "navigation.footer", "navigation.path", "toc.follow", "search.suggest", "search.highlight", "content.code.copy"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": {"alias": true, "provider": "mike"}}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>

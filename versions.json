@@ -1,10 +1,15 @@
 [
   {
-    "version": "v1.0",
-    "title": "v1.0",
+    "version": "v1.1",
+    "title": "v1.1",
     "aliases": [
       "latest"
-    ],
+    ]
+  },
+  {
+    "version": "v1.0",
+    "title": "v1.0",
+    "aliases": [],
     "properties": {
       "source_tag": "v1.0.2-corr.1",
       "source_commit": "6f35bf0a5c379b8b14b7c6b12673f3e37f55b2ea"
