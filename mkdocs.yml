@@ -34,7 +34,7 @@ theme:
     - navigation.footer
     - navigation.path
     - toc.follow # Right sidebar TOC (active)
-    # - toc.integrate # Backup: merges TOC into left nav, hides right sidebar
+    # - toc.integrate # Backup: merges TOC into left nav (active)
     - search.suggest
     - search.highlight
     - content.code.copy
@@ -66,6 +66,7 @@ extra_css:
 extra:
   version:
     provider: mike
+    alias: true
 
 plugins:
   - search
