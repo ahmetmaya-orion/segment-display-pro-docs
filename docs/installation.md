@@ -197,6 +197,8 @@ Reconnection uses settings and animation still present in your project. It canno
 !!! warning "Custom add-on directories are not tested"
     If you installed the add-on into a custom Target Path or Script Directory, updating may not work properly. Use the default add-on folder.
 
+:material-tag-outline: **Add-on v1.1.0:** **Restart Blender after installing, updating, or reinstalling the ZIP, before using Add Segment Display.** Installing the right ZIP or restoring a matching asset does not unlock Add if it was already disabled in this session. See [Add Segment Display asset checks](troubleshooting.md#add-segment-display-asset-checks) to distinguish an installed-file mismatch from a linked-project mismatch.
+
 ### Continue an existing project in Blender 5.2
 
 :material-tag-outline: **Blender 5.2** · :material-tag-outline: **Add-on v1.1.0**
