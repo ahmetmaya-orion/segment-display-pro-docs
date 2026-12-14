@@ -213,3 +213,28 @@
 .md-typeset table:not([class]) tbody tr:has(td:first-child > strong:only-child):has(td:nth-child(2):empty) {
   background-color: var(--md-default-fg-color--lightest);
 }
+
+.md-typeset .img-pair {
+  clear: both;
+  display: grid;
+  grid-template-columns:  minmax(0, var(--pair-left, 2.5fr))
+                          minmax(0, var(--pair-right, 1fr));
+  gap: 1rem;
+  align-items: center;
+}
+
+.md-typeset .img-pair figure {
+  margin: 0;
+}
+
+.md-typeset .img-pair img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+@media screen and (max-width: 44.9375em) {
+  .md-typeset .img-pair {
+    grid-template-columns: 1fr;
+  }
+}
