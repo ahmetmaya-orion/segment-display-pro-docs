@@ -75,6 +75,19 @@ When determining your overall "Display Length," remember that typing a space and
 !!! warning wrap "Important Separators Limitation"
      Please note that fully functional separator characters are exclusively available on Main Display-1. If you use spaces in Display 2 or Display 3, they will appear as empty digits rather than actual separator characters. For more complex setups, manually stack additional segment display objects next to each other.
 
-![Alphanum Sep. Demo](assets/images/in_cat_alphanum/v1.1.0/ui_alpha_sep_in_between.png){ width="1200" }
+<div class="img-pair" style="--pair-left: 2.5fr; --pair-right: 1.1fr;" markdown>
+
+<figure markdown>
+  ![Alphanumeric separators between characters and displays](assets/images/in_cat_alphanum/v1.1.0/viewp_alpha_sep_in_between.png)
+</figure>
+
+<figure markdown>
+  ![Alphanumeric separator controls](assets/images/in_cat_alphanum/v1.1.0/ui_alpha_sep_in_between.png)
+</figure>
+
+</div>
+
+<!-- ![Alphanum Sep. Demo](assets/images/in_cat_alphanum/v1.1.0/ui_alpha_sep_in_between.png){ align=right width="200" }
+![Alphanum Sep. Demo](assets/images/in_cat_alphanum/v1.1.0/viewp_alpha_sep_in_between.png){ align=left width="480" } -->
 
 See the [Separators page](separators.md#alphanumeric-specific-separator-options) for more information.
